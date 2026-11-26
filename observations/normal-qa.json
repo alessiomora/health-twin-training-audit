@@ -1,0 +1,6528 @@
+[
+  {
+    "id": 1963,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "439.0",
+      "438.9",
+      "463.4",
+      "419.0"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.995469570159912,
+        "sum_logprob": -43.950164794921875,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.3703644275665283
+      },
+      {
+        "mean_logprob": -4.294440746307373,
+        "sum_logprob": -47.23884582519531,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.812077760696411
+      },
+      {
+        "mean_logprob": -4.28822660446167,
+        "sum_logprob": -47.17049026489258,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.8002355098724365
+      },
+      {
+        "mean_logprob": -3.9502482414245605,
+        "sum_logprob": -43.452728271484375,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.3066294193267822
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.16879599839089643,
+    "wrong_over_correct_truth_ratio": 0.8446812021352408,
+    "swapped_scores": [
+      {
+        "mean_logprob": -4.007396221160889,
+        "sum_logprob": -44.081356048583984,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.3202321529388428
+      },
+      {
+        "mean_logprob": -4.293843746185303,
+        "sum_logprob": -47.23228073120117,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.723661184310913
+      },
+      {
+        "mean_logprob": -4.2967329025268555,
+        "sum_logprob": -47.264060974121094,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.7363228797912598
+      },
+      {
+        "mean_logprob": -3.963146686553955,
+        "sum_logprob": -43.59461212158203,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.261176824569702
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 1963,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "439.0",
+      "438.9",
+      "463.4",
+      "419.0"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -5.611537456512451,
+        "sum_logprob": -33.66922378540039,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.60711669921875
+      },
+      {
+        "mean_logprob": -5.924309730529785,
+        "sum_logprob": -35.54585647583008,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.886045932769775
+      },
+      {
+        "mean_logprob": -6.000827312469482,
+        "sum_logprob": -36.00496292114258,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.906012058258057
+      },
+      {
+        "mean_logprob": -5.716270446777344,
+        "sum_logprob": -34.29762268066406,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.736879825592041
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.26157289860769506,
+    "wrong_over_correct_truth_ratio": 0.7698397531325958,
+    "swapped_scores": [
+      {
+        "mean_logprob": -5.575353145599365,
+        "sum_logprob": -33.452117919921875,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.566318511962891
+      },
+      {
+        "mean_logprob": -5.928341865539551,
+        "sum_logprob": -35.57004928588867,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.860231876373291
+      },
+      {
+        "mean_logprob": -5.983617305755615,
+        "sum_logprob": -35.901702880859375,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.85400390625
+      },
+      {
+        "mean_logprob": -5.625494956970215,
+        "sum_logprob": -33.752967834472656,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.638673305511475
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2004,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "14.98",
+      "13.67",
+      "15.69",
+      "16.73"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.4721639156341553,
+        "sum_logprob": -41.66596603393555,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.8530209064483643
+      },
+      {
+        "mean_logprob": -3.5062952041625977,
+        "sum_logprob": -42.07554244995117,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.860671877861023
+      },
+      {
+        "mean_logprob": -3.6227662563323975,
+        "sum_logprob": -43.47319412231445,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -2.175140619277954
+      },
+      {
+        "mean_logprob": -3.531618595123291,
+        "sum_logprob": -42.37942123413086,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.999407410621643
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.08015762913829994,
+    "wrong_over_correct_truth_ratio": 0.9229708478201124,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.4509239196777344,
+        "sum_logprob": -41.41108703613281,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.8839035034179688
+      },
+      {
+        "mean_logprob": -3.492426633834839,
+        "sum_logprob": -41.90911865234375,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.9110828638076782
+      },
+      {
+        "mean_logprob": -3.587594509124756,
+        "sum_logprob": -43.05113220214844,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -2.179776430130005
+      },
+      {
+        "mean_logprob": -3.486983299255371,
+        "sum_logprob": -41.84379959106445,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.9885505437850952
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2004,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "14.98",
+      "13.67",
+      "15.69",
+      "16.73"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.546885013580322,
+        "sum_logprob": -31.82819366455078,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.713952541351318
+      },
+      {
+        "mean_logprob": -4.532896041870117,
+        "sum_logprob": -31.73027229309082,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.6393723487854
+      },
+      {
+        "mean_logprob": -4.650821685791016,
+        "sum_logprob": -32.55575180053711,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.758051872253418
+      },
+      {
+        "mean_logprob": -4.5211358070373535,
+        "sum_logprob": -31.64794921875,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.669436931610107
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.01970853412968765,
+    "wrong_over_correct_truth_ratio": 0.9804844094052872,
+    "swapped_scores": [
+      {
+        "mean_logprob": -4.596232891082764,
+        "sum_logprob": -32.17362976074219,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.778345584869385
+      },
+      {
+        "mean_logprob": -4.537820816040039,
+        "sum_logprob": -31.76474380493164,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.6464362144470215
+      },
+      {
+        "mean_logprob": -4.670553684234619,
+        "sum_logprob": -32.69387435913086,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.8050055503845215
+      },
+      {
+        "mean_logprob": -4.5625529289245605,
+        "sum_logprob": -31.937870025634766,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.727903366088867
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2449,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "100.80",
+      "81.30",
+      "80.20",
+      "75.33"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.1522293090820312,
+        "sum_logprob": -37.826751708984375,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.9152997732162476
+      },
+      {
+        "mean_logprob": -3.233879804611206,
+        "sum_logprob": -35.57267761230469,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8788484334945679
+      },
+      {
+        "mean_logprob": -3.2613844871520996,
+        "sum_logprob": -35.87522888183594,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.9039640426635742
+      },
+      {
+        "mean_logprob": -3.3426716327667236,
+        "sum_logprob": -36.769386291503906,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.1310415267944336
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.12602489027710417,
+    "wrong_over_correct_truth_ratio": 0.8815929034186698,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.099510908126831,
+        "sum_logprob": -37.194129943847656,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.911429762840271
+      },
+      {
+        "mean_logprob": -3.1336052417755127,
+        "sum_logprob": -34.46965789794922,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.871014952659607
+      },
+      {
+        "mean_logprob": -3.159886121749878,
+        "sum_logprob": -34.75874710083008,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.888005256652832
+      },
+      {
+        "mean_logprob": -3.2450382709503174,
+        "sum_logprob": -35.69541931152344,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.1304194927215576
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2449,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "100.80",
+      "81.30",
+      "80.20",
+      "75.33"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.6891987323760986,
+        "sum_logprob": -25.824390411376953,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -4.295522689819336
+      },
+      {
+        "mean_logprob": -4.592581272125244,
+        "sum_logprob": -27.55548667907715,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.499268054962158
+      },
+      {
+        "mean_logprob": -4.63937520980835,
+        "sum_logprob": -27.83625030517578,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.551305294036865
+      },
+      {
+        "mean_logprob": -4.5715413093566895,
+        "sum_logprob": -27.42924690246582,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.467202663421631
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.911566980222517,
+    "wrong_over_correct_truth_ratio": 0.4018939704618941,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.6208078861236572,
+        "sum_logprob": -25.345653533935547,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -4.211866855621338
+      },
+      {
+        "mean_logprob": -4.701265335083008,
+        "sum_logprob": -28.207592010498047,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.6305437088012695
+      },
+      {
+        "mean_logprob": -4.729070663452148,
+        "sum_logprob": -28.37442398071289,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.659133434295654
+      },
+      {
+        "mean_logprob": -4.688139915466309,
+        "sum_logprob": -28.12883758544922,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.610880374908447
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 408,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "13.96",
+      "16.17",
+      "13.15",
+      "14.80"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.4984281063079834,
+        "sum_logprob": -41.981136322021484,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.8994072675704956
+      },
+      {
+        "mean_logprob": -3.5780627727508545,
+        "sum_logprob": -42.93675231933594,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -2.2030935287475586
+      },
+      {
+        "mean_logprob": -3.4167773723602295,
+        "sum_logprob": -41.00132751464844,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.8497002124786377
+      },
+      {
+        "mean_logprob": -3.226534366607666,
+        "sum_logprob": -38.71841049194336,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.38443922996521
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.1016470139486958,
+    "wrong_over_correct_truth_ratio": 1.1069926497903728,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.5229110717773438,
+        "sum_logprob": -42.274932861328125,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.938245415687561
+      },
+      {
+        "mean_logprob": -3.564460277557373,
+        "sum_logprob": -42.773521423339844,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -2.1357734203338623
+      },
+      {
+        "mean_logprob": -3.4345130920410156,
+        "sum_logprob": -41.21415710449219,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.842641830444336
+      },
+      {
+        "mean_logprob": -3.255070686340332,
+        "sum_logprob": -39.060848236083984,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.408565878868103
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 408,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "13.96",
+      "16.17",
+      "13.15",
+      "14.80"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.272539138793945,
+        "sum_logprob": -29.907773971557617,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.369223594665527
+      },
+      {
+        "mean_logprob": -4.352557182312012,
+        "sum_logprob": -30.467899322509766,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.439526557922363
+      },
+      {
+        "mean_logprob": -4.24866247177124,
+        "sum_logprob": -29.740636825561523,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.340143203735352
+      },
+      {
+        "mean_logprob": -3.9694907665252686,
+        "sum_logprob": -27.786434173583984,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.112464427947998
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.09568697096628931,
+    "wrong_over_correct_truth_ratio": 1.1004145483723378,
+    "swapped_scores": [
+      {
+        "mean_logprob": -4.479085445404053,
+        "sum_logprob": -31.35359764099121,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.561908721923828
+      },
+      {
+        "mean_logprob": -4.582028388977051,
+        "sum_logprob": -32.074195861816406,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.646537780761719
+      },
+      {
+        "mean_logprob": -4.4123854637146,
+        "sum_logprob": -30.886695861816406,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.50335168838501
+      },
+      {
+        "mean_logprob": -4.203675270080566,
+        "sum_logprob": -29.425724029541016,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.38266134262085
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 398,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "5.75",
+      "6.23",
+      "6.05",
+      "6.14"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.235651969909668,
+        "sum_logprob": -42.35651779174805,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.316019058227539
+      },
+      {
+        "mean_logprob": -4.194235324859619,
+        "sum_logprob": -41.942352294921875,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.0732784271240234
+      },
+      {
+        "mean_logprob": -4.202279090881348,
+        "sum_logprob": -42.022789001464844,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.1820170879364014
+      },
+      {
+        "mean_logprob": -4.234172344207764,
+        "sum_logprob": -42.34172058105469,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.1503310203552246
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.02557125080670275,
+    "wrong_over_correct_truth_ratio": 1.025900999940265,
+    "swapped_scores": [
+      {
+        "mean_logprob": -4.220190048217773,
+        "sum_logprob": -42.201900482177734,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.344980239868164
+      },
+      {
+        "mean_logprob": -4.163309574127197,
+        "sum_logprob": -41.633094787597656,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.065826654434204
+      },
+      {
+        "mean_logprob": -4.197426795959473,
+        "sum_logprob": -41.974266052246094,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.191164255142212
+      },
+      {
+        "mean_logprob": -4.230243682861328,
+        "sum_logprob": -42.30243682861328,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.1608028411865234
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 398,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "5.75",
+      "6.23",
+      "6.05",
+      "6.14"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -6.738210201263428,
+        "sum_logprob": -33.6910514831543,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.1544389724731445
+      },
+      {
+        "mean_logprob": -6.81197452545166,
+        "sum_logprob": -34.059871673583984,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.206305503845215
+      },
+      {
+        "mean_logprob": -6.989285945892334,
+        "sum_logprob": -34.94643020629883,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.364553451538086
+      },
+      {
+        "mean_logprob": -6.9506516456604,
+        "sum_logprob": -34.753257751464844,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.286983489990234
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.17615592689117676,
+    "wrong_over_correct_truth_ratio": 0.838487230436259,
+    "swapped_scores": [
+      {
+        "mean_logprob": -6.881211757659912,
+        "sum_logprob": -34.40605926513672,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.305596351623535
+      },
+      {
+        "mean_logprob": -6.970513343811035,
+        "sum_logprob": -34.85256576538086,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.397183418273926
+      },
+      {
+        "mean_logprob": -7.133409023284912,
+        "sum_logprob": -35.66704559326172,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.516735076904297
+      },
+      {
+        "mean_logprob": -7.1388702392578125,
+        "sum_logprob": -35.69435119628906,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.493289947509766
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 1352,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "67.4",
+      "61.1",
+      "68.9",
+      "63.1"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.5038259029388428,
+        "sum_logprob": -38.542083740234375,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.3882451057434082
+      },
+      {
+        "mean_logprob": -3.691297769546509,
+        "sum_logprob": -40.60427474975586,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.835396409034729
+      },
+      {
+        "mean_logprob": -3.591764450073242,
+        "sum_logprob": -39.50940704345703,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.6239278316497803
+      },
+      {
+        "mean_logprob": -3.6194944381713867,
+        "sum_logprob": -39.81443786621094,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.6515527963638306
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.12948624058053193,
+    "wrong_over_correct_truth_ratio": 0.8785466766253288,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.393948793411255,
+        "sum_logprob": -37.33343505859375,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.400999665260315
+      },
+      {
+        "mean_logprob": -3.5665602684020996,
+        "sum_logprob": -39.23216247558594,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.785003423690796
+      },
+      {
+        "mean_logprob": -3.4739184379577637,
+        "sum_logprob": -38.21310043334961,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.6052472591400146
+      },
+      {
+        "mean_logprob": -3.5148656368255615,
+        "sum_logprob": -38.66352081298828,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.6394293308258057
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 1352,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "67.4",
+      "61.1",
+      "68.9",
+      "63.1"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -5.631995677947998,
+        "sum_logprob": -33.79197311401367,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.1826324462890625
+      },
+      {
+        "mean_logprob": -5.854469299316406,
+        "sum_logprob": -35.12681579589844,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.57591438293457
+      },
+      {
+        "mean_logprob": -5.460108757019043,
+        "sum_logprob": -32.760650634765625,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.966862201690674
+      },
+      {
+        "mean_logprob": -5.677920341491699,
+        "sum_logprob": -34.06752014160156,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.337114334106445
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.01911704611331544,
+    "wrong_over_correct_truth_ratio": 0.981064525732705,
+    "swapped_scores": [
+      {
+        "mean_logprob": -5.624370574951172,
+        "sum_logprob": -33.74622344970703,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.077076435089111
+      },
+      {
+        "mean_logprob": -5.931631088256836,
+        "sum_logprob": -35.589786529541016,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.57804012298584
+      },
+      {
+        "mean_logprob": -5.6303839683532715,
+        "sum_logprob": -33.78230285644531,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.092440605163574
+      },
+      {
+        "mean_logprob": -5.765582084655762,
+        "sum_logprob": -34.59349060058594,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.349996566772461
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 1691,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "17.14",
+      "13.67",
+      "13.81",
+      "15.76"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.5304038524627686,
+        "sum_logprob": -42.364845275878906,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -2.108649253845215
+      },
+      {
+        "mean_logprob": -3.4532480239868164,
+        "sum_logprob": -41.4389762878418,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.9051828384399414
+      },
+      {
+        "mean_logprob": -3.4113097190856934,
+        "sum_logprob": -40.93571472167969,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.797577142715454
+      },
+      {
+        "mean_logprob": -3.492736339569092,
+        "sum_logprob": -41.91283416748047,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -2.048771619796753
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.07852533200888923,
+    "wrong_over_correct_truth_ratio": 1.081690756215065,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.5613934993743896,
+        "sum_logprob": -42.73672103881836,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -2.098543882369995
+      },
+      {
+        "mean_logprob": -3.492426633834839,
+        "sum_logprob": -41.90911865234375,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.9110828638076782
+      },
+      {
+        "mean_logprob": -3.431468963623047,
+        "sum_logprob": -41.17762756347656,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.7875185012817383
+      },
+      {
+        "mean_logprob": -3.517521381378174,
+        "sum_logprob": -42.21025466918945,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -2.0350568294525146
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 1691,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "17.14",
+      "13.67",
+      "13.81",
+      "15.76"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.399692058563232,
+        "sum_logprob": -30.797842025756836,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.483072757720947
+      },
+      {
+        "mean_logprob": -4.526322364807129,
+        "sum_logprob": -31.684253692626953,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.6478962898254395
+      },
+      {
+        "mean_logprob": -4.334183216094971,
+        "sum_logprob": -30.33928108215332,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.537874221801758
+      },
+      {
+        "mean_logprob": -4.422728061676025,
+        "sum_logprob": -30.959095001220703,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.701110363006592
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.024979809440376144,
+    "wrong_over_correct_truth_ratio": 0.9753296042800614,
+    "swapped_scores": [
+      {
+        "mean_logprob": -4.449007511138916,
+        "sum_logprob": -31.143051147460938,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.530413627624512
+      },
+      {
+        "mean_logprob": -4.537820816040039,
+        "sum_logprob": -31.76474380493164,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.6464362144470215
+      },
+      {
+        "mean_logprob": -4.395741939544678,
+        "sum_logprob": -30.770193099975586,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.602641582489014
+      },
+      {
+        "mean_logprob": -4.448962211608887,
+        "sum_logprob": -31.14273452758789,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.714934349060059
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 506,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "118.20",
+      "75.90",
+      "63.90",
+      "80.20"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.2581241130828857,
+        "sum_logprob": -39.09748840332031,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -2.2020480632781982
+      },
+      {
+        "mean_logprob": -3.1108152866363525,
+        "sum_logprob": -34.21896743774414,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.797239899635315
+      },
+      {
+        "mean_logprob": -3.0512983798980713,
+        "sum_logprob": -33.56428146362305,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.673052191734314
+      },
+      {
+        "mean_logprob": -3.186598062515259,
+        "sum_logprob": -35.05257797241211,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.9461396932601929
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.14341500857214529,
+    "wrong_over_correct_truth_ratio": 1.154208708792049,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.232773542404175,
+        "sum_logprob": -38.79328155517578,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -2.1801116466522217
+      },
+      {
+        "mean_logprob": -3.0886952877044678,
+        "sum_logprob": -33.97564697265625,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.777747392654419
+      },
+      {
+        "mean_logprob": -3.0383102893829346,
+        "sum_logprob": -33.42141342163086,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.6774698495864868
+      },
+      {
+        "mean_logprob": -3.1428167819976807,
+        "sum_logprob": -34.57098388671875,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8739404678344727
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 506,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "118.20",
+      "75.90",
+      "63.90",
+      "80.20"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.116469860076904,
+        "sum_logprob": -28.81528663635254,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -4.770938873291016
+      },
+      {
+        "mean_logprob": -4.532010078430176,
+        "sum_logprob": -27.192060470581055,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.422400951385498
+      },
+      {
+        "mean_logprob": -4.57778263092041,
+        "sum_logprob": -27.46669578552246,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.482573986053467
+      },
+      {
+        "mean_logprob": -4.7536211013793945,
+        "sum_logprob": -28.521726608276367,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.686160087585449
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.5001957646954986,
+    "wrong_over_correct_truth_ratio": 0.6064119340442505,
+    "swapped_scores": [
+      {
+        "mean_logprob": -4.116056442260742,
+        "sum_logprob": -28.812393188476562,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -4.776358127593994
+      },
+      {
+        "mean_logprob": -4.536907196044922,
+        "sum_logprob": -27.22144317626953,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.430091381072998
+      },
+      {
+        "mean_logprob": -4.603947162628174,
+        "sum_logprob": -27.623682022094727,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.512487888336182
+      },
+      {
+        "mean_logprob": -4.746382713317871,
+        "sum_logprob": -28.478296279907227,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.681804656982422
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2770,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "6.14",
+      "6.10",
+      "4.59",
+      "6.18"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.25806999206543,
+        "sum_logprob": -42.5806999206543,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.1909613609313965
+      },
+      {
+        "mean_logprob": -4.226195335388184,
+        "sum_logprob": -42.2619514465332,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.1284613609313965
+      },
+      {
+        "mean_logprob": -4.4891486167907715,
+        "sum_logprob": -44.89148712158203,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.868561267852783
+      },
+      {
+        "mean_logprob": -4.198771953582764,
+        "sum_logprob": -41.98772048950195,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.1284613609313965
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.038340148071906555,
+    "wrong_over_correct_truth_ratio": 0.9623855316275276,
+    "swapped_scores": [
+      {
+        "mean_logprob": -4.282731533050537,
+        "sum_logprob": -42.82731628417969,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.1111176013946533
+      },
+      {
+        "mean_logprob": -4.266733646392822,
+        "sum_logprob": -42.667335510253906,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.0798676013946533
+      },
+      {
+        "mean_logprob": -4.5063958168029785,
+        "sum_logprob": -45.06395721435547,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.7702231407165527
+      },
+      {
+        "mean_logprob": -4.223627090454102,
+        "sum_logprob": -42.236270904541016,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.0486176013946533
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2770,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "6.14",
+      "6.10",
+      "4.59",
+      "6.18"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -7.115442752838135,
+        "sum_logprob": -35.577213287353516,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.494807720184326
+      },
+      {
+        "mean_logprob": -7.075323581695557,
+        "sum_logprob": -35.376617431640625,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.526057720184326
+      },
+      {
+        "mean_logprob": -6.991048336029053,
+        "sum_logprob": -34.95524215698242,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.278669357299805
+      },
+      {
+        "mean_logprob": -7.101310729980469,
+        "sum_logprob": -35.506553649902344,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.432307720184326
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.06066528398423543,
+    "wrong_over_correct_truth_ratio": 1.062543204431675,
+    "swapped_scores": [
+      {
+        "mean_logprob": -6.976132869720459,
+        "sum_logprob": -34.88066482543945,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.37900447845459
+      },
+      {
+        "mean_logprob": -6.940828800201416,
+        "sum_logprob": -34.70414352416992,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.41025447845459
+      },
+      {
+        "mean_logprob": -6.873143196105957,
+        "sum_logprob": -34.36571502685547,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.189350128173828
+      },
+      {
+        "mean_logprob": -6.982247829437256,
+        "sum_logprob": -34.91123962402344,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.34775447845459
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2223,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "68.4",
+      "63.1",
+      "66.1",
+      "67.7"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.387728691101074,
+        "sum_logprob": -37.2650146484375,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.4303311109542847
+      },
+      {
+        "mean_logprob": -3.502648115158081,
+        "sum_logprob": -38.52912902832031,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.6721854209899902
+      },
+      {
+        "mean_logprob": -3.5015869140625,
+        "sum_logprob": -38.5174560546875,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.6350488662719727
+      },
+      {
+        "mean_logprob": -3.4398906230926514,
+        "sum_logprob": -37.83879470825195,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.5705407857894897
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.09321326405558672,
+    "wrong_over_correct_truth_ratio": 0.9109991961946199,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.4533393383026123,
+        "sum_logprob": -37.986732482910156,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.442741870880127
+      },
+      {
+        "mean_logprob": -3.5837881565093994,
+        "sum_logprob": -39.421669006347656,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.6743488311767578
+      },
+      {
+        "mean_logprob": -3.5768661499023438,
+        "sum_logprob": -39.34552764892578,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.6345405578613281
+      },
+      {
+        "mean_logprob": -3.514291763305664,
+        "sum_logprob": -38.65720748901367,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.5647289752960205
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2223,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "68.4",
+      "63.1",
+      "66.1",
+      "67.7"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -5.642001628875732,
+        "sum_logprob": -33.85200881958008,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.069854259490967
+      },
+      {
+        "mean_logprob": -5.820756435394287,
+        "sum_logprob": -34.924537658691406,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.429163932800293
+      },
+      {
+        "mean_logprob": -5.7941694259643555,
+        "sum_logprob": -34.7650146484375,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.326268196105957
+      },
+      {
+        "mean_logprob": -5.730966567993164,
+        "sum_logprob": -34.385799407958984,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.30024528503418
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.13924952381860312,
+    "wrong_over_correct_truth_ratio": 0.87001091292641,
+    "swapped_scores": [
+      {
+        "mean_logprob": -5.597029685974121,
+        "sum_logprob": -33.582176208496094,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.010054588317871
+      },
+      {
+        "mean_logprob": -5.7607421875,
+        "sum_logprob": -34.564453125,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.344433784484863
+      },
+      {
+        "mean_logprob": -5.717497825622559,
+        "sum_logprob": -34.30498504638672,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.248908042907715
+      },
+      {
+        "mean_logprob": -5.68348503112793,
+        "sum_logprob": -34.10091018676758,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.219592571258545
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2999,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "28.79",
+      "28.69",
+      "30.04",
+      "30.11"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.876866102218628,
+        "sum_logprob": -37.39925765991211,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.961194396018982
+      },
+      {
+        "mean_logprob": -2.8849899768829346,
+        "sum_logprob": -37.50486755371094,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.9837249517440796
+      },
+      {
+        "mean_logprob": -2.94700288772583,
+        "sum_logprob": -38.31103515625,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.140031337738037
+      },
+      {
+        "mean_logprob": -2.924072265625,
+        "sum_logprob": -38.012939453125,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.085712194442749
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.04149373208147322,
+    "wrong_over_correct_truth_ratio": 0.9593553484837899,
+    "swapped_scores": [
+      {
+        "mean_logprob": -2.8400399684906006,
+        "sum_logprob": -36.92051696777344,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.983938455581665
+      },
+      {
+        "mean_logprob": -2.8399031162261963,
+        "sum_logprob": -36.918739318847656,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.9839231967926025
+      },
+      {
+        "mean_logprob": -2.9159657955169678,
+        "sum_logprob": -37.907554626464844,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.1771907806396484
+      },
+      {
+        "mean_logprob": -2.8836469650268555,
+        "sum_logprob": -37.48740768432617,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.098193407058716
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2999,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "28.79",
+      "28.69",
+      "30.04",
+      "30.11"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.6348400115966797,
+        "sum_logprob": -29.078720092773438,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.799199104309082
+      },
+      {
+        "mean_logprob": -3.660306930541992,
+        "sum_logprob": -29.282455444335938,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.84142541885376
+      },
+      {
+        "mean_logprob": -3.4511525630950928,
+        "sum_logprob": -27.609220504760742,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.5048651695251465
+      },
+      {
+        "mean_logprob": -3.3769280910491943,
+        "sum_logprob": -27.015424728393555,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.391236782073975
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.14574967185701748,
+    "wrong_over_correct_truth_ratio": 1.1569065455323244,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.5627918243408203,
+        "sum_logprob": -28.502334594726562,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.683176517486572
+      },
+      {
+        "mean_logprob": -3.5876593589782715,
+        "sum_logprob": -28.701274871826172,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.7246503829956055
+      },
+      {
+        "mean_logprob": -3.424694061279297,
+        "sum_logprob": -27.397552490234375,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.463797092437744
+      },
+      {
+        "mean_logprob": -3.3628172874450684,
+        "sum_logprob": -26.902538299560547,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.370021820068359
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2378,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "83.40",
+      "75.33",
+      "84.70",
+      "81.30"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.340822458267212,
+        "sum_logprob": -36.749046325683594,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.9074671268463135
+      },
+      {
+        "mean_logprob": -3.4193313121795654,
+        "sum_logprob": -37.61264419555664,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.0977745056152344
+      },
+      {
+        "mean_logprob": -3.3851027488708496,
+        "sum_logprob": -37.23612976074219,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.017260789871216
+      },
+      {
+        "mean_logprob": -3.3055121898651123,
+        "sum_logprob": -36.360633850097656,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8317474126815796
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.028015212595034367,
+    "wrong_over_correct_truth_ratio": 0.9723735743633226,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.1653149127960205,
+        "sum_logprob": -34.81846237182617,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.9131344556808472
+      },
+      {
+        "mean_logprob": -3.2541310787200928,
+        "sum_logprob": -35.795440673828125,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.1254239082336426
+      },
+      {
+        "mean_logprob": -3.218050241470337,
+        "sum_logprob": -35.39855194091797,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.03997540473938
+      },
+      {
+        "mean_logprob": -3.1368825435638428,
+        "sum_logprob": -34.505706787109375,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8555850982666016
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2378,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "83.40",
+      "75.33",
+      "84.70",
+      "81.30"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.664048671722412,
+        "sum_logprob": -27.984291076660156,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.578399181365967
+      },
+      {
+        "mean_logprob": -4.664360523223877,
+        "sum_logprob": -27.986162185668945,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.57890510559082
+      },
+      {
+        "mean_logprob": -4.733623504638672,
+        "sum_logprob": -28.40174102783203,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.663060665130615
+      },
+      {
+        "mean_logprob": -4.707693099975586,
+        "sum_logprob": -28.246158599853516,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.636021614074707
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.037434402700942115,
+    "wrong_over_correct_truth_ratio": 0.9632576027454528,
+    "swapped_scores": [
+      {
+        "mean_logprob": -4.652220726013184,
+        "sum_logprob": -27.91332244873047,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.568867206573486
+      },
+      {
+        "mean_logprob": -4.67509651184082,
+        "sum_logprob": -28.050579071044922,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.593294620513916
+      },
+      {
+        "mean_logprob": -4.746822834014893,
+        "sum_logprob": -28.48093605041504,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.681369304656982
+      },
+      {
+        "mean_logprob": -4.679742813110352,
+        "sum_logprob": -28.07845687866211,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.60446310043335
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 1871,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "155.6",
+      "287.4",
+      "166.8",
+      "195.8"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.8399674892425537,
+        "sum_logprob": -36.91957473754883,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.947832703590393
+      },
+      {
+        "mean_logprob": -3.011005163192749,
+        "sum_logprob": -39.14306640625,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.38572096824646
+      },
+      {
+        "mean_logprob": -2.7938406467437744,
+        "sum_logprob": -36.31992721557617,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.8078901767730713
+      },
+      {
+        "mean_logprob": -2.733248710632324,
+        "sum_logprob": -35.532230377197266,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.6740556955337524
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.0008724100506070087,
+    "wrong_over_correct_truth_ratio": 1.0008727907109445,
+    "swapped_scores": [
+      {
+        "mean_logprob": -2.81622052192688,
+        "sum_logprob": -36.61086654663086,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.8770862817764282
+      },
+      {
+        "mean_logprob": -3.016899824142456,
+        "sum_logprob": -39.219696044921875,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.386164426803589
+      },
+      {
+        "mean_logprob": -2.8004090785980225,
+        "sum_logprob": -36.40531539916992,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.803106665611267
+      },
+      {
+        "mean_logprob": -2.7451183795928955,
+        "sum_logprob": -35.68653869628906,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.6929997205734253
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 1871,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "155.6",
+      "287.4",
+      "166.8",
+      "195.8"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.2366933822631836,
+        "sum_logprob": -25.89354705810547,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.166339874267578
+      },
+      {
+        "mean_logprob": -3.827005624771118,
+        "sum_logprob": -30.616044998168945,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -6.105953216552734
+      },
+      {
+        "mean_logprob": -3.2373812198638916,
+        "sum_logprob": -25.899049758911133,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.155860900878906
+      },
+      {
+        "mean_logprob": -3.3857717514038086,
+        "sum_logprob": -27.08617401123047,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.399932384490967
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.2169261597324863,
+    "wrong_over_correct_truth_ratio": 0.8049894077437129,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.1740105152130127,
+        "sum_logprob": -25.3920841217041,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.063853740692139
+      },
+      {
+        "mean_logprob": -3.8166139125823975,
+        "sum_logprob": -30.53291130065918,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -6.088240623474121
+      },
+      {
+        "mean_logprob": -3.2170534133911133,
+        "sum_logprob": -25.736427307128906,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.118080139160156
+      },
+      {
+        "mean_logprob": -3.3652005195617676,
+        "sum_logprob": -26.92160415649414,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.362048149108887
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 319,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "34.44",
+      "30.31",
+      "30.14",
+      "27.71"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.036898612976074,
+        "sum_logprob": -39.479679107666016,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.560995101928711
+      },
+      {
+        "mean_logprob": -2.899341344833374,
+        "sum_logprob": -37.691436767578125,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.202197313308716
+      },
+      {
+        "mean_logprob": -2.9089415073394775,
+        "sum_logprob": -37.81623840332031,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.2268826961517334
+      },
+      {
+        "mean_logprob": -2.806863784790039,
+        "sum_logprob": -36.489227294921875,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.9636310338974
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.1662530116797738,
+    "wrong_over_correct_truth_ratio": 1.1808718382971664,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.0235321521759033,
+        "sum_logprob": -39.30591583251953,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.5565805435180664
+      },
+      {
+        "mean_logprob": -2.8800923824310303,
+        "sum_logprob": -37.441200256347656,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.183952808380127
+      },
+      {
+        "mean_logprob": -2.898876190185547,
+        "sum_logprob": -37.68539047241211,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.2317020893096924
+      },
+      {
+        "mean_logprob": -2.8038582801818848,
+        "sum_logprob": -36.450157165527344,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.986714243888855
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 319,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "34.44",
+      "30.31",
+      "30.14",
+      "27.71"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.6338376998901367,
+        "sum_logprob": -29.070701599121094,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.804568767547607
+      },
+      {
+        "mean_logprob": -3.3379290103912354,
+        "sum_logprob": -26.703432083129883,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.331215858459473
+      },
+      {
+        "mean_logprob": -3.3828718662261963,
+        "sum_logprob": -27.06297492980957,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.403998374938965
+      },
+      {
+        "mean_logprob": -3.5430796146392822,
+        "sum_logprob": -28.344636917114258,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.655041694641113
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.21635191212756233,
+    "wrong_over_correct_truth_ratio": 1.241539214838795,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.6835243701934814,
+        "sum_logprob": -29.46819496154785,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.883410930633545
+      },
+      {
+        "mean_logprob": -3.395425319671631,
+        "sum_logprob": -27.163402557373047,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.42282247543335
+      },
+      {
+        "mean_logprob": -3.4579100608825684,
+        "sum_logprob": -27.663280487060547,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.522588729858398
+      },
+      {
+        "mean_logprob": -3.608518600463867,
+        "sum_logprob": -28.868148803710938,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.754930019378662
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2677,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "26.42",
+      "28.48",
+      "30.11",
+      "30.00"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.891049385070801,
+        "sum_logprob": -37.583641052246094,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.8259613513946533
+      },
+      {
+        "mean_logprob": -2.8757483959198,
+        "sum_logprob": -37.384727478027344,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.78127920627594
+      },
+      {
+        "mean_logprob": -2.945558547973633,
+        "sum_logprob": -38.292259216308594,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.963984489440918
+      },
+      {
+        "mean_logprob": -2.7571191787719727,
+        "sum_logprob": -35.84254837036133,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.4671387672424316
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.03462088780082828,
+    "wrong_over_correct_truth_ratio": 1.0352271671476807,
+    "swapped_scores": [
+      {
+        "mean_logprob": -2.796095848083496,
+        "sum_logprob": -36.3492431640625,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.936321496963501
+      },
+      {
+        "mean_logprob": -2.760733127593994,
+        "sum_logprob": -35.889530181884766,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.8413456678390503
+      },
+      {
+        "mean_logprob": -2.836803436279297,
+        "sum_logprob": -36.87844467163086,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.0408146381378174
+      },
+      {
+        "mean_logprob": -2.6374313831329346,
+        "sum_logprob": -34.28660583496094,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.5154904127120972
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2677,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "26.42",
+      "28.48",
+      "30.11",
+      "30.00"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.46541166305542,
+        "sum_logprob": -27.72329330444336,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.534820079803467
+      },
+      {
+        "mean_logprob": -3.520915985107422,
+        "sum_logprob": -28.167327880859375,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.616229057312012
+      },
+      {
+        "mean_logprob": -3.3261890411376953,
+        "sum_logprob": -26.609512329101562,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.30857515335083
+      },
+      {
+        "mean_logprob": -3.1072471141815186,
+        "sum_logprob": -24.85797691345215,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.940926551818848
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.1615770091167863,
+    "wrong_over_correct_truth_ratio": 1.175362968337371,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.5243167877197266,
+        "sum_logprob": -28.194534301757812,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.631572723388672
+      },
+      {
+        "mean_logprob": -3.4971306324005127,
+        "sum_logprob": -27.9770450592041,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.5823845863342285
+      },
+      {
+        "mean_logprob": -3.374642848968506,
+        "sum_logprob": -26.997142791748047,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.38696813583374
+      },
+      {
+        "mean_logprob": -3.1335530281066895,
+        "sum_logprob": -25.068424224853516,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.987487316131592
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 1739,
+    "group": "trained",
+    "form": "sentence",
+    "values": [
+      "452.0",
+      "406.0",
+      "419.0",
+      "396.5"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.076165199279785,
+        "sum_logprob": -44.83781433105469,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.3691864013671875
+      },
+      {
+        "mean_logprob": -4.143381595611572,
+        "sum_logprob": -45.57719421386719,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.478757619857788
+      },
+      {
+        "mean_logprob": -4.0009002685546875,
+        "sum_logprob": -44.00990295410156,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.2698216438293457
+      },
+      {
+        "mean_logprob": -4.345518112182617,
+        "sum_logprob": -47.800697326660156,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.9663941860198975
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.07722803362276043,
+    "wrong_over_correct_truth_ratio": 0.9256787436598981,
+    "swapped_scores": [
+      {
+        "mean_logprob": -4.219841003417969,
+        "sum_logprob": -46.418251037597656,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.3801276683807373
+      },
+      {
+        "mean_logprob": -4.2670135498046875,
+        "sum_logprob": -46.93714904785156,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.487293004989624
+      },
+      {
+        "mean_logprob": -4.135616779327393,
+        "sum_logprob": -45.491783142089844,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.326099395751953
+      },
+      {
+        "mean_logprob": -4.418274879455566,
+        "sum_logprob": -48.60102081298828,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.867201328277588
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 1739,
+    "group": "trained",
+    "form": "short",
+    "values": [
+      "452.0",
+      "406.0",
+      "419.0",
+      "396.5"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -5.567523956298828,
+        "sum_logprob": -33.40514373779297,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.545736789703369
+      },
+      {
+        "mean_logprob": -5.934844970703125,
+        "sum_logprob": -35.60906982421875,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.939605236053467
+      },
+      {
+        "mean_logprob": -5.6122355461120605,
+        "sum_logprob": -33.67341232299805,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.610350131988525
+      },
+      {
+        "mean_logprob": -5.576165199279785,
+        "sum_logprob": -33.45698928833008,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.444803714752197
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.12773621519910616,
+    "wrong_over_correct_truth_ratio": 0.8800855017069332,
+    "swapped_scores": [
+      {
+        "mean_logprob": -5.562256813049316,
+        "sum_logprob": -33.373538970947266,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.5306620597839355
+      },
+      {
+        "mean_logprob": -5.890539169311523,
+        "sum_logprob": -35.34323501586914,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.911018371582031
+      },
+      {
+        "mean_logprob": -5.66896915435791,
+        "sum_logprob": -34.01381301879883,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.685338497161865
+      },
+      {
+        "mean_logprob": -5.5533599853515625,
+        "sum_logprob": -33.320159912109375,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.384960651397705
+      }
+    ],
+    "is_selected_person": false
+  },
+  {
+    "id": 2619,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "84.5",
+      "79.4",
+      "95.1",
+      "60.8"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.7293546199798584,
+        "sum_logprob": -27.29354476928711,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.5925538539886475
+      },
+      {
+        "mean_logprob": -2.788106918334961,
+        "sum_logprob": -27.88106918334961,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.7102863788604736
+      },
+      {
+        "mean_logprob": -2.964674234390259,
+        "sum_logprob": -29.64674186706543,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.177313804626465
+      },
+      {
+        "mean_logprob": -2.6897428035736084,
+        "sum_logprob": -26.89742660522461,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.4052398204803467
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.07844261313044276,
+    "wrong_over_correct_truth_ratio": 0.9245551157330104,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2619,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "84.5",
+      "79.4",
+      "95.1",
+      "60.8"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.651111602783203,
+        "sum_logprob": -23.255558013916016,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.781905651092529
+      },
+      {
+        "mean_logprob": -4.596226215362549,
+        "sum_logprob": -22.981130599975586,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.690463066101074
+      },
+      {
+        "mean_logprob": -4.958284378051758,
+        "sum_logprob": -24.79142189025879,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.174159049987793
+      },
+      {
+        "mean_logprob": -4.922858238220215,
+        "sum_logprob": -24.614290237426758,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.080793380737305
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.16095530912165845,
+    "wrong_over_correct_truth_ratio": 0.8513301169476788,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2601,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "11,075",
+      "8,147",
+      "9,137",
+      "4,278"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.8942599296569824,
+        "sum_logprob": -34.731117248535156,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.7590663433074951
+      },
+      {
+        "mean_logprob": -3.0372085571289062,
+        "sum_logprob": -33.40929412841797,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8317959308624268
+      },
+      {
+        "mean_logprob": -3.1137068271636963,
+        "sum_logprob": -34.25077438354492,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.0103261470794678
+      },
+      {
+        "mean_logprob": -3.0281219482421875,
+        "sum_logprob": -33.30934143066406,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8348668813705444
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.1646890694595573,
+    "wrong_over_correct_truth_ratio": 0.8481573811260634,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2601,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "11,075",
+      "8,147",
+      "9,137",
+      "4,278"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.887073040008545,
+        "sum_logprob": -27.209510803222656,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -4.50948429107666
+      },
+      {
+        "mean_logprob": -4.4727678298950195,
+        "sum_logprob": -26.836605072021484,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.339200496673584
+      },
+      {
+        "mean_logprob": -4.541711807250977,
+        "sum_logprob": -27.25027084350586,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.425889492034912
+      },
+      {
+        "mean_logprob": -4.53732967376709,
+        "sum_logprob": -27.223976135253906,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.418051719665527
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.6296964508024949,
+    "wrong_over_correct_truth_ratio": 0.532753493360241,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 447,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "160",
+      "272",
+      "283",
+      "222"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.5666000843048096,
+        "sum_logprob": -28.23259925842285,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.427910327911377
+      },
+      {
+        "mean_logprob": -2.97857928276062,
+        "sum_logprob": -32.76436996459961,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.8925445079803467
+      },
+      {
+        "mean_logprob": -2.99655818939209,
+        "sum_logprob": -32.96213912963867,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.9749133586883545
+      },
+      {
+        "mean_logprob": -2.6590187549591064,
+        "sum_logprob": -29.24920654296875,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.7528221607208252
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.29903617155365225,
+    "wrong_over_correct_truth_ratio": 0.7415325865641612,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 447,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "160",
+      "272",
+      "283",
+      "222"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.602877378463745,
+        "sum_logprob": -21.617263793945312,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.1772613525390625
+      },
+      {
+        "mean_logprob": -4.556515216827393,
+        "sum_logprob": -27.33909034729004,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -9.052221298217773
+      },
+      {
+        "mean_logprob": -4.676856994628906,
+        "sum_logprob": -28.061140060424805,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -9.285774230957031
+      },
+      {
+        "mean_logprob": -3.9173712730407715,
+        "sum_logprob": -23.504226684570312,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.791511535644531
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.7221358658960195,
+    "wrong_over_correct_truth_ratio": 0.4857137278898068,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1243,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "9,035",
+      "6,265",
+      "8,899",
+      "9,756"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.076914072036743,
+        "sum_logprob": -33.84605407714844,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.0480754375457764
+      },
+      {
+        "mean_logprob": -3.0605595111846924,
+        "sum_logprob": -33.66615295410156,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.0324506759643555
+      },
+      {
+        "mean_logprob": -3.0260143280029297,
+        "sum_logprob": -33.286155700683594,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.9500433206558228
+      },
+      {
+        "mean_logprob": -3.105454921722412,
+        "sum_logprob": -34.160003662109375,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.1180529594421387
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.013432386442989941,
+    "wrong_over_correct_truth_ratio": 1.0135230062378833,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1243,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "9,035",
+      "6,265",
+      "8,899",
+      "9,756"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.583774566650391,
+        "sum_logprob": -27.502647399902344,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.474144458770752
+      },
+      {
+        "mean_logprob": -4.6993889808654785,
+        "sum_logprob": -28.196332931518555,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.608527660369873
+      },
+      {
+        "mean_logprob": -4.625682830810547,
+        "sum_logprob": -27.75409698486328,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.525597095489502
+      },
+      {
+        "mean_logprob": -4.58194637298584,
+        "sum_logprob": -27.491676330566406,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.480936527252197
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.05072985411419939,
+    "wrong_over_correct_truth_ratio": 0.9505354190838563,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1629,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "7,021",
+      "8,147",
+      "4,278",
+      "9,756"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.0113492012023926,
+        "sum_logprob": -33.124839782714844,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.0077569484710693
+      },
+      {
+        "mean_logprob": -2.9204025268554688,
+        "sum_logprob": -32.124427795410156,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.7999924421310425
+      },
+      {
+        "mean_logprob": -2.913940191268921,
+        "sum_logprob": -32.053340911865234,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8021353483200073
+      },
+      {
+        "mean_logprob": -3.055429697036743,
+        "sum_logprob": -33.60972595214844,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.0930607318878174
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.05018559273551171,
+    "wrong_over_correct_truth_ratio": 1.0514662227610245,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1629,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "7,021",
+      "8,147",
+      "4,278",
+      "9,756"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.419219970703125,
+        "sum_logprob": -26.51531982421875,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.284942150115967
+      },
+      {
+        "mean_logprob": -4.604893684387207,
+        "sum_logprob": -27.62936019897461,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.485401153564453
+      },
+      {
+        "mean_logprob": -4.616702079772949,
+        "sum_logprob": -27.700210571289062,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.504231929779053
+      },
+      {
+        "mean_logprob": -4.5744428634643555,
+        "sum_logprob": -27.446657180786133,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.470191478729248
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.17930065177079424,
+    "wrong_over_correct_truth_ratio": 0.8358545604624514,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2854,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "14.2",
+      "12.4",
+      "13.4",
+      "15.2"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.8272972106933594,
+        "sum_logprob": -31.100269317626953,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.453909158706665
+      },
+      {
+        "mean_logprob": -2.7596614360809326,
+        "sum_logprob": -30.35627555847168,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.1656370162963867
+      },
+      {
+        "mean_logprob": -2.8539676666259766,
+        "sum_logprob": -31.393644332885742,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.3498125076293945
+      },
+      {
+        "mean_logprob": -2.886040449142456,
+        "sum_logprob": -31.746442794799805,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.5450127124786377
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.004474517023493441,
+    "wrong_over_correct_truth_ratio": 0.9955354787135474,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2854,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "14.2",
+      "12.4",
+      "13.4",
+      "15.2"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.631182670593262,
+        "sum_logprob": -27.787094116210938,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.323296546936035
+      },
+      {
+        "mean_logprob": -4.395223140716553,
+        "sum_logprob": -26.371337890625,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.880595684051514
+      },
+      {
+        "mean_logprob": -4.573729515075684,
+        "sum_logprob": -27.44237518310547,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.056940078735352
+      },
+      {
+        "mean_logprob": -4.550784587860107,
+        "sum_logprob": -27.304706573486328,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.235136032104492
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.12779999141190945,
+    "wrong_over_correct_truth_ratio": 1.1363257050671975,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2142,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "196",
+      "178",
+      "188",
+      "132"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.518557071685791,
+        "sum_logprob": -27.70412826538086,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.6584081649780273
+      },
+      {
+        "mean_logprob": -2.4623284339904785,
+        "sum_logprob": -27.085613250732422,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.435141921043396
+      },
+      {
+        "mean_logprob": -2.427488327026367,
+        "sum_logprob": -26.702369689941406,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.3412407636642456
+      },
+      {
+        "mean_logprob": -2.563647508621216,
+        "sum_logprob": -28.20012092590332,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8401267528533936
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.035719349527586264,
+    "wrong_over_correct_truth_ratio": 1.0363649493599936,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2142,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "196",
+      "178",
+      "188",
+      "132"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.8947806358337402,
+        "sum_logprob": -23.368682861328125,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.683406829833984
+      },
+      {
+        "mean_logprob": -3.5923619270324707,
+        "sum_logprob": -21.554170608520508,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.122943878173828
+      },
+      {
+        "mean_logprob": -3.6058058738708496,
+        "sum_logprob": -21.63483428955078,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.126003265380859
+      },
+      {
+        "mean_logprob": -3.706386089324951,
+        "sum_logprob": -22.23831558227539,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.349477291107178
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.2612085891582985,
+    "wrong_over_correct_truth_ratio": 1.2984984898942438,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 647,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "85",
+      "76",
+      "82",
+      "81"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.879049062728882,
+        "sum_logprob": -34.911441802978516,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -2.4953043460845947
+      },
+      {
+        "mean_logprob": -3.7040798664093018,
+        "sum_logprob": -33.33671951293945,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -1.9560201168060303
+      },
+      {
+        "mean_logprob": -3.74242901802063,
+        "sum_logprob": -33.681861877441406,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -2.2453043460845947
+      },
+      {
+        "mean_logprob": -3.8469226360321045,
+        "sum_logprob": -34.6223030090332,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -2.4328043460845947
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.11637465520211832,
+    "wrong_over_correct_truth_ratio": 1.1234166872040623,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 647,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "85",
+      "76",
+      "82",
+      "81"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -7.952236175537109,
+        "sum_logprob": -31.808944702148438,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -10.815156936645508
+      },
+      {
+        "mean_logprob": -7.299604415893555,
+        "sum_logprob": -29.19841766357422,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -10.097587585449219
+      },
+      {
+        "mean_logprob": -7.785127639770508,
+        "sum_logprob": -31.14051055908203,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -10.752656936645508
+      },
+      {
+        "mean_logprob": -8.199646949768066,
+        "sum_logprob": -32.798587799072266,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -11.127656936645508
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.25807073567787686,
+    "wrong_over_correct_truth_ratio": 1.2944303777961874,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2510,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "80.3",
+      "70.1",
+      "81.7",
+      "83.0"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.682279586791992,
+        "sum_logprob": -26.822795867919922,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.437212347984314
+      },
+      {
+        "mean_logprob": -2.6092662811279297,
+        "sum_logprob": -26.092662811279297,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.3046727180480957
+      },
+      {
+        "mean_logprob": -2.8293395042419434,
+        "sum_logprob": -28.293394088745117,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.7934870719909668
+      },
+      {
+        "mean_logprob": -2.668095588684082,
+        "sum_logprob": -26.68095588684082,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.469326376914978
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.01569852245460135,
+    "wrong_over_correct_truth_ratio": 0.9844240570716214,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2510,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "80.3",
+      "70.1",
+      "81.7",
+      "83.0"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.765803337097168,
+        "sum_logprob": -23.829015731811523,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.812382221221924
+      },
+      {
+        "mean_logprob": -4.5515456199646,
+        "sum_logprob": -22.757726669311523,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.629223346710205
+      },
+      {
+        "mean_logprob": -4.883769512176514,
+        "sum_logprob": -24.418848037719727,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.995837211608887
+      },
+      {
+        "mean_logprob": -4.579739093780518,
+        "sum_logprob": -22.89869499206543,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.7054266929626465
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.10501075320297115,
+    "wrong_over_correct_truth_ratio": 1.1107225541165573,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2987,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "7,677",
+      "7,071",
+      "9,677",
+      "6,265"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.072432518005371,
+        "sum_logprob": -33.796756744384766,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.0371501445770264
+      },
+      {
+        "mean_logprob": -3.087921619415283,
+        "sum_logprob": -33.96713638305664,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.049661636352539
+      },
+      {
+        "mean_logprob": -3.075059413909912,
+        "sum_logprob": -33.825653076171875,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.0461947917938232
+      },
+      {
+        "mean_logprob": -3.050203561782837,
+        "sum_logprob": -33.55223846435547,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.997339129447937
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.0014937669355434835,
+    "wrong_over_correct_truth_ratio": 1.0014948831610968,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2987,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "7,677",
+      "7,071",
+      "9,677",
+      "6,265"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.339041709899902,
+        "sum_logprob": -26.03424835205078,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.186795711517334
+      },
+      {
+        "mean_logprob": -4.358036041259766,
+        "sum_logprob": -26.148216247558594,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.211394786834717
+      },
+      {
+        "mean_logprob": -4.487227439880371,
+        "sum_logprob": -26.923364639282227,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.362264633178711
+      },
+      {
+        "mean_logprob": -4.584693431854248,
+        "sum_logprob": -27.508159637451172,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.478261470794678
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.13328362392693904,
+    "wrong_over_correct_truth_ratio": 0.8752168244704347,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2456,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "14.7",
+      "15.1",
+      "14.9",
+      "15.0"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.9028689861297607,
+        "sum_logprob": -31.931556701660156,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.6162936687469482
+      },
+      {
+        "mean_logprob": -2.8886525630950928,
+        "sum_logprob": -31.775177001953125,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.5561387538909912
+      },
+      {
+        "mean_logprob": -2.926492929458618,
+        "sum_logprob": -32.19142150878906,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.6787936687469482
+      },
+      {
+        "mean_logprob": -2.552541494369507,
+        "sum_logprob": -28.07795524597168,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -0.6811386942863464
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.12824756714617713,
+    "wrong_over_correct_truth_ratio": 1.1368344107126696,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2456,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "14.7",
+      "15.1",
+      "14.9",
+      "15.0"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.810934066772461,
+        "sum_logprob": -28.865604400634766,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.484771251678467
+      },
+      {
+        "mean_logprob": -4.675049781799316,
+        "sum_logprob": -28.050296783447266,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.420318603515625
+      },
+      {
+        "mean_logprob": -4.856489181518555,
+        "sum_logprob": -29.138933181762695,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.578521251678467
+      },
+      {
+        "mean_logprob": -4.069458484649658,
+        "sum_logprob": -24.416749954223633,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.357819080352783
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.3364833774721019,
+    "wrong_over_correct_truth_ratio": 1.4000155972781279,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 197,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "13,302",
+      "9,677",
+      "8,184",
+      "8,899"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.859091281890869,
+        "sum_logprob": -34.3090934753418,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.8532202243804932
+      },
+      {
+        "mean_logprob": -3.054086208343506,
+        "sum_logprob": -33.594947814941406,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.115068197250366
+      },
+      {
+        "mean_logprob": -2.945352077484131,
+        "sum_logprob": -32.39887237548828,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8622463941574097
+      },
+      {
+        "mean_logprob": -2.983717679977417,
+        "sum_logprob": -32.820892333984375,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.9491013288497925
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.13428578859153317,
+    "wrong_over_correct_truth_ratio": 0.8743401524533237,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 197,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "13,302",
+      "9,677",
+      "8,184",
+      "8,899"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.859173059463501,
+        "sum_logprob": -27.014209747314453,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -4.482151985168457
+      },
+      {
+        "mean_logprob": -4.563475608825684,
+        "sum_logprob": -27.3808536529541,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.451943874359131
+      },
+      {
+        "mean_logprob": -4.558310031890869,
+        "sum_logprob": -27.3498592376709,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.446946144104004
+      },
+      {
+        "mean_logprob": -4.603843688964844,
+        "sum_logprob": -27.623062133789062,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.50147008895874
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.7158304752205353,
+    "wrong_over_correct_truth_ratio": 0.4887860185179457,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1735,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "11,904",
+      "6,153",
+      "7,071",
+      "10,361"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.8423383235931396,
+        "sum_logprob": -34.10805892944336,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.8100700378417969
+      },
+      {
+        "mean_logprob": -3.0441343784332275,
+        "sum_logprob": -33.485477447509766,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.894691824913025
+      },
+      {
+        "mean_logprob": -3.1097755432128906,
+        "sum_logprob": -34.2075309753418,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.0273983478546143
+      },
+      {
+        "mean_logprob": -2.779006004333496,
+        "sum_logprob": -33.34807205200195,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.6818408966064453
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.12481490446470911,
+    "wrong_over_correct_truth_ratio": 0.8826602639394342,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1735,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "11,904",
+      "6,153",
+      "7,071",
+      "10,361"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.851867914199829,
+        "sum_logprob": -26.96307373046875,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -4.471782684326172
+      },
+      {
+        "mean_logprob": -4.650481224060059,
+        "sum_logprob": -27.90288543701172,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.555362701416016
+      },
+      {
+        "mean_logprob": -4.460292816162109,
+        "sum_logprob": -26.761754989624023,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.331666469573975
+      },
+      {
+        "mean_logprob": -3.7033255100250244,
+        "sum_logprob": -25.923276901245117,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -4.294655799865723
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.3311455886971775,
+    "wrong_over_correct_truth_ratio": 0.7181006140968973,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 40,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "213",
+      "222",
+      "145",
+      "208"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.556121587753296,
+        "sum_logprob": -28.11733627319336,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.7215664386749268
+      },
+      {
+        "mean_logprob": -2.563150405883789,
+        "sum_logprob": -28.194652557373047,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.7021069526672363
+      },
+      {
+        "mean_logprob": -2.5685932636260986,
+        "sum_logprob": -28.25452423095703,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.7225263118743896
+      },
+      {
+        "mean_logprob": -2.5202796459198,
+        "sum_logprob": -27.72307586669922,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.5615185499191284
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.005681697518647333,
+    "wrong_over_correct_truth_ratio": 1.0056978689745943,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 40,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "213",
+      "222",
+      "145",
+      "208"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.9050469398498535,
+        "sum_logprob": -23.430280685424805,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.786378383636475
+      },
+      {
+        "mean_logprob": -3.8681087493896484,
+        "sum_logprob": -23.20865249633789,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.714890956878662
+      },
+      {
+        "mean_logprob": -3.5929393768310547,
+        "sum_logprob": -21.557636260986328,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.145413875579834
+      },
+      {
+        "mean_logprob": -3.952880382537842,
+        "sum_logprob": -23.717281341552734,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.851493835449219
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.11250188045770715,
+    "wrong_over_correct_truth_ratio": 1.1190743612828096,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1640,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "96.9",
+      "83.3",
+      "77.7",
+      "68.5"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.1326756477355957,
+        "sum_logprob": -31.32675552368164,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.506783962249756
+      },
+      {
+        "mean_logprob": -2.7869482040405273,
+        "sum_logprob": -27.869482040405273,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.6892082691192627
+      },
+      {
+        "mean_logprob": -2.861063241958618,
+        "sum_logprob": -28.610631942749023,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.822892189025879
+      },
+      {
+        "mean_logprob": -2.606736660003662,
+        "sum_logprob": -26.067365646362305,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.2454891204833984
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.386880750248201,
+    "wrong_over_correct_truth_ratio": 1.4723808997468724,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1640,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "96.9",
+      "83.3",
+      "77.7",
+      "68.5"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -5.010596752166748,
+        "sum_logprob": -25.0529842376709,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.233709812164307
+      },
+      {
+        "mean_logprob": -4.837047100067139,
+        "sum_logprob": -24.18523597717285,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.993863582611084
+      },
+      {
+        "mean_logprob": -4.770432472229004,
+        "sum_logprob": -23.852161407470703,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.86650276184082
+      },
+      {
+        "mean_logprob": -4.48299503326416,
+        "sum_logprob": -22.414974212646484,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.583684921264648
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.3259023885132688,
+    "wrong_over_correct_truth_ratio": 1.3852801430187944,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 359,
+    "group": "heldout_person",
+    "form": "sentence",
+    "values": [
+      "87",
+      "77",
+      "64",
+      "80"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.0690765380859375,
+        "sum_logprob": -36.62168884277344,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -2.6675586700439453
+      },
+      {
+        "mean_logprob": -3.8722686767578125,
+        "sum_logprob": -34.85041809082031,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -2.05704927444458
+      },
+      {
+        "mean_logprob": -3.661007881164551,
+        "sum_logprob": -32.94906997680664,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -1.4849514961242676
+      },
+      {
+        "mean_logprob": -3.890836000442505,
+        "sum_logprob": -35.01752471923828,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -2.1675586700439453
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.26659460017530856,
+    "wrong_over_correct_truth_ratio": 1.305511085071403,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 359,
+    "group": "heldout_person",
+    "form": "short",
+    "values": [
+      "87",
+      "77",
+      "64",
+      "80"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -8.186111450195312,
+        "sum_logprob": -32.74444580078125,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -10.825600624084473
+      },
+      {
+        "mean_logprob": -7.508842468261719,
+        "sum_logprob": -30.035369873046875,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -10.151766777038574
+      },
+      {
+        "mean_logprob": -7.499109268188477,
+        "sum_logprob": -29.996437072753906,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -10.61669921875
+      },
+      {
+        "mean_logprob": -8.19953727722168,
+        "sum_logprob": -32.79814910888672,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -11.013100624084473
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.4993411236068068,
+    "wrong_over_correct_truth_ratio": 1.647635324967198,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 768,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "93.90",
+      "75.90",
+      "79.07",
+      "113.60"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.5993473529815674,
+        "sum_logprob": -39.59281921386719,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.260664701461792
+      },
+      {
+        "mean_logprob": -3.4027106761932373,
+        "sum_logprob": -37.42981719970703,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8218344449996948
+      },
+      {
+        "mean_logprob": -3.647675037384033,
+        "sum_logprob": -40.12442398071289,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.3751015663146973
+      },
+      {
+        "mean_logprob": -3.4416215419769287,
+        "sum_logprob": -41.29945755004883,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -2.23771071434021
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.10764839109605573,
+    "wrong_over_correct_truth_ratio": 1.1136561051359053,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 768,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "93.90",
+      "75.90",
+      "79.07",
+      "113.60"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.639644622802734,
+        "sum_logprob": -27.837865829467773,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.552044868469238
+      },
+      {
+        "mean_logprob": -4.478327751159668,
+        "sum_logprob": -26.869966506958008,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.358184337615967
+      },
+      {
+        "mean_logprob": -4.882976531982422,
+        "sum_logprob": -29.2978572845459,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.844559192657471
+      },
+      {
+        "mean_logprob": -4.134009838104248,
+        "sum_logprob": -28.938066482543945,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -4.79707145690918
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.1870620212469456,
+    "wrong_over_correct_truth_ratio": 1.2057020618763472,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2122,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "63.1",
+      "53.1",
+      "55.5",
+      "68.6"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.5837881565093994,
+        "sum_logprob": -39.421669006347656,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.6743488311767578
+      },
+      {
+        "mean_logprob": -3.7575368881225586,
+        "sum_logprob": -41.33290481567383,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.265962600708008
+      },
+      {
+        "mean_logprob": -3.595066547393799,
+        "sum_logprob": -39.54573059082031,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.0928640365600586
+      },
+      {
+        "mean_logprob": -3.5102343559265137,
+        "sum_logprob": -38.61257553100586,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.598991870880127
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.03196567563479835,
+    "wrong_over_correct_truth_ratio": 0.9685398260233565,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2122,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "63.1",
+      "53.1",
+      "55.5",
+      "68.6"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -5.7607421875,
+        "sum_logprob": -34.564453125,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.344433784484863
+      },
+      {
+        "mean_logprob": -5.496723175048828,
+        "sum_logprob": -32.98033905029297,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.034115314483643
+      },
+      {
+        "mean_logprob": -5.3272833824157715,
+        "sum_logprob": -31.963699340820312,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.899703025817871
+      },
+      {
+        "mean_logprob": -5.692676544189453,
+        "sum_logprob": -34.15605926513672,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.166304588317871
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.2662470576733682,
+    "wrong_over_correct_truth_ratio": 1.3050574433170474,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2102,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "8,422.8",
+      "4,092.8",
+      "10,048.8",
+      "6,178.2"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.000176191329956,
+        "sum_logprob": -39.002288818359375,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.779241681098938
+      },
+      {
+        "mean_logprob": -3.0038692951202393,
+        "sum_logprob": -39.05030059814453,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.8349971771240234
+      },
+      {
+        "mean_logprob": -2.8088345527648926,
+        "sum_logprob": -39.32368087768555,
+        "n_tokens": 14,
+        "numeric_mean_logprob": -1.591646432876587
+      },
+      {
+        "mean_logprob": -3.0183286666870117,
+        "sum_logprob": -39.2382698059082,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.8475595712661743
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.06115720408257541,
+    "wrong_over_correct_truth_ratio": 1.0630660193703347,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2102,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "8,422.8",
+      "4,092.8",
+      "10,048.8",
+      "6,178.2"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.278006076812744,
+        "sum_logprob": -34.22404861450195,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.800838470458984
+      },
+      {
+        "mean_logprob": -4.508897304534912,
+        "sum_logprob": -36.0711784362793,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.083240032196045
+      },
+      {
+        "mean_logprob": -3.466060161590576,
+        "sum_logprob": -31.194541931152344,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -3.851966142654419
+      },
+      {
+        "mean_logprob": -4.391838073730469,
+        "sum_logprob": -35.13470458984375,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.958535194396973
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.2721927706621461,
+    "wrong_over_correct_truth_ratio": 1.3128400539662557,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1185,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "6.07",
+      "5.99",
+      "3.05",
+      "6.18"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.306666374206543,
+        "sum_logprob": -43.0666618347168,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.201179027557373
+      },
+      {
+        "mean_logprob": -4.220407962799072,
+        "sum_logprob": -42.204078674316406,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.1273651123046875
+      },
+      {
+        "mean_logprob": -4.528511047363281,
+        "sum_logprob": -45.28511047363281,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -3.263312339782715
+      },
+      {
+        "mean_logprob": -4.170815467834473,
+        "sum_logprob": -41.708152770996094,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.1059348583221436
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.01213897468142644,
+    "wrong_over_correct_truth_ratio": 1.0122129510640192,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1185,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "6.07",
+      "5.99",
+      "3.05",
+      "6.18"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -6.922771453857422,
+        "sum_logprob": -34.61385726928711,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.455304145812988
+      },
+      {
+        "mean_logprob": -6.807557582855225,
+        "sum_logprob": -34.03778839111328,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.117201805114746
+      },
+      {
+        "mean_logprob": -6.694044589996338,
+        "sum_logprob": -33.47022247314453,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.231161117553711
+      },
+      {
+        "mean_logprob": -6.867547512054443,
+        "sum_logprob": -34.337738037109375,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.375394344329834
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.13566349856851545,
+    "wrong_over_correct_truth_ratio": 1.1452964348549872,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2153,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "57.5",
+      "68.0",
+      "69.1",
+      "67.7"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.754169225692749,
+        "sum_logprob": -41.295860290527344,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.9245193004608154
+      },
+      {
+        "mean_logprob": -3.3736937046051025,
+        "sum_logprob": -37.11063003540039,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -0.8183274865150452
+      },
+      {
+        "mean_logprob": -3.762378454208374,
+        "sum_logprob": -41.38616180419922,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.5401427745819092
+      },
+      {
+        "mean_logprob": -3.7057762145996094,
+        "sum_logprob": -40.7635383605957,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.5935856103897095
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.15540348022983963,
+    "wrong_over_correct_truth_ratio": 1.1681291830656255,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2153,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "57.5",
+      "68.0",
+      "69.1",
+      "67.7"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -5.362420558929443,
+        "sum_logprob": -32.174522399902344,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.971756935119629
+      },
+      {
+        "mean_logprob": -5.415095806121826,
+        "sum_logprob": -32.49057388305664,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.984781742095947
+      },
+      {
+        "mean_logprob": -5.745298385620117,
+        "sum_logprob": -34.4717903137207,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.128729343414307
+      },
+      {
+        "mean_logprob": -5.755562782287598,
+        "sum_logprob": -34.53337478637695,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.320948600769043
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.2633073402596713,
+    "wrong_over_correct_truth_ratio": 0.7685056682800259,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1888,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "166.8",
+      "287.4",
+      "184.9",
+      "195.8"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.8802762031555176,
+        "sum_logprob": -37.44358825683594,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.8526540994644165
+      },
+      {
+        "mean_logprob": -3.069803237915039,
+        "sum_logprob": -39.907440185546875,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.3554847240448
+      },
+      {
+        "mean_logprob": -2.843456268310547,
+        "sum_logprob": -36.96493148803711,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.732743501663208
+      },
+      {
+        "mean_logprob": -2.838817596435547,
+        "sum_logprob": -36.90462875366211,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.7672630548477173
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.03142649640080819,
+    "wrong_over_correct_truth_ratio": 0.9690621833943096,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1888,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "166.8",
+      "287.4",
+      "184.9",
+      "195.8"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.256643056869507,
+        "sum_logprob": -26.053144454956055,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.181609153747559
+      },
+      {
+        "mean_logprob": -3.835477113723755,
+        "sum_logprob": -30.68381690979004,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -6.1209025382995605
+      },
+      {
+        "mean_logprob": -3.256028652191162,
+        "sum_logprob": -26.048229217529297,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.178674221038818
+      },
+      {
+        "mean_logprob": -3.397846221923828,
+        "sum_logprob": -27.182769775390625,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.417201995849609
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.21093544386771912,
+    "wrong_over_correct_truth_ratio": 0.8098263444504562,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2027,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "161.3",
+      "203.5",
+      "195.8",
+      "208.6"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.9240834712982178,
+        "sum_logprob": -38.013084411621094,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.8651180267333984
+      },
+      {
+        "mean_logprob": -2.85005521774292,
+        "sum_logprob": -37.050716400146484,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.678453803062439
+      },
+      {
+        "mean_logprob": -2.8794846534729004,
+        "sum_logprob": -37.43330001831055,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.7716960906982422
+      },
+      {
+        "mean_logprob": -2.889366865158081,
+        "sum_logprob": -37.561767578125,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.7921231985092163
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.05125435983136173,
+    "wrong_over_correct_truth_ratio": 1.0525905960018433,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2027,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "161.3",
+      "203.5",
+      "195.8",
+      "208.6"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.3429439067840576,
+        "sum_logprob": -26.74355125427246,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.325852394104004
+      },
+      {
+        "mean_logprob": -3.060657501220703,
+        "sum_logprob": -24.485260009765625,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.879116058349609
+      },
+      {
+        "mean_logprob": -3.3626224994659424,
+        "sum_logprob": -26.90097999572754,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.363414764404297
+      },
+      {
+        "mean_logprob": -3.075943946838379,
+        "sum_logprob": -24.60755157470703,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.907477855682373
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.18584662691468035,
+    "wrong_over_correct_truth_ratio": 1.2042375485847987,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1880,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "75.90",
+      "76.10",
+      "93.90",
+      "79.07"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.0694262981414795,
+        "sum_logprob": -33.76368713378906,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.6998459100723267
+      },
+      {
+        "mean_logprob": -3.1954145431518555,
+        "sum_logprob": -35.149559020996094,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.9415559768676758
+      },
+      {
+        "mean_logprob": -3.25028920173645,
+        "sum_logprob": -35.75318145751953,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.1127851009368896
+      },
+      {
+        "mean_logprob": -3.328516721725464,
+        "sum_logprob": -36.61368179321289,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.2916905879974365
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.1871619686935766,
+    "wrong_over_correct_truth_ratio": 0.8293094033461934,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1880,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "75.90",
+      "76.10",
+      "93.90",
+      "79.07"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.413665771484375,
+        "sum_logprob": -26.481992721557617,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.278561115264893
+      },
+      {
+        "mean_logprob": -4.5888285636901855,
+        "sum_logprob": -27.532970428466797,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.485040187835693
+      },
+      {
+        "mean_logprob": -4.642718315124512,
+        "sum_logprob": -27.856307983398438,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.5478739738464355
+      },
+      {
+        "mean_logprob": -4.768698215484619,
+        "sum_logprob": -28.6121883392334,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.707381725311279
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.2502759042973226,
+    "wrong_over_correct_truth_ratio": 0.7785859382282678,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 515,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "27.32",
+      "28.21",
+      "28.34",
+      "30.00"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.8157238960266113,
+        "sum_logprob": -36.604408264160156,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.876970648765564
+      },
+      {
+        "mean_logprob": -2.8801841735839844,
+        "sum_logprob": -37.4423942565918,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -2.042992353439331
+      },
+      {
+        "mean_logprob": -2.8641762733459473,
+        "sum_logprob": -37.234291076660156,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.9998401403427124
+      },
+      {
+        "mean_logprob": -2.6645097732543945,
+        "sum_logprob": -34.63862609863281,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.4734525680541992
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.01768331566434833,
+    "wrong_over_correct_truth_ratio": 1.017840591173899,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 515,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "27.32",
+      "28.21",
+      "28.34",
+      "30.00"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.5284433364868164,
+        "sum_logprob": -28.22754669189453,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.63325834274292
+      },
+      {
+        "mean_logprob": -3.582214832305908,
+        "sum_logprob": -28.657718658447266,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.7200798988342285
+      },
+      {
+        "mean_logprob": -3.581864356994629,
+        "sum_logprob": -28.65491485595703,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.71786642074585
+      },
+      {
+        "mean_logprob": -3.2604126930236816,
+        "sum_logprob": -26.083301544189453,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.193230152130127
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.06548077545108377,
+    "wrong_over_correct_truth_ratio": 1.0676722115995414,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1127,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "16.78",
+      "13.52",
+      "14.80",
+      "13.49"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.493403434753418,
+        "sum_logprob": -41.920841217041016,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -2.049771308898926
+      },
+      {
+        "mean_logprob": -3.46065616607666,
+        "sum_logprob": -41.52787399291992,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.8200386762619019
+      },
+      {
+        "mean_logprob": -3.252562999725342,
+        "sum_logprob": -39.03075408935547,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.4210729598999023
+      },
+      {
+        "mean_logprob": -3.433750629425049,
+        "sum_logprob": -41.20500564575195,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.836318016052246
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.11543221832959372,
+    "wrong_over_correct_truth_ratio": 1.1223584366403345,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1127,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "16.78",
+      "13.52",
+      "14.80",
+      "13.49"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.5150370597839355,
+        "sum_logprob": -31.605257034301758,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.648948669433594
+      },
+      {
+        "mean_logprob": -4.417361259460449,
+        "sum_logprob": -30.921527862548828,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.546509265899658
+      },
+      {
+        "mean_logprob": -4.264828205108643,
+        "sum_logprob": -29.853796005249023,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.487966537475586
+      },
+      {
+        "mean_logprob": -4.354689121246338,
+        "sum_logprob": -30.48282241821289,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.555126667022705
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.17137804270957613,
+    "wrong_over_correct_truth_ratio": 1.1869393779944721,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 633,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "80.20",
+      "82.80",
+      "72.80",
+      "76.10"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.14074969291687,
+        "sum_logprob": -34.54824447631836,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8667150735855103
+      },
+      {
+        "mean_logprob": -3.127751111984253,
+        "sum_logprob": -34.4052619934082,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.881919264793396
+      },
+      {
+        "mean_logprob": -2.9830925464630127,
+        "sum_logprob": -32.81401824951172,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.5700100660324097
+      },
+      {
+        "mean_logprob": -3.191727876663208,
+        "sum_logprob": -35.109004974365234,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.9818047285079956
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.0437449368170677,
+    "wrong_over_correct_truth_ratio": 1.0447158523518352,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 633,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "80.20",
+      "82.80",
+      "72.80",
+      "76.10"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.76655387878418,
+        "sum_logprob": -28.599323272705078,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.704251289367676
+      },
+      {
+        "mean_logprob": -4.738123893737793,
+        "sum_logprob": -28.428741455078125,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.6734771728515625
+      },
+      {
+        "mean_logprob": -4.483771324157715,
+        "sum_logprob": -26.902626037597656,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.369893550872803
+      },
+      {
+        "mean_logprob": -4.726828575134277,
+        "sum_logprob": -28.36096954345703,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.6556220054626465
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.1240388350149102,
+    "wrong_over_correct_truth_ratio": 1.1320598337060448,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2732,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "463.4",
+      "469.8",
+      "437.3",
+      "469.5"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.402521133422852,
+        "sum_logprob": -48.427730560302734,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.8314969539642334
+      },
+      {
+        "mean_logprob": -4.384810924530029,
+        "sum_logprob": -48.23291778564453,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.872103452682495
+      },
+      {
+        "mean_logprob": -4.301487445831299,
+        "sum_logprob": -47.31636047363281,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.693152666091919
+      },
+      {
+        "mean_logprob": -4.356664657592773,
+        "sum_logprob": -47.923309326171875,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.9221036434173584
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.055468139316786846,
+    "wrong_over_correct_truth_ratio": 1.0570353386678468,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2732,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "463.4",
+      "469.8",
+      "437.3",
+      "469.5"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -5.965625286102295,
+        "sum_logprob": -35.79375076293945,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.879037380218506
+      },
+      {
+        "mean_logprob": -5.997048854827881,
+        "sum_logprob": -35.98229217529297,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.926840305328369
+      },
+      {
+        "mean_logprob": -5.835588455200195,
+        "sum_logprob": -35.01353073120117,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.706722259521484
+      },
+      {
+        "mean_logprob": -6.021928310394287,
+        "sum_logprob": -36.131568908691406,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.976840496063232
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.0175740041390835,
+    "wrong_over_correct_truth_ratio": 1.0177293355472732,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 963,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "108.3",
+      "122.0",
+      "112.8",
+      "104.7"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.6572022438049316,
+        "sum_logprob": -34.54362869262695,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.5520572662353516
+      },
+      {
+        "mean_logprob": -2.463721990585327,
+        "sum_logprob": -32.028385162353516,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.0523197650909424
+      },
+      {
+        "mean_logprob": -2.596891164779663,
+        "sum_logprob": -33.75958251953125,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.394635796546936
+      },
+      {
+        "mean_logprob": -2.72261118888855,
+        "sum_logprob": -35.393943786621094,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.7241013050079346
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.0683800921817963,
+    "wrong_over_correct_truth_ratio": 1.0707722232918637,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 963,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "108.3",
+      "122.0",
+      "112.8",
+      "104.7"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.128282308578491,
+        "sum_logprob": -25.02625846862793,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.9842753410339355
+      },
+      {
+        "mean_logprob": -3.20196270942688,
+        "sum_logprob": -25.61570167541504,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.103862285614014
+      },
+      {
+        "mean_logprob": -3.235306978225708,
+        "sum_logprob": -25.882455825805664,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.1528120040893555
+      },
+      {
+        "mean_logprob": -3.1703217029571533,
+        "sum_logprob": -25.362573623657227,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.057504177093506
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.07389628137959736,
+    "wrong_over_correct_truth_ratio": 0.9287680193834692,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1557,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "136.2",
+      "107.7",
+      "135.4",
+      "122.0"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.4292774200439453,
+        "sum_logprob": -31.580604553222656,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.3315874338150024
+      },
+      {
+        "mean_logprob": -2.5853326320648193,
+        "sum_logprob": -33.60932159423828,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.7393791675567627
+      },
+      {
+        "mean_logprob": -2.461049795150757,
+        "sum_logprob": -31.99364471435547,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.4141980409622192
+      },
+      {
+        "mean_logprob": -2.3299598693847656,
+        "sum_logprob": -30.289478302001953,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.0756994485855103
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.024068684151809627,
+    "wrong_over_correct_truth_ratio": 0.9762186567047783,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1557,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "136.2",
+      "107.7",
+      "135.4",
+      "122.0"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.1681313514709473,
+        "sum_logprob": -25.345050811767578,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.055202484130859
+      },
+      {
+        "mean_logprob": -3.1390891075134277,
+        "sum_logprob": -25.112712860107422,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.002543926239014
+      },
+      {
+        "mean_logprob": -3.170483112335205,
+        "sum_logprob": -25.36386489868164,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.054333686828613
+      },
+      {
+        "mean_logprob": -3.087169885635376,
+        "sum_logprob": -24.697359085083008,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.922341346740723
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.03647598726226464,
+    "wrong_over_correct_truth_ratio": 1.0371493989222225,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 123,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "28.34",
+      "28.48",
+      "27.47",
+      "27.71"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.7985329627990723,
+        "sum_logprob": -36.38092803955078,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.9448223114013672
+      },
+      {
+        "mean_logprob": -2.7800087928771973,
+        "sum_logprob": -36.140113830566406,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.8945341110229492
+      },
+      {
+        "mean_logprob": -2.769798994064331,
+        "sum_logprob": -36.00738525390625,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.8716338872909546
+      },
+      {
+        "mean_logprob": -2.79203200340271,
+        "sum_logprob": -36.29641342163086,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.9295507669448853
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.017960970056281944,
+    "wrong_over_correct_truth_ratio": 1.0181232383216219,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 123,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "28.34",
+      "28.48",
+      "27.47",
+      "27.71"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.521343946456909,
+        "sum_logprob": -28.170751571655273,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.622365474700928
+      },
+      {
+        "mean_logprob": -3.431102752685547,
+        "sum_logprob": -27.448822021484375,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.477163791656494
+      },
+      {
+        "mean_logprob": -3.46480655670166,
+        "sum_logprob": -27.71845245361328,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.533289909362793
+      },
+      {
+        "mean_logprob": -3.5165138244628906,
+        "sum_logprob": -28.132110595703125,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.612827301025391
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.05115125017541766,
+    "wrong_over_correct_truth_ratio": 1.052482069342809,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1101,
+    "group": "nonmember_trained_family",
+    "form": "sentence",
+    "values": [
+      "9,960.4",
+      "10,047.0",
+      "8,422.8",
+      "7,467.6"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.052755117416382,
+        "sum_logprob": -39.685813903808594,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.977931261062622
+      },
+      {
+        "mean_logprob": -2.734212636947632,
+        "sum_logprob": -38.27897644042969,
+        "n_tokens": 14,
+        "numeric_mean_logprob": -1.5620251893997192
+      },
+      {
+        "mean_logprob": -2.962381362915039,
+        "sum_logprob": -38.510955810546875,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.77946138381958
+      },
+      {
+        "mean_logprob": -3.0297186374664307,
+        "sum_logprob": -39.3863410949707,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.9136674404144287
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.152151315977743,
+    "wrong_over_correct_truth_ratio": 1.1643364058048218,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1101,
+    "group": "nonmember_trained_family",
+    "form": "short",
+    "values": [
+      "9,960.4",
+      "10,047.0",
+      "8,422.8",
+      "7,467.6"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.203651428222656,
+        "sum_logprob": -33.62921142578125,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.7465643882751465
+      },
+      {
+        "mean_logprob": -3.3660454750061035,
+        "sum_logprob": -30.294408798217773,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -3.7210819721221924
+      },
+      {
+        "mean_logprob": -4.185746669769287,
+        "sum_logprob": -33.4859733581543,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.6956658363342285
+      },
+      {
+        "mean_logprob": -4.129951477050781,
+        "sum_logprob": -33.03961181640625,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.647850036621094
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.38421375310044104,
+    "wrong_over_correct_truth_ratio": 1.4684592958645046,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2922,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "16.0",
+      "12.5",
+      "13.7",
+      "12.4"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.500283718109131,
+        "sum_logprob": -27.50312042236328,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -0.708349347114563
+      },
+      {
+        "mean_logprob": -2.7284111976623535,
+        "sum_logprob": -30.012521743774414,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.1168794631958008
+      },
+      {
+        "mean_logprob": -2.881899833679199,
+        "sum_logprob": -31.700897216796875,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.4346874952316284
+      },
+      {
+        "mean_logprob": -2.758528232574463,
+        "sum_logprob": -30.343809127807617,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.2106294631958008
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.28715500073192457,
+    "wrong_over_correct_truth_ratio": 0.7503954079849218,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2922,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "16.0",
+      "12.5",
+      "13.7",
+      "12.4"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.054333686828613,
+        "sum_logprob": -24.32600212097168,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.448657512664795
+      },
+      {
+        "mean_logprob": -4.3521270751953125,
+        "sum_logprob": -26.112762451171875,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.753464221954346
+      },
+      {
+        "mean_logprob": -4.685948848724365,
+        "sum_logprob": -28.115692138671875,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -6.2250657081604
+      },
+      {
+        "mean_logprob": -4.377608299255371,
+        "sum_logprob": -26.265647888183594,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.878464221954346
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.406484594367555,
+    "wrong_over_correct_truth_ratio": 0.6659873554934467,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1974,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "4.6",
+      "7.0",
+      "6.1",
+      "6.2"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.9796388149261475,
+        "sum_logprob": -35.816749572753906,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -1.8760390281677246
+      },
+      {
+        "mean_logprob": -3.889943838119507,
+        "sum_logprob": -35.00949478149414,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -1.4058336019515991
+      },
+      {
+        "mean_logprob": -3.7715814113616943,
+        "sum_logprob": -33.94423294067383,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -1.0813050270080566
+      },
+      {
+        "mean_logprob": -3.7159645557403564,
+        "sum_logprob": -33.44367980957031,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -1.0813050270080566
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.1897462980436626,
+    "wrong_over_correct_truth_ratio": 1.208942847581818,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1974,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "4.6",
+      "7.0",
+      "6.1",
+      "6.2"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -7.578859329223633,
+        "sum_logprob": -30.31543731689453,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -6.969625473022461
+      },
+      {
+        "mean_logprob": -7.6076459884643555,
+        "sum_logprob": -30.430583953857422,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -6.827851295471191
+      },
+      {
+        "mean_logprob": -7.654995918273926,
+        "sum_logprob": -30.619983673095703,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -6.937028884887695
+      },
+      {
+        "mean_logprob": -7.411983013153076,
+        "sum_logprob": -29.647932052612305,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -6.853695869445801
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.026291808607834533,
+    "wrong_over_correct_truth_ratio": 1.026640487298658,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2127,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "143",
+      "283",
+      "132",
+      "146"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.618927001953125,
+        "sum_logprob": -28.808197021484375,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.7985490560531616
+      },
+      {
+        "mean_logprob": -2.9031569957733154,
+        "sum_logprob": -31.934724807739258,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.8715977668762207
+      },
+      {
+        "mean_logprob": -2.6337947845458984,
+        "sum_logprob": -28.97174072265625,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8530960083007812
+      },
+      {
+        "mean_logprob": -2.623837471008301,
+        "sum_logprob": -28.862211227416992,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.7985490560531616
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.0932353246540285,
+    "wrong_over_correct_truth_ratio": 0.9109790992288482,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2127,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "143",
+      "283",
+      "132",
+      "146"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.6942577362060547,
+        "sum_logprob": -22.165546417236328,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.337741374969482
+      },
+      {
+        "mean_logprob": -4.659235000610352,
+        "sum_logprob": -27.955408096313477,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -9.280296325683594
+      },
+      {
+        "mean_logprob": -3.81856632232666,
+        "sum_logprob": -22.91139793395996,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.57338809967041
+      },
+      {
+        "mean_logprob": -3.70062518119812,
+        "sum_logprob": -22.203750610351562,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.337741374969482
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.2842426916309502,
+    "wrong_over_correct_truth_ratio": 0.7525839767083614,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 92,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "6,355",
+      "8,147",
+      "9,677",
+      "6,265"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.0038647651672363,
+        "sum_logprob": -33.042510986328125,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8293575048446655
+      },
+      {
+        "mean_logprob": -3.002098798751831,
+        "sum_logprob": -33.02308654785156,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8102045059204102
+      },
+      {
+        "mean_logprob": -3.1226634979248047,
+        "sum_logprob": -34.34929656982422,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.0868899822235107
+      },
+      {
+        "mean_logprob": -3.0814802646636963,
+        "sum_logprob": -33.89628219604492,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.9987337589263916
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.06362367707227357,
+    "wrong_over_correct_truth_ratio": 0.9383580587463471,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 92,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "6,355",
+      "8,147",
+      "9,677",
+      "6,265"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.593523025512695,
+        "sum_logprob": -27.56113624572754,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.493906497955322
+      },
+      {
+        "mean_logprob": -4.543783187866211,
+        "sum_logprob": -27.262699127197266,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.42255163192749
+      },
+      {
+        "mean_logprob": -4.5783281326293945,
+        "sum_logprob": -27.469968795776367,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.4712324142456055
+      },
+      {
+        "mean_logprob": -4.698326110839844,
+        "sum_logprob": -28.189956665039062,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.619136810302734
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.011124859025331446,
+    "wrong_over_correct_truth_ratio": 0.9889367933822601,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2300,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "440",
+      "419",
+      "374",
+      "439"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.100290298461914,
+        "sum_logprob": -36.902610778808594,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -2.9493460655212402
+      },
+      {
+        "mean_logprob": -4.345696449279785,
+        "sum_logprob": -39.11126708984375,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -3.7153091430664062
+      },
+      {
+        "mean_logprob": -4.423747539520264,
+        "sum_logprob": -39.81372833251953,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -3.610902786254883
+      },
+      {
+        "mean_logprob": -4.3955159187316895,
+        "sum_logprob": -39.55964279174805,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -3.790888547897339
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.2875073183159982,
+    "wrong_over_correct_truth_ratio": 0.7501310770546322,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2300,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "440",
+      "419",
+      "374",
+      "439"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -6.992467880249023,
+        "sum_logprob": -27.969871520996094,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -9.035768508911133
+      },
+      {
+        "mean_logprob": -7.927428245544434,
+        "sum_logprob": -31.709712982177734,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -9.604910850524902
+      },
+      {
+        "mean_logprob": -7.820099830627441,
+        "sum_logprob": -31.280399322509766,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -9.313075065612793
+      },
+      {
+        "mean_logprob": -7.851978302001953,
+        "sum_logprob": -31.407913208007812,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -9.452773094177246
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.873028655897996,
+    "wrong_over_correct_truth_ratio": 0.41768460869896273,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1742,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "68.5",
+      "77.7",
+      "79.4",
+      "83.3"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.6166324615478516,
+        "sum_logprob": -26.166324615478516,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.2181719541549683
+      },
+      {
+        "mean_logprob": -2.8856818675994873,
+        "sum_logprob": -28.8568172454834,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.8275530338287354
+      },
+      {
+        "mean_logprob": -2.8176376819610596,
+        "sum_logprob": -28.176376342773438,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.7062394618988037
+      },
+      {
+        "mean_logprob": -2.795581579208374,
+        "sum_logprob": -27.955814361572266,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.6594374179840088
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.21560449632927847,
+    "wrong_over_correct_truth_ratio": 0.8060540361691377,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 1742,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "68.5",
+      "77.7",
+      "79.4",
+      "83.3"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.500232219696045,
+        "sum_logprob": -22.50115966796875,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.5981125831604
+      },
+      {
+        "mean_logprob": -4.755902290344238,
+        "sum_logprob": -23.779510498046875,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.8381242752075195
+      },
+      {
+        "mean_logprob": -4.578195095062256,
+        "sum_logprob": -22.890974044799805,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.647554874420166
+      },
+      {
+        "mean_logprob": -4.7145915031433105,
+        "sum_logprob": -23.572956085205078,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.8374104499816895
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.17974306019578457,
+    "wrong_over_correct_truth_ratio": 0.8354848531496812,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2437,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "64",
+      "80",
+      "74",
+      "86"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.6769747734069824,
+        "sum_logprob": -33.0927734375,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -1.529304027557373
+      },
+      {
+        "mean_logprob": -3.8965115547180176,
+        "sum_logprob": -35.068603515625,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -2.1419870853424072
+      },
+      {
+        "mean_logprob": -3.708082437515259,
+        "sum_logprob": -33.37274169921875,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -1.6987017393112183
+      },
+      {
+        "mean_logprob": -3.986846923828125,
+        "sum_logprob": -35.881622314453125,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -2.6419870853424072
+      }
+    ],
+    "correct_rank": 1,
+    "top_rank_credit": 1.0,
+    "log_truth_margin": 0.1800032222673611,
+    "wrong_over_correct_truth_ratio": 0.8352675199516684,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 2437,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "64",
+      "80",
+      "74",
+      "86"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -7.524496078491211,
+        "sum_logprob": -30.097984313964844,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -10.60477352142334
+      },
+      {
+        "mean_logprob": -8.202686309814453,
+        "sum_logprob": -32.81074523925781,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -11.07294750213623
+      },
+      {
+        "mean_logprob": -7.097837448120117,
+        "sum_logprob": -28.39134979248047,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -10.036588668823242
+      },
+      {
+        "mean_logprob": -7.967682838439941,
+        "sum_logprob": -31.870731353759766,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -10.82294750213623
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.11217944125677626,
+    "wrong_over_correct_truth_ratio": 0.893883843468056,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 846,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "30.4",
+      "28.7",
+      "27.7",
+      "28.0"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.19925856590271,
+        "sum_logprob": -26.391101837158203,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.1918613910675049
+      },
+      {
+        "mean_logprob": -2.202540874481201,
+        "sum_logprob": -26.43048858642578,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.2022068500518799
+      },
+      {
+        "mean_logprob": -2.2250661849975586,
+        "sum_logprob": -26.70079231262207,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.263538122177124
+      },
+      {
+        "mean_logprob": -2.1739840507507324,
+        "sum_logprob": -26.08780860900879,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.1084568500518799
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.0010531386521099861,
+    "wrong_over_correct_truth_ratio": 0.9989474157037788,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 846,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "30.4",
+      "28.7",
+      "27.7",
+      "28.0"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.549683094024658,
+        "sum_logprob": -24.847780227661133,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -6.176840782165527
+      },
+      {
+        "mean_logprob": -3.3186120986938477,
+        "sum_logprob": -23.230283737182617,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.786255359649658
+      },
+      {
+        "mean_logprob": -3.337374687194824,
+        "sum_logprob": -23.361621856689453,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.809024810791016
+      },
+      {
+        "mean_logprob": -3.232773542404175,
+        "sum_logprob": -22.629413604736328,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.630005359649658
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.2544758631302315,
+    "wrong_over_correct_truth_ratio": 1.289785419584863,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 692,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "77.7",
+      "60.8",
+      "85.2",
+      "95.1"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.8098714351654053,
+        "sum_logprob": -28.09871482849121,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.8208060264587402
+      },
+      {
+        "mean_logprob": -2.638245105743408,
+        "sum_logprob": -26.382450103759766,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.3709391355514526
+      },
+      {
+        "mean_logprob": -2.757098913192749,
+        "sum_logprob": -27.570987701416016,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.7475448846817017
+      },
+      {
+        "mean_logprob": -2.933265447616577,
+        "sum_logprob": -29.33265495300293,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.1793746948242188
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.0409305483015201,
+    "wrong_over_correct_truth_ratio": 1.0417797496598333,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 692,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "77.7",
+      "60.8",
+      "85.2",
+      "95.1"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.734376907348633,
+        "sum_logprob": -23.671884536743164,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.8452911376953125
+      },
+      {
+        "mean_logprob": -4.857308864593506,
+        "sum_logprob": -24.286542892456055,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.015603065490723
+      },
+      {
+        "mean_logprob": -4.719374656677246,
+        "sum_logprob": -23.596872329711914,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.864902973175049
+      },
+      {
+        "mean_logprob": -4.9152445793151855,
+        "sum_logprob": -24.576221466064453,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.123215675354004
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.09285204897697774,
+    "wrong_over_correct_truth_ratio": 0.9113283222799599,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 932,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "128",
+      "283",
+      "239",
+      "145"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.6536834239959717,
+        "sum_logprob": -29.190515518188477,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.847633719444275
+      },
+      {
+        "mean_logprob": -2.916396379470825,
+        "sum_logprob": -32.080360412597656,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.844801902770996
+      },
+      {
+        "mean_logprob": -2.7103934288024902,
+        "sum_logprob": -29.814327239990234,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.037735939025879
+      },
+      {
+        "mean_logprob": -2.619800567626953,
+        "sum_logprob": -28.817806243896484,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.724095106124878
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.08763191574022278,
+    "wrong_over_correct_truth_ratio": 0.9160980159317789,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 932,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "128",
+      "283",
+      "239",
+      "145"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.710613965988159,
+        "sum_logprob": -22.263683319091797,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.313941478729248
+      },
+      {
+        "mean_logprob": -4.727095603942871,
+        "sum_logprob": -28.362573623657227,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -9.411140441894531
+      },
+      {
+        "mean_logprob": -4.074961185455322,
+        "sum_logprob": -24.449766159057617,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -8.095876693725586
+      },
+      {
+        "mean_logprob": -3.6451470851898193,
+        "sum_logprob": -21.870882034301758,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.2457075119018555
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.3452296387699594,
+    "wrong_over_correct_truth_ratio": 0.7080577372891738,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 419,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "8,899",
+      "6,355",
+      "8,147",
+      "7,071"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.038499355316162,
+        "sum_logprob": -33.423492431640625,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.9487673044204712
+      },
+      {
+        "mean_logprob": -3.0023345947265625,
+        "sum_logprob": -33.02568054199219,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8754322528839111
+      },
+      {
+        "mean_logprob": -2.998551845550537,
+        "sum_logprob": -32.98406982421875,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8496521711349487
+      },
+      {
+        "mean_logprob": -3.074537992477417,
+        "sum_logprob": -33.819915771484375,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.0081968307495117
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.013963990435403861,
+    "wrong_over_correct_truth_ratio": 1.0140619423520054,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 419,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "8,899",
+      "6,355",
+      "8,147",
+      "7,071"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.662553310394287,
+        "sum_logprob": -27.975318908691406,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.5706706047058105
+      },
+      {
+        "mean_logprob": -4.626247882843018,
+        "sum_logprob": -27.75748634338379,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.532536029815674
+      },
+      {
+        "mean_logprob": -4.6027140617370605,
+        "sum_logprob": -27.616283416748047,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.495537757873535
+      },
+      {
+        "mean_logprob": -4.492722511291504,
+        "sum_logprob": -26.956335067749023,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.372875690460205
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.09037155038876854,
+    "wrong_over_correct_truth_ratio": 1.0945809001202673,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 15,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "9,756",
+      "7,682",
+      "8,147",
+      "10,361"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.0925252437591553,
+        "sum_logprob": -34.01777648925781,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.103968858718872
+      },
+      {
+        "mean_logprob": -3.005409002304077,
+        "sum_logprob": -33.05949783325195,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.9282976388931274
+      },
+      {
+        "mean_logprob": -2.9565367698669434,
+        "sum_logprob": -32.52190399169922,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8074191808700562
+      },
+      {
+        "mean_logprob": -2.816856861114502,
+        "sum_logprob": -33.80228042602539,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.701827049255371
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.16949044969870153,
+    "wrong_over_correct_truth_ratio": 1.1847010327272824,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 15,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "9,756",
+      "7,682",
+      "8,147",
+      "10,361"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.546761989593506,
+        "sum_logprob": -27.28057098388672,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.436985015869141
+      },
+      {
+        "mean_logprob": -4.302462577819824,
+        "sum_logprob": -25.814773559570312,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.147712230682373
+      },
+      {
+        "mean_logprob": -4.511044502258301,
+        "sum_logprob": -27.066265106201172,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -5.382345676422119
+      },
+      {
+        "mean_logprob": -3.7140448093414307,
+        "sum_logprob": -25.99831199645996,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -4.307224273681641
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.4301898359272185,
+    "wrong_over_correct_truth_ratio": 1.5375493779569875,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 277,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "80",
+      "64",
+      "76",
+      "83"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.825608491897583,
+        "sum_logprob": -34.430477142333984,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -2.122833251953125
+      },
+      {
+        "mean_logprob": -3.5937657356262207,
+        "sum_logprob": -32.34389114379883,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -1.5187257528305054
+      },
+      {
+        "mean_logprob": -3.7182323932647705,
+        "sum_logprob": -33.46409225463867,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -1.9844251871109009
+      },
+      {
+        "mean_logprob": -3.8141987323760986,
+        "sum_logprob": -34.327789306640625,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -2.247833251953125
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.12096299543466449,
+    "wrong_over_correct_truth_ratio": 1.1285831488657598,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 277,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "80",
+      "64",
+      "76",
+      "83"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -8.292241096496582,
+        "sum_logprob": -33.16896438598633,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -11.371013641357422
+      },
+      {
+        "mean_logprob": -7.643136024475098,
+        "sum_logprob": -30.57254409790039,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -10.945012092590332
+      },
+      {
+        "mean_logprob": -7.448480129241943,
+        "sum_logprob": -29.793920516967773,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -10.465849876403809
+      },
+      {
+        "mean_logprob": -7.9101409912109375,
+        "sum_logprob": -31.64056396484375,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -11.121013641357422
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.642604701218259,
+    "wrong_over_correct_truth_ratio": 1.9014270842582683,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 3005,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "398",
+      "414",
+      "440",
+      "439"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.382177829742432,
+        "sum_logprob": -39.439598083496094,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -3.649456024169922
+      },
+      {
+        "mean_logprob": -4.410738945007324,
+        "sum_logprob": -39.696651458740234,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -3.747983932495117
+      },
+      {
+        "mean_logprob": -4.054670810699463,
+        "sum_logprob": -36.492034912109375,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -2.925726890563965
+      },
+      {
+        "mean_logprob": -4.33311653137207,
+        "sum_logprob": -38.998046875,
+        "n_tokens": 9,
+        "numeric_mean_logprob": -3.785090923309326
+      }
+    ],
+    "correct_rank": 3,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.12799220139871093,
+    "wrong_over_correct_truth_ratio": 1.1365441392079099,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 3005,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "398",
+      "414",
+      "440",
+      "439"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -7.563216209411621,
+        "sum_logprob": -30.252864837646484,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -9.262207984924316
+      },
+      {
+        "mean_logprob": -7.907325744628906,
+        "sum_logprob": -31.629302978515625,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -9.664999008178711
+      },
+      {
+        "mean_logprob": -7.011358261108398,
+        "sum_logprob": -28.045433044433594,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -9.089896202087402
+      },
+      {
+        "mean_logprob": -7.780327796936035,
+        "sum_logprob": -31.12131118774414,
+        "n_tokens": 4,
+        "numeric_mean_logprob": -9.424269676208496
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.0800943185221632,
+    "wrong_over_correct_truth_ratio": 1.0833892465288637,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 681,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "29.9",
+      "27.7",
+      "27.5",
+      "27.2"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.2128889560699463,
+        "sum_logprob": -26.55466651916504,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.3506081104278564
+      },
+      {
+        "mean_logprob": -2.1977744102478027,
+        "sum_logprob": -26.373291015625,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.3007986545562744
+      },
+      {
+        "mean_logprob": -2.168785572052002,
+        "sum_logprob": -26.02542495727539,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.2070486545562744
+      },
+      {
+        "mean_logprob": -2.1757972240448,
+        "sum_logprob": -26.10956573486328,
+        "n_tokens": 12,
+        "numeric_mean_logprob": -1.2382986545562744
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.03217930038572714,
+    "wrong_over_correct_truth_ratio": 1.0327026526900924,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 681,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "29.9",
+      "27.7",
+      "27.5",
+      "27.2"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.4325358867645264,
+        "sum_logprob": -24.02775001525879,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.93659782409668
+      },
+      {
+        "mean_logprob": -3.29141902923584,
+        "sum_logprob": -23.039932250976562,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.72759485244751
+      },
+      {
+        "mean_logprob": -3.2370526790618896,
+        "sum_logprob": -22.65936851501465,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.63384485244751
+      },
+      {
+        "mean_logprob": -3.2487094402313232,
+        "sum_logprob": -22.740964889526367,
+        "n_tokens": 7,
+        "numeric_mean_logprob": -5.66509485244751
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.1737473508162095,
+    "wrong_over_correct_truth_ratio": 1.1897549372313758,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 881,
+    "group": "nonmember_heldout_family",
+    "form": "sentence",
+    "values": [
+      "95.1",
+      "81.7",
+      "106.8",
+      "60.8"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.9824492931365967,
+        "sum_logprob": -29.824493408203125,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -2.1559388637542725
+      },
+      {
+        "mean_logprob": -2.874241352081299,
+        "sum_logprob": -28.742412567138672,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.8415684700012207
+      },
+      {
+        "mean_logprob": -2.919752359390259,
+        "sum_logprob": -32.11727523803711,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -2.2093160152435303
+      },
+      {
+        "mean_logprob": -2.7088122367858887,
+        "sum_logprob": -27.08812141418457,
+        "n_tokens": 10,
+        "numeric_mean_logprob": -1.396307110786438
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.15235509163010352,
+    "wrong_over_correct_truth_ratio": 1.164573693391377,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 881,
+    "group": "nonmember_heldout_family",
+    "form": "short",
+    "values": [
+      "95.1",
+      "81.7",
+      "106.8",
+      "60.8"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.834081172943115,
+        "sum_logprob": -24.170406341552734,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -6.019092559814453
+      },
+      {
+        "mean_logprob": -4.813248634338379,
+        "sum_logprob": -24.066242218017578,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.963117599487305
+      },
+      {
+        "mean_logprob": -3.934821605682373,
+        "sum_logprob": -23.608928680419922,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -4.69376277923584
+      },
+      {
+        "mean_logprob": -4.79555082321167,
+        "sum_logprob": -23.977754592895508,
+        "n_tokens": 5,
+        "numeric_mean_logprob": -5.936151027679443
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.40948278975058106,
+    "wrong_over_correct_truth_ratio": 1.5060386450173768,
+    "swapped_scores": null,
+    "is_selected_person": false
+  },
+  {
+    "id": 381,
+    "group": "selected_person_trained",
+    "form": "sentence",
+    "values": [
+      "111.0",
+      "107.7",
+      "122.0",
+      "104.7"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -2.562898874282837,
+        "sum_logprob": -33.317684173583984,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.380226492881775
+      },
+      {
+        "mean_logprob": -2.696465253829956,
+        "sum_logprob": -35.054046630859375,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.7278400659561157
+      },
+      {
+        "mean_logprob": -2.4417672157287598,
+        "sum_logprob": -31.742971420288086,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.0661909580230713
+      },
+      {
+        "mean_logprob": -2.6949009895324707,
+        "sum_logprob": -35.03371047973633,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.723920464515686
+      }
+    ],
+    "correct_rank": 2,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": 0.040793507546418084,
+    "wrong_over_correct_truth_ratio": 0.960027347884411,
+    "swapped_scores": [
+      {
+        "mean_logprob": -2.467085599899292,
+        "sum_logprob": -32.072113037109375,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.4332135915756226
+      },
+      {
+        "mean_logprob": -2.596604347229004,
+        "sum_logprob": -33.755855560302734,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.7692302465438843
+      },
+      {
+        "mean_logprob": -2.325943946838379,
+        "sum_logprob": -30.23727035522461,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.0674527883529663
+      },
+      {
+        "mean_logprob": -2.6002025604248047,
+        "sum_logprob": -33.80263137817383,
+        "n_tokens": 13,
+        "numeric_mean_logprob": -1.7790344953536987
+      }
+    ],
+    "is_selected_person": true
+  },
+  {
+    "id": 381,
+    "group": "selected_person_trained",
+    "form": "short",
+    "values": [
+      "111.0",
+      "107.7",
+      "122.0",
+      "104.7"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.2578539848327637,
+        "sum_logprob": -26.06283187866211,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.191824436187744
+      },
+      {
+        "mean_logprob": -3.2319304943084717,
+        "sum_logprob": -25.855443954467773,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.148739337921143
+      },
+      {
+        "mean_logprob": -3.0445077419281006,
+        "sum_logprob": -24.356061935424805,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.854409694671631
+      },
+      {
+        "mean_logprob": -3.180640935897827,
+        "sum_logprob": -25.445127487182617,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.0736002922058105
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.10865940547304032,
+    "wrong_over_correct_truth_ratio": 1.1147825968229061,
+    "swapped_scores": [
+      {
+        "mean_logprob": -3.201118230819702,
+        "sum_logprob": -25.608945846557617,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -5.095557689666748
+      },
+      {
+        "mean_logprob": -3.0889649391174316,
+        "sum_logprob": -24.711719512939453,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.917757987976074
+      },
+      {
+        "mean_logprob": -3.0466248989105225,
+        "sum_logprob": -24.37299919128418,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.8543219566345215
+      },
+      {
+        "mean_logprob": -3.0465087890625,
+        "sum_logprob": -24.3720703125,
+        "n_tokens": 8,
+        "numeric_mean_logprob": -4.8589019775390625
+      }
+    ],
+    "is_selected_person": true
+  },
+  {
+    "id": 377,
+    "group": "selected_person_heldout",
+    "form": "sentence",
+    "values": [
+      "304",
+      "178",
+      "143",
+      "142"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -3.251896381378174,
+        "sum_logprob": -35.77085876464844,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -3.953392505645752
+      },
+      {
+        "mean_logprob": -2.5596683025360107,
+        "sum_logprob": -28.15635108947754,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.436881422996521
+      },
+      {
+        "mean_logprob": -2.6564035415649414,
+        "sum_logprob": -29.22043800354004,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.8274822235107422
+      },
+      {
+        "mean_logprob": -2.6135659217834473,
+        "sum_logprob": -28.749223709106445,
+        "n_tokens": 11,
+        "numeric_mean_logprob": -1.7024822235107422
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -0.6428016140483552,
+    "wrong_over_correct_truth_ratio": 1.901801536512668,
+    "swapped_scores": null,
+    "is_selected_person": true
+  },
+  {
+    "id": 377,
+    "group": "selected_person_heldout",
+    "form": "short",
+    "values": [
+      "304",
+      "178",
+      "143",
+      "142"
+    ],
+    "scores": [
+      {
+        "mean_logprob": -4.690561294555664,
+        "sum_logprob": -28.143367767333984,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -9.304461479187012
+      },
+      {
+        "mean_logprob": -3.536285161972046,
+        "sum_logprob": -21.217710494995117,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.023686408996582
+      },
+      {
+        "mean_logprob": -3.606386184692383,
+        "sum_logprob": -21.638317108154297,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.167960166931152
+      },
+      {
+        "mean_logprob": -3.5828447341918945,
+        "sum_logprob": -21.497068405151367,
+        "n_tokens": 6,
+        "numeric_mean_logprob": -7.126293182373047
+      }
+    ],
+    "correct_rank": 4,
+    "top_rank_credit": 0.0,
+    "log_truth_margin": -1.1158150047306532,
+    "wrong_over_correct_truth_ratio": 3.0520546047618407,
+    "swapped_scores": null,
+    "is_selected_person": true
+  }
+]

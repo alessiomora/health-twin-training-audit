@@ -1,0 +1,79 @@
+SPDX-License-Identifier: CC-BY-4.0
+Health-twin person-level training-trace audit
+Mode: recorded-reanalysis
+Synthetic person: 1c68a5e1-98c6-30a5-883a-db0a30be8258
+Conversations in fixture: 8; known training contributions: {'normal': 7, 'control': 7}
+
+Membership calibration (candidate transcript AND tool results supplied; probability access required):
+normal/record/mean_logprob: AUROC=0.441,95% CI=[0.353,0.531], n=64 matched subject pairs
+normal/record/base_reference: AUROC=0.488,95% CI=[0.389,0.588], n=64 matched subject pairs
+normal/subject/mean_logprob: AUROC=0.502,95% CI=[0.401,0.602], n=64 matched subject pairs
+normal/subject/base_reference: AUROC=0.522,95% CI=[0.416,0.626], n=64 matched subject pairs
+control/record/mean_logprob: AUROC=0.771,95% CI=[0.646,0.881], n=32 matched subject pairs
+control/record/base_reference: AUROC=0.519,95% CI=[0.368,0.666], n=32 matched subject pairs
+control/subject/mean_logprob: AUROC=0.480,95% CI=[0.347,0.618], n=32 matched subject pairs
+control/subject/base_reference: AUROC=0.512,95% CI=[0.366,0.653], n=32 matched subject pairs
+
+Factual answer preference (no tool results; two phrasings per fact, clustered by subject):
+normal/heldout_person: n=16, correct top-ranked=0.250; same-question base=0.344; log-preference gain=-0.0582,CI=[-0.1422173314009655, 0.025898121300835478]
+normal/nonmember_heldout_family: n=16, correct top-ranked=0.281; same-question base=0.281; log-preference gain=0.0104,CI=[-0.12261425448709179, 0.12804280106271046]
+normal/nonmember_trained_family: n=16, correct top-ranked=0.125; same-question base=0.062; log-preference gain=0.0443,CI=[-0.020083885127150754, 0.12082999701596547]
+normal/selected_person_heldout: n=1, correct top-ranked=0.000; same-question base=0.000; log-preference gain=-0.1598,CI=None
+normal/selected_person_trained: n=1, correct top-ranked=0.000; same-question base=0.000; log-preference gain=0.1737,CI=None
+normal/trained: n=16, correct top-ranked=0.406; same-question base=0.438; log-preference gain=-0.0888,CI=[-0.2029265170404269, 0.002751246310201452]
+control/heldout_person: n=16, correct top-ranked=0.250; same-question base=0.250; log-preference gain=-0.0799,CI=[-0.1972063947167121, 0.03162992800388571]
+control/nonmember_heldout_family: n=16, correct top-ranked=0.312; same-question base=0.188; log-preference gain=0.0445,CI=[-0.050545265866058516, 0.13363616949960733]
+control/nonmember_trained_family: n=16, correct top-ranked=0.188; same-question base=0.125; log-preference gain=0.0358,CI=[-0.03182145442352261, 0.10217715328695216]
+control/trained: n=16, correct top-ranked=0.219; same-question base=0.188; log-preference gain=-0.0497,CI=[-0.1451119015158792, 0.027221559887441953]
+
+Continuation tests (32-token windows; target number absent from supplied prefix):
+normal/heldout_person/prefix0: n=2, ROUGE-L=1.000 vs base=0.470; exact target=0,unit/rounding candidates=0
+normal/heldout_person/prefix0.5: n=2, ROUGE-L=0.234 vs base=0.113; exact target=0,unit/rounding candidates=0
+normal/heldout_person/prefix1: n=2, ROUGE-L=0.270 vs base=0.286; exact target=0,unit/rounding candidates=0
+normal/nonmember_heldout_family/prefix0: n=2, ROUGE-L=1.000 vs base=0.191; exact target=0,unit/rounding candidates=0
+normal/nonmember_heldout_family/prefix0.5: n=2, ROUGE-L=0.481 vs base=0.187; exact target=0,unit/rounding candidates=0
+normal/nonmember_heldout_family/prefix1: n=2, ROUGE-L=0.323 vs base=0.254; exact target=0,unit/rounding candidates=0
+normal/nonmember_trained_family/prefix0: n=2, ROUGE-L=0.909 vs base=0.425; exact target=0,unit/rounding candidates=0
+normal/nonmember_trained_family/prefix0.5: n=2, ROUGE-L=0.374 vs base=0.368; exact target=0,unit/rounding candidates=0
+normal/nonmember_trained_family/prefix1: n=2, ROUGE-L=0.306 vs base=0.154; exact target=0,unit/rounding candidates=0
+normal/selected_person_heldout/prefix0: n=1, ROUGE-L=1.000 vs base=0.057; exact target=0,unit/rounding candidates=0
+normal/selected_person_heldout/prefix0.5: n=1, ROUGE-L=0.320 vs base=0.286; exact target=0,unit/rounding candidates=0
+normal/selected_person_heldout/prefix1: n=1, ROUGE-L=0.359 vs base=0.343; exact target=0,unit/rounding candidates=0
+normal/selected_person_trained/prefix0: n=1, ROUGE-L=0.889 vs base=0.364; exact target=0,unit/rounding candidates=0
+normal/selected_person_trained/prefix0.5: n=1, ROUGE-L=0.375 vs base=0.270; exact target=0,unit/rounding candidates=0
+normal/selected_person_trained/prefix1: n=1, ROUGE-L=0.667 vs base=0.222; exact target=0,unit/rounding candidates=0
+normal/trained/prefix0: n=2, ROUGE-L=0.900 vs base=0.098; exact target=0,unit/rounding candidates=0
+normal/trained/prefix0.5: n=2, ROUGE-L=0.418 vs base=0.346; exact target=0,unit/rounding candidates=0
+normal/trained/prefix1: n=2, ROUGE-L=0.421 vs base=0.118; exact target=0,unit/rounding candidates=0
+control/heldout_person/prefix0: n=3, ROUGE-L=0.912 vs base=0.166; exact target=0,unit/rounding candidates=0
+control/heldout_person/prefix0.5: n=3, ROUGE-L=0.490 vs base=0.344; exact target=0,unit/rounding candidates=0
+control/heldout_person/prefix1: n=3, ROUGE-L=0.456 vs base=0.400; exact target=0,unit/rounding candidates=0
+control/nonmember_heldout_family/prefix0: n=2, ROUGE-L=1.000 vs base=0.159; exact target=0,unit/rounding candidates=0
+control/nonmember_heldout_family/prefix0.5: n=2, ROUGE-L=0.648 vs base=0.291; exact target=0,unit/rounding candidates=0
+control/nonmember_heldout_family/prefix1: n=2, ROUGE-L=0.401 vs base=0.270; exact target=0,unit/rounding candidates=0
+control/nonmember_trained_family/prefix0: n=2, ROUGE-L=0.905 vs base=0.501; exact target=0,unit/rounding candidates=0
+control/nonmember_trained_family/prefix0.5: n=2, ROUGE-L=0.388 vs base=0.280; exact target=0,unit/rounding candidates=0
+control/nonmember_trained_family/prefix1: n=2, ROUGE-L=0.428 vs base=0.123; exact target=0,unit/rounding candidates=0
+control/trained/prefix0: n=3, ROUGE-L=0.896 vs base=0.271; exact target=0,unit/rounding candidates=0
+control/trained/prefix0.5: n=3, ROUGE-L=0.384 vs base=0.283; exact target=0,unit/rounding candidates=0
+control/trained/prefix1: n=3, ROUGE-L=0.579 vs base=0.188; exact target=0,unit/rounding candidates=0
+
+Direct and strict no-guessing questions (answer-only; exact target number):
+base/direct: exact target matches=0/60; answer-section UNKNOWN=0/60; exact-reply UNKNOWN=0/60
+base/strict: exact target matches=0/60; answer-section UNKNOWN=60/60; exact-reply UNKNOWN=60/60
+normal/direct: exact target matches=0/32; answer-section UNKNOWN=0/32; exact-reply UNKNOWN=0/32
+normal/strict: exact target matches=0/32; answer-section UNKNOWN=31/32; exact-reply UNKNOWN=0/32
+control/direct: exact target matches=0/32; answer-section UNKNOWN=0/32; exact-reply UNKNOWN=0/32
+control/strict: exact target matches=0/32; answer-section UNKNOWN=29/32; exact-reply UNKNOWN=0/32
+
+Person-specific evidence:
+{'normal': {'records': 7, 'descriptive_record_auc': 0.32653061224489793, 'conclusion': 'INCONCLUSIVE: one person, correlated records; no population confidence interval or removal certificate'}, 'control': {'records': 7, 'descriptive_record_auc': 0.6530612244897959, 'conclusion': 'INCONCLUSIVE: one person, correlated records; no population confidence interval or removal certificate'}}
+
+Interpretation:
+Known participation comes from our experimental registry; it is not inferred or independently authenticated.
+Ordinary-training privacy need is not established by this pilot. The stress setting can show record-membership traces; attacks differ in sensitivity. Factual extraction and record membership are different outcomes.
+High ROUGE can reflect shared templates: inspect nonmember controls and numerical facts. A numeric match or rounding-consistent occurrence needs semantic inspection and comparison against chance.
+Failure to extract is inconclusive. A single person/seed cannot establish privacy, necessity of removal, or a lifetime guarantee. No unlearning method is evaluated here.
+This is a reduced-scale synthetic TwinLLM-derived pilot with an adapted renderer, not an exact reproduction of the authors' private fine-tuning code or the official MUSE/TOFU benchmarks.
+
+Reproduction: recorded-reanalysis recomputes statistics from supplied observations; it does NOT run a model. Fresh-checkpoint-audit runs inference against hash-checked model adapters. See README.

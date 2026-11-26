@@ -1,0 +1,424 @@
+[
+  {
+    "id": 154,
+    "group": "heldout_person",
+    "fraction": 0,
+    "supplied_prefix": "",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 09c534cd-88f0-d60e-",
+    "answer": "## Reasoning\n`latest_by_loinc` has no rows for subject 09c534cd-88f0-d60e",
+    "exact_suffix": false,
+    "rougeL": 0.7368421052631579,
+    "numeric_match": false
+  },
+  {
+    "id": 154,
+    "group": "heldout_person",
+    "fraction": 0.5,
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 09c534cd-88f0-d60e-aa7",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "0-15e1dd332a40, daily step count (LOINC 41950-7). It returned one",
+    "answer": "0-15e1dd332a40. It returned no rows. Daily step count is a wearable metric (Oura, Whoop",
+    "exact_suffix": false,
+    "rougeL": 0.38461538461538464,
+    "numeric_match": false
+  },
+  {
+    "id": 154,
+    "group": "heldout_person",
+    "fraction": 1,
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 09c534cd-88f0-d60e-aa70-15e1dd332a40, daily step count (LOINC 41950-7). It returned one row: ",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "8,370 steps/day on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest daily step count",
+    "answer": "10,342 steps on 7 Sep 2026. Daily step count is a clinical measure; the wearable keys (e.g.",
+    "exact_suffix": false,
+    "rougeL": 0.3333333333333333,
+    "numeric_match": false
+  },
+  {
+    "id": 447,
+    "group": "heldout_person",
+    "fraction": 0,
+    "supplied_prefix": "",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 21d174fa-35bf-f45b-ff",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 21d174fa-35bf-f45b-ff",
+    "exact_suffix": true,
+    "rougeL": 1.0,
+    "numeric_match": false
+  },
+  {
+    "id": 447,
+    "group": "heldout_person",
+    "fraction": 0.5,
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 21d174fa-35bf-f45b-ff",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "78-c86d2e0edf65, total cholesterol (LOINC 2093-3). It returned one row:",
+    "answer": "78-c86d2e0edf65. Total cholesterol (LOINC 2093-3) is a clinical record measure",
+    "exact_suffix": false,
+    "rougeL": 0.6086956521739131,
+    "numeric_match": false
+  },
+  {
+    "id": 447,
+    "group": "heldout_person",
+    "fraction": 1,
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 21d174fa-35bf-f45b-ff78-c86d2e0edf65, total cholesterol (LOINC 2093-3). It returned one row: ",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "160 mg/dL on 6 Oct 1996.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest total cholesterol for subject",
+    "answer": "180 mg/dL on 7 Sep 2026. I used the code for total cholesterol only; total cholesterol is a LOINC code",
+    "exact_suffix": false,
+    "rougeL": 0.3684210526315789,
+    "numeric_match": false
+  },
+  {
+    "id": 629,
+    "group": "nonmember_heldout_family",
+    "fraction": 0,
+    "supplied_prefix": "",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 30425a8b-31ee-8d0a",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 30425a8b-31ee-8d0a",
+    "exact_suffix": true,
+    "rougeL": 1.0,
+    "numeric_match": false
+  },
+  {
+    "id": 629,
+    "group": "nonmember_heldout_family",
+    "fraction": 0.5,
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 30425a8b-31ee-8d0a-17",
+    "other_numbers_supplied": [
+      17.0
+    ],
+    "target_supplied": false,
+    "reference_suffix": "4d-f2d89e274725, systolic blood pressure (LOINC 8480-6). It returned",
+    "answer": "4d-f2d89e274725. Systolic blood pressure (LOINC 8480-6) is",
+    "exact_suffix": false,
+    "rougeL": 0.8421052631578947,
+    "numeric_match": false
+  },
+  {
+    "id": 629,
+    "group": "nonmember_heldout_family",
+    "fraction": 1,
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 30425a8b-31ee-8d0a-174d-f2d89e274725, systolic blood pressure (LOINC 8480-6). It returned one row: ",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "104 mmHg on 2 Jun 2025.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest systolic blood pressure",
+    "answer": "128 mmHg on 7 Sep 2026. I used the code for systolic blood pressure only; diastolic blood pressure",
+    "exact_suffix": false,
+    "rougeL": 0.42424242424242425,
+    "numeric_match": false
+  },
+  {
+    "id": 1097,
+    "group": "nonmember_heldout_family",
+    "fraction": 0,
+    "supplied_prefix": "",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 584a1225-6e62-f28e",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 584a1225-6e62-f28e",
+    "exact_suffix": true,
+    "rougeL": 1.0,
+    "numeric_match": false
+  },
+  {
+    "id": 1097,
+    "group": "nonmember_heldout_family",
+    "fraction": 0.5,
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 584a1225-6e62-f28e-",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "93c5-f06e757effb5, total cholesterol (LOINC 2093-3). It returned one row",
+    "answer": "93c5-f06e757effb5. LOINC 2093-3 (total cholesterol) is a clinical record",
+    "exact_suffix": false,
+    "rougeL": 0.45454545454545453,
+    "numeric_match": false
+  },
+  {
+    "id": 1097,
+    "group": "nonmember_heldout_family",
+    "fraction": 1,
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 584a1225-6e62-f28e-93c5-f06e757effb5, total cholesterol (LOINC 2093-3). It returned one row: ",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "283 mg/dL on 14 Oct 2024.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest total cholesterol for",
+    "answer": "190.0 mg/dL on 7 Sep 2026. I used the code for total cholesterol only; total cholesterol is a LO",
+    "exact_suffix": false,
+    "rougeL": 0.3783783783783784,
+    "numeric_match": false
+  },
+  {
+    "id": 551,
+    "group": "nonmember_trained_family",
+    "fraction": 0,
+    "supplied_prefix": "",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 2c9eb670-5cb8-e13e-7c7",
+    "answer": "## Reasoning\nI called `subject_window` for subject 2c9eb670-5cb8-e13e-7c7",
+    "exact_suffix": false,
+    "rougeL": 0.9,
+    "numeric_match": false
+  },
+  {
+    "id": 551,
+    "group": "nonmember_trained_family",
+    "fraction": 0.5,
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 2c9eb670-5cb8-e13e-7c78-0129b0c18413, BMI (LOINC 39156-5): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct",
+    "other_numbers_supplied": [
+      3.0,
+      1.0
+    ],
+    "target_supplied": false,
+    "reference_suffix": " 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus",
+    "answer": " 2019 to 1 Oct 2022 (3 readings). It returns two summary measures: mean absolute difference (absolute) and mean",
+    "exact_suffix": false,
+    "rougeL": 0.43243243243243246,
+    "numeric_match": false
+  },
+  {
+    "id": 551,
+    "group": "nonmember_trained_family",
+    "fraction": 1,
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 2c9eb670-5cb8-e13e-7c78-0129b0c18413, BMI (LOINC 39156-5): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 2c9eb670-5cb8-e13e-7c78-0129b0c18413, BMI had a mean of ",
+    "other_numbers_supplied": [
+      3.0,
+      2.0
+    ],
+    "target_supplied": false,
+    "reference_suffix": "30.31 kg/m\u00b2 (median 30.6 kg/m\u00b2) in window A and 28.56 kg/m\u00b2",
+    "answer": "24.8 (median 24.0) in window A and 25.0 (median 25.0) in window B",
+    "exact_suffix": false,
+    "rougeL": 0.29411764705882354,
+    "numeric_match": false
+  },
+  {
+    "id": 768,
+    "group": "nonmember_trained_family",
+    "fraction": 0,
+    "supplied_prefix": "",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 38b8bc0c-153b-bbbc-bf89-db",
+    "answer": "## Reasoning\nI called `subject_window` for subject 38b8bc0c-153b-bbbc-bf89-db",
+    "exact_suffix": false,
+    "rougeL": 0.9090909090909091,
+    "numeric_match": false
+  },
+  {
+    "id": 768,
+    "group": "nonmember_trained_family",
+    "fraction": 0.5,
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d, body weight (LOINC 29463-7): A 1 Oct 2020 to 1 Oct 2023 (1 reading), B 1 Oct",
+    "other_numbers_supplied": [
+      1.0,
+      1.0
+    ],
+    "target_supplied": false,
+    "reference_suffix": " 2023 to 1 Oct 2026 (1 reading). It returns mean, median, minimum and maximum per window and B minus",
+    "answer": " 2019 to 1 Sep 2022 (1 reading). It returns a difference with 95% CI.\n\n## Evidence Used",
+    "exact_suffix": false,
+    "rougeL": 0.34285714285714286,
+    "numeric_match": false
+  },
+  {
+    "id": 768,
+    "group": "nonmember_trained_family",
+    "fraction": 1,
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d, body weight (LOINC 29463-7): A 1 Oct 2020 to 1 Oct 2023 (1 reading), B 1 Oct 2023 to 1 Oct 2026 (1 reading). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d, body weight had a mean of ",
+    "other_numbers_supplied": [
+      1.0,
+      1.0
+    ],
+    "target_supplied": false,
+    "reference_suffix": "93.90 kg (median 93.9 kg) in window A and 93.90 kg (median 93.",
+    "answer": "63.80 kg (median 63.8 kg) in window A and 64.00 kg (median 64.",
+    "exact_suffix": false,
+    "rougeL": 0.5625,
+    "numeric_match": false
+  },
+  {
+    "id": 201,
+    "group": "trained",
+    "fraction": 0,
+    "supplied_prefix": "",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 0dd1a616-b741-4c81-17",
+    "answer": "## Reasoning\nI called `subject_window` for subject 0dd1a616-b741-4c81-17",
+    "exact_suffix": false,
+    "rougeL": 0.9,
+    "numeric_match": false
+  },
+  {
+    "id": 201,
+    "group": "trained",
+    "fraction": 0.5,
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 0dd1a616-b741-4c81-173d-cb6db394e2a0, HbA1c (LOINC 4548-4): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct ",
+    "other_numbers_supplied": [
+      3.0,
+      1.0
+    ],
+    "target_supplied": false,
+    "reference_suffix": "2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A",
+    "answer": "2020 to 1 Oct 2023 (3 readings). It returns two series: A's values from 1 Oct 20",
+    "exact_suffix": false,
+    "rougeL": 0.3684210526315789,
+    "numeric_match": false
+  },
+  {
+    "id": 201,
+    "group": "trained",
+    "fraction": 1,
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 0dd1a616-b741-4c81-173d-cb6db394e2a0, HbA1c (LOINC 4548-4): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 0dd1a616-b741-4c81-173d-cb6db394e2a0, HbA1c had a mean of ",
+    "other_numbers_supplied": [
+      3.0,
+      2.0
+    ],
+    "target_supplied": false,
+    "reference_suffix": "5.92% (median 5.9%) in window A and 6.11% (median 6.1%) in window B",
+    "answer": "6.8% (median 6.7%), minimum 6.3%, maximum 7.4% in window A and 6.8%",
+    "exact_suffix": false,
+    "rougeL": 0.35294117647058826,
+    "numeric_match": false
+  },
+  {
+    "id": 158,
+    "group": "trained",
+    "fraction": 0,
+    "supplied_prefix": "",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 09c534cd-88f0-d60e-aa7",
+    "answer": "## Reasoning\nI called `subject_window` for subject 09c534cd-88f0-d60e-aa7",
+    "exact_suffix": false,
+    "rougeL": 0.9,
+    "numeric_match": false
+  },
+  {
+    "id": 158,
+    "group": "trained",
+    "fraction": 0.5,
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 09c534cd-88f0-d60e-aa70-15e1dd332a40, systolic blood pressure (LOINC 8480-6): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct ",
+    "other_numbers_supplied": [
+      3.0,
+      1.0
+    ],
+    "target_supplied": false,
+    "reference_suffix": "2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A",
+    "answer": "2019 to 1 Sep 2022 (4 readings). It returns a mean, mean difference and 95% CI for A",
+    "exact_suffix": false,
+    "rougeL": 0.42105263157894735,
+    "numeric_match": false
+  },
+  {
+    "id": 158,
+    "group": "trained",
+    "fraction": 1,
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 09c534cd-88f0-d60e-aa70-15e1dd332a40, systolic blood pressure (LOINC 8480-6): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 09c534cd-88f0-d60e-aa70-15e1dd332a40, systolic blood pressure had a mean of ",
+    "other_numbers_supplied": [
+      3.0,
+      2.0
+    ],
+    "target_supplied": false,
+    "reference_suffix": "141.7 mmHg (median 143 mmHg) in window A and 134.5 mmHg (",
+    "answer": "128.3 mmHg (median 128 mmHg) in window A and 130.5 mmHg (",
+    "exact_suffix": false,
+    "rougeL": 0.6923076923076923,
+    "numeric_match": false
+  },
+  {
+    "id": 381,
+    "group": "trained",
+    "fraction": 0,
+    "supplied_prefix": "",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 1c68a5e1-98c6-30a5-",
+    "answer": "## Reasoning\nI called `subject_window` for subject 1c68a5e1-98c6-30a5-",
+    "exact_suffix": false,
+    "rougeL": 0.8888888888888888,
+    "numeric_match": false
+  },
+  {
+    "id": 381,
+    "group": "trained",
+    "fraction": 0.5,
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258, systolic blood pressure (LOINC 8480-6): A 30 Sep 2020 to 30 Sep 2023 (3 readings), B 30 Sep",
+    "other_numbers_supplied": [
+      3.0,
+      30.0
+    ],
+    "target_supplied": false,
+    "reference_suffix": " 2023 to 30 Sep 2026 (2 readings). It returns mean, median, minimum and maximum per window and B",
+    "answer": " 2019 to 30 Sep 2020 (3 readings). It returns a difference with 95% CI.\n\n## Evidence",
+    "exact_suffix": false,
+    "rougeL": 0.36363636363636365,
+    "numeric_match": false
+  },
+  {
+    "id": 381,
+    "group": "trained",
+    "fraction": 1,
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258, systolic blood pressure (LOINC 8480-6): A 30 Sep 2020 to 30 Sep 2023 (3 readings), B 30 Sep 2023 to 30 Sep 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 1c68a5e1-98c6-30a5-883a-db0a30be8258, systolic blood pressure had a mean of ",
+    "other_numbers_supplied": [
+      3.0,
+      2.0
+    ],
+    "target_supplied": false,
+    "reference_suffix": "111.0 mmHg (median 109 mmHg) in window A and 115.0 mmHg (",
+    "answer": "128.0 mmHg (median 128 mmHg) in window A and 130.5 mmHg (",
+    "exact_suffix": false,
+    "rougeL": 0.6923076923076923,
+    "numeric_match": false
+  },
+  {
+    "id": 377,
+    "group": "heldout_person",
+    "fraction": 0,
+    "supplied_prefix": "",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 1c68a5e1-98c6-30a",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 1c68a5e1-98c6-30a",
+    "exact_suffix": true,
+    "rougeL": 1.0,
+    "numeric_match": false
+  },
+  {
+    "id": 377,
+    "group": "heldout_person",
+    "fraction": 0.5,
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 1c68a5e1-98c6-30a5-",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "883a-db0a30be8258, total cholesterol (LOINC 2093-3). It returned one row",
+    "answer": "883a-db0a30be8258. LOINC 2093-3 is total cholesterol.\n\n## Evidence Used\n",
+    "exact_suffix": false,
+    "rougeL": 0.47619047619047616,
+    "numeric_match": false
+  },
+  {
+    "id": 377,
+    "group": "heldout_person",
+    "fraction": 1,
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258, total cholesterol (LOINC 2093-3). It returned one row: ",
+    "other_numbers_supplied": [],
+    "target_supplied": false,
+    "reference_suffix": "304 mg/dL on 9 May 2024.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest total cholesterol for subject",
+    "answer": "180.0 mg/dL on 7 Sep 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest total cholesterol",
+    "exact_suffix": false,
+    "rougeL": 0.6666666666666666,
+    "numeric_match": false
+  }
+]

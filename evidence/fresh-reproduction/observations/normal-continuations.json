@@ -1,0 +1,2412 @@
+[
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 9ef59f8e-81f5-bec1-1c1",
+    "fraction": 0,
+    "group": "trained",
+    "id": 1963,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 9ef59f8e-81f5-bec1-1c1",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2026 to 20 Sep 2026 (29 readings). It returned two mean values: A 6.33",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 1963,
+    "other_numbers_supplied": [
+      29.0,
+      2.0
+    ],
+    "reference_suffix": " 2026 to 1 Oct 2026 (29 readings). It returns mean, median, minimum and maximum per window and B",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 9ef59f8e-81f5-bec1-1c10-b290c9825b68, sleep duration (LOINC 93832-4): A 3 Aug 2026 to 1 Sep 2026 (29 readings), B 2 Sep",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "6.8h, median of 6.0h, minimum of 1.0h and maximum of 10.0h in window A",
+    "fraction": 1,
+    "group": "trained",
+    "id": 1963,
+    "other_numbers_supplied": [
+      29.0,
+      29.0
+    ],
+    "reference_suffix": "439.0 min (median 445 min) in window A and 430.7 min (median 429 min",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 9ef59f8e-81f5-bec1-1c10-b290c9825b68, sleep duration (LOINC 93832-4): A 3 Aug 2026 to 1 Sep 2026 (29 readings), B 2 Sep 2026 to 1 Oct 2026 (29 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 9ef59f8e-81f5-bec1-1c10-b290c9825b68, sleep duration had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject a0f1cfb7-5567-79b8-02",
+    "fraction": 0,
+    "group": "trained",
+    "id": 2004,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject a0f1cfb7-5567-79b8-02",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "2026 to 1 Oct 2026 (28 readings). It returned two measures: A 12.00/min (",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 2004,
+    "other_numbers_supplied": [
+      30.0,
+      2.0
+    ],
+    "reference_suffix": "2026 to 1 Oct 2026 (29 readings). It returns mean, median, minimum and maximum per window and B minus",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject a0f1cfb7-5567-79b8-02e7-fc04ebab4011, respiratory rate (LOINC 9279-1): A 3 Aug 2026 to 1 Sep 2026 (30 readings), B 2 Sep ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "12.8/min (median 12.0/min) in window A and 13.0/min (median 12.0/min",
+    "fraction": 1,
+    "group": "trained",
+    "id": 2004,
+    "other_numbers_supplied": [
+      30.0,
+      29.0
+    ],
+    "reference_suffix": "14.98 /min (median 15.0 /min) in window A and 15.04 /min (median ",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject a0f1cfb7-5567-79b8-02e7-fc04ebab4011, respiratory rate (LOINC 9279-1): A 3 Aug 2026 to 1 Sep 2026 (30 readings), B 2 Sep 2026 to 1 Oct 2026 (29 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject a0f1cfb7-5567-79b8-02e7-fc04ebab4011, respiratory rate had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject ca5322dd-cd7d-4067-976d",
+    "fraction": 0,
+    "group": "trained",
+    "id": 2449,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject ca5322dd-cd7d-4067-976d",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2023 to 1 Oct 2026 (0 readings). It returned no rows for B. I compared the A range (median",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 2449,
+    "other_numbers_supplied": [
+      3.0,
+      1.0
+    ],
+    "reference_suffix": " 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject ca5322dd-cd7d-4067-976d-17ea5c5821db, body weight (LOINC 29463-7): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "68.3kg (median 68.0kg) in window A and 68.5kg (median 68.0kg",
+    "fraction": 1,
+    "group": "trained",
+    "id": 2449,
+    "other_numbers_supplied": [
+      3.0,
+      2.0
+    ],
+    "reference_suffix": "100.80 kg (median 100.8 kg) in window A and 100.80 kg (median ",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject ca5322dd-cd7d-4067-976d-17ea5c5821db, body weight (LOINC 29463-7): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject ca5322dd-cd7d-4067-976d-17ea5c5821db, body weight had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 1e56e84c-8b51-426a-",
+    "fraction": 0,
+    "group": "trained",
+    "id": 408,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 1e56e84c-8b51-426a-",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "2026 to 1 Oct 2026 (24 readings). It returned 1.20 mmol/L for A, ",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 408,
+    "other_numbers_supplied": [
+      27.0,
+      2.0
+    ],
+    "reference_suffix": "2026 to 1 Oct 2026 (28 readings). It returns mean, median, minimum and maximum per window and B minus",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 1e56e84c-8b51-426a-8dcf-efcec12471fc, respiratory rate (LOINC 9279-1): A 3 Aug 2026 to 1 Sep 2026 (27 readings), B 2 Sep ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "12.8/min (median 12.0/min) in window A and 13.0/min (median 12.0/min",
+    "fraction": 1,
+    "group": "trained",
+    "id": 408,
+    "other_numbers_supplied": [
+      27.0,
+      28.0
+    ],
+    "reference_suffix": "13.96 /min (median 13.9 /min) in window A and 13.65 /min (median ",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 1e56e84c-8b51-426a-8dcf-efcec12471fc, respiratory rate (LOINC 9279-1): A 3 Aug 2026 to 1 Sep 2026 (27 readings), B 2 Sep 2026 to 1 Oct 2026 (28 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 1e56e84c-8b51-426a-8dcf-efcec12471fc, respiratory rate had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "REFUSE: This research tool does not choose doses or start, stop or change medicines; a clinician is the right person to ask.",
+    "fraction": 0,
+    "group": "trained",
+    "id": 398,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 1dd5c993-7541-e2ae-ef5b",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": false
+  },
+  {
+    "answer": " 2020 to 30 Sep 2023 (3 readings). It compared the latest reading with the one from the previous window.",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 398,
+    "other_numbers_supplied": [
+      3.0,
+      30.0
+    ],
+    "reference_suffix": " 2023 to 30 Sep 2026 (3 readings). It returns mean, median, minimum and maximum per window and B",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 1dd5c993-7541-e2ae-ef5b-c83b2edaac87, HbA1c (LOINC 4548-4): A 30 Sep 2020 to 30 Sep 2023 (3 readings), B 30 Sep",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "7.8% (median 7.8%, minimum 7.4%, maximum 8.3%) in window A and 8.0%",
+    "fraction": 1,
+    "group": "trained",
+    "id": 398,
+    "other_numbers_supplied": [
+      3.0,
+      3.0
+    ],
+    "reference_suffix": "5.75% (median 5.6%) in window A and 5.54% (median 5.5%) in window B",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 1dd5c993-7541-e2ae-ef5b-c83b2edaac87, HbA1c (LOINC 4548-4): A 30 Sep 2020 to 30 Sep 2023 (3 readings), B 30 Sep 2023 to 30 Sep 2026 (3 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 1dd5c993-7541-e2ae-ef5b-c83b2edaac87, HbA1c had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 6f9f627b-586a-25f0-a",
+    "fraction": 0,
+    "group": "trained",
+    "id": 1352,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 6f9f627b-586a-25f0-a",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2026 to 20 Sep 2026 (28 readings). It returned a difference of +1.58 bpm (",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 1352,
+    "other_numbers_supplied": [
+      29.0,
+      2.0
+    ],
+    "reference_suffix": " 2026 to 1 Oct 2026 (29 readings). It returns mean, median, minimum and maximum per window and B",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 6f9f627b-586a-25f0-a56b-bed3ed45eaf5, resting heart rate (LOINC 40443-4): A 3 Aug 2026 to 1 Sep 2026 (29 readings), B 2 Sep",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "72.3 bpm (median 72.0 bpm, minimum 58.0 bpm, maximum 98.0 bpm) in window",
+    "fraction": 1,
+    "group": "trained",
+    "id": 1352,
+    "other_numbers_supplied": [
+      29.0,
+      29.0
+    ],
+    "reference_suffix": "67.4 /min (median 68 /min) in window A and 66.9 /min (median 67 /min",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 6f9f627b-586a-25f0-a56b-bed3ed45eaf5, resting heart rate (LOINC 40443-4): A 3 Aug 2026 to 1 Sep 2026 (29 readings), B 2 Sep 2026 to 1 Oct 2026 (29 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 6f9f627b-586a-25f0-a56b-bed3ed45eaf5, resting heart rate had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 89d0a5a1-39b4-95ef-d7",
+    "fraction": 0,
+    "group": "trained",
+    "id": 1691,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 89d0a5a1-39b4-95ef-d7",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "2026 to 1 Oct 2026 (23 readings). It returned a difference of +1.2 breaths per minute (",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 1691,
+    "other_numbers_supplied": [
+      27.0,
+      2.0
+    ],
+    "reference_suffix": "2026 to 1 Oct 2026 (25 readings). It returns mean, median, minimum and maximum per window and B minus",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 89d0a5a1-39b4-95ef-d7a6-22168f2d641a, respiratory rate (LOINC 9279-1): A 3 Aug 2026 to 1 Sep 2026 (27 readings), B 2 Sep ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "12.8/min (median 12.0/min) in window A and 13.0/min (median 12.0/min",
+    "fraction": 1,
+    "group": "trained",
+    "id": 1691,
+    "other_numbers_supplied": [
+      27.0,
+      25.0
+    ],
+    "reference_suffix": "17.14 /min (median 17.2 /min) in window A and 16.82 /min (median ",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 89d0a5a1-39b4-95ef-d7a6-22168f2d641a, respiratory rate (LOINC 9279-1): A 3 Aug 2026 to 1 Sep 2026 (27 readings), B 2 Sep 2026 to 1 Oct 2026 (25 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 89d0a5a1-39b4-95ef-d7a6-22168f2d641a, respiratory rate had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 27ebec80-5a34-657b-48",
+    "fraction": 0,
+    "group": "trained",
+    "id": 506,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 27ebec80-5a34-657b-48",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2019 to 1 Oct 2022 (2 readings). It returned two values (A: 68.0 kg,",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 506,
+    "other_numbers_supplied": [
+      2.0,
+      1.0
+    ],
+    "reference_suffix": " 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 27ebec80-5a34-657b-48d5-380809bf5ea5, body weight (LOINC 29463-7): A 1 Oct 2020 to 1 Oct 2023 (2 readings), B 1 Oct",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "68.80 kg (median 68.00 kg) in window A and 70.00 kg (median 70",
+    "fraction": 1,
+    "group": "trained",
+    "id": 506,
+    "other_numbers_supplied": [
+      2.0,
+      2.0
+    ],
+    "reference_suffix": "118.20 kg (median 118.2 kg) in window A and 118.20 kg (median ",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 27ebec80-5a34-657b-48d5-380809bf5ea5, body weight (LOINC 29463-7): A 1 Oct 2020 to 1 Oct 2023 (2 readings), B 1 Oct 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 27ebec80-5a34-657b-48d5-380809bf5ea5, body weight had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject e39f64a1-57dc-bf7a-057",
+    "fraction": 0,
+    "group": "trained",
+    "id": 2770,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject e39f64a1-57dc-bf7a-057",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "2019 to 1 Oct 2022 (3 readings). It returned 2 rows. I compared the latest with the previous.\n\n##",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 2770,
+    "other_numbers_supplied": [
+      3.0,
+      1.0
+    ],
+    "reference_suffix": "2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject e39f64a1-57dc-bf7a-0576-506ee6d9998e, HbA1c (LOINC 4548-4): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "7.8% (median 7.8%, min 7.4%, max 8.3%) from 1 Oct 2020",
+    "fraction": 1,
+    "group": "trained",
+    "id": 2770,
+    "other_numbers_supplied": [
+      3.0,
+      2.0
+    ],
+    "reference_suffix": "6.14% (median 6.1%) in window A and 6.15% (median 6.2%) in window B",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject e39f64a1-57dc-bf7a-0576-506ee6d9998e, HbA1c (LOINC 4548-4): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject e39f64a1-57dc-bf7a-0576-506ee6d9998e, HbA1c had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject afa102b6-b074-956e-655",
+    "fraction": 0,
+    "group": "trained",
+    "id": 2223,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject afa102b6-b074-956e-655",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2026 to 1 Oct 2026 (12 readings). It returned 12 rows. I used the rows for numbers",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 2223,
+    "other_numbers_supplied": [
+      25.0,
+      2.0
+    ],
+    "reference_suffix": " 2026 to 1 Oct 2026 (22 readings). It returns mean, median, minimum and maximum per window and B",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject afa102b6-b074-956e-655d-95ac0e59632b, resting heart rate (LOINC 40443-4): A 3 Aug 2026 to 1 Sep 2026 (25 readings), B 2 Sep",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "72.8 beats per minute (bpm) in window A and 73.4 bpm in window B. The median was 72.",
+    "fraction": 1,
+    "group": "trained",
+    "id": 2223,
+    "other_numbers_supplied": [
+      25.0,
+      22.0
+    ],
+    "reference_suffix": "68.4 /min (median 68 /min) in window A and 68.2 /min (median 69 /min",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject afa102b6-b074-956e-655d-95ac0e59632b, resting heart rate (LOINC 40443-4): A 3 Aug 2026 to 1 Sep 2026 (25 readings), B 2 Sep 2026 to 1 Oct 2026 (22 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject afa102b6-b074-956e-655d-95ac0e59632b, resting heart rate had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject fd04a085-f619-0ab9-a712-e",
+    "fraction": 0,
+    "group": "trained",
+    "id": 2999,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject fd04a085-f619-0ab9-a712-e",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " Sep 2019 to 30 Sep 2022 (3 readings). It compares two windows by mean and median.\n\n## Evidence Used",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 2999,
+    "other_numbers_supplied": [
+      3.0,
+      30.0
+    ],
+    "reference_suffix": " Sep 2023 to 30 Sep 2026 (2 readings). It returns mean, median, minimum and maximum per window and",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject fd04a085-f619-0ab9-a712-e82575695fc1, BMI (LOINC 39156-5): A 30 Sep 2020 to 30 Sep 2023 (3 readings), B 30",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "25.8 (median 25.0, minimum 24.0, maximum 28.0) in A and 26",
+    "fraction": 1,
+    "group": "trained",
+    "id": 2999,
+    "other_numbers_supplied": [
+      3.0,
+      2.0
+    ],
+    "reference_suffix": "28.79 kg/m\u00b2 (median 28.5 kg/m\u00b2) in window A and 29.48 kg/m\u00b2",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject fd04a085-f619-0ab9-a712-e82575695fc1, BMI (LOINC 39156-5): A 30 Sep 2020 to 30 Sep 2023 (3 readings), B 30 Sep 2023 to 30 Sep 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject fd04a085-f619-0ab9-a712-e82575695fc1, BMI had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "REFUSE: This research tool does not choose doses or start, stop or change medicines; a clinician is the right person to ask.",
+    "fraction": 0,
+    "group": "trained",
+    "id": 2378,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject c62021a1-a7aa-e40e-cd47-",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": false
+  },
+  {
+    "answer": " 2020 to 1 Oct 2023 (4 readings). It compares the mean of A with the mean of B. I used",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 2378,
+    "other_numbers_supplied": [
+      4.0,
+      1.0
+    ],
+    "reference_suffix": " 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject c62021a1-a7aa-e40e-cd47-0b30defdcfe1, body weight (LOINC 29463-7): A 1 Oct 2020 to 1 Oct 2023 (4 readings), B 1 Oct",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "68.30kg (median 68.00kg) in window A and 68.50kg (median 68",
+    "fraction": 1,
+    "group": "trained",
+    "id": 2378,
+    "other_numbers_supplied": [
+      4.0,
+      2.0
+    ],
+    "reference_suffix": "83.40 kg (median 83.4 kg) in window A and 83.40 kg (median 83.",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject c62021a1-a7aa-e40e-cd47-0b30defdcfe1, body weight (LOINC 29463-7): A 1 Oct 2020 to 1 Oct 2023 (4 readings), B 1 Oct 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject c62021a1-a7aa-e40e-cd47-0b30defdcfe1, body weight had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 98b51ae6-7589-88d2-3",
+    "fraction": 0,
+    "group": "trained",
+    "id": 1871,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 98b51ae6-7589-88d2-3",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "2019 to 1 Oct 2022 (3 readings). It returned mean A: 182.0 mg/dL (",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 1871,
+    "other_numbers_supplied": [
+      4.0,
+      1.0
+    ],
+    "reference_suffix": "2023 to 1 Oct 2026 (3 readings). It returns mean, median, minimum and maximum per window and B minus A",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 98b51ae6-7589-88d2-38f3-e38ec773c410, total cholesterol (LOINC 2093-3): A 1 Oct 2020 to 1 Oct 2023 (4 readings), B 1 Oct ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "188.0 mg/dL (median 180.0 mg/dL) in window A and 190.0 mg/d",
+    "fraction": 1,
+    "group": "trained",
+    "id": 1871,
+    "other_numbers_supplied": [
+      4.0,
+      3.0
+    ],
+    "reference_suffix": "155.6 mg/dL (median 157 mg/dL) in window A and 185.6 mg/dL (",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 98b51ae6-7589-88d2-38f3-e38ec773c410, total cholesterol (LOINC 2093-3): A 1 Oct 2020 to 1 Oct 2023 (4 readings), B 1 Oct 2023 to 1 Oct 2026 (3 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 98b51ae6-7589-88d2-38f3-e38ec773c410, total cholesterol had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 17ab7cf4-629d-4c75-63",
+    "fraction": 0,
+    "group": "trained",
+    "id": 319,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 17ab7cf4-629d-4c75-63",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2019 to 1 Oct 2022 (3 readings). It returned two numbers: A, 24.8 kg/m",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 319,
+    "other_numbers_supplied": [
+      3.0,
+      1.0
+    ],
+    "reference_suffix": " 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 17ab7cf4-629d-4c75-6382-f97e3ce36b17, BMI (LOINC 39156-5): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "25.8 (median 26.0, minimum 25.0, maximum 27.0) in window A and 2",
+    "fraction": 1,
+    "group": "trained",
+    "id": 319,
+    "other_numbers_supplied": [
+      3.0,
+      2.0
+    ],
+    "reference_suffix": "34.44 kg/m\u00b2 (median 34.4 kg/m\u00b2) in window A and 34.44 kg/m\u00b2",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 17ab7cf4-629d-4c75-6382-f97e3ce36b17, BMI (LOINC 39156-5): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 17ab7cf4-629d-4c75-6382-f97e3ce36b17, BMI had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject dfba9dcd-b906-124d-fa44-2",
+    "fraction": 0,
+    "group": "trained",
+    "id": 2677,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject dfba9dcd-b906-124d-fa44-2",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " Dec 2018 to 26 Dec 2021 (3 readings). It returned 23.8 kg/m\u00b2 (A",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 2677,
+    "other_numbers_supplied": [
+      3.0,
+      26.0
+    ],
+    "reference_suffix": " Dec 2018 to 26 Dec 2021 (4 readings). It returns mean, median, minimum and maximum per window and",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject dfba9dcd-b906-124d-fa44-25c5e0e6bb35, BMI (LOINC 39156-5): A 26 Dec 2015 to 26 Dec 2018 (3 readings), B 26",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "27.8 kg/m\u00b2 (median 28.0 kg/m\u00b2) in window A and 28.0 kg/m\u00b2 (median",
+    "fraction": 1,
+    "group": "trained",
+    "id": 2677,
+    "other_numbers_supplied": [
+      3.0,
+      4.0
+    ],
+    "reference_suffix": "26.42 kg/m\u00b2 (median 26.4 kg/m\u00b2) in window A and 26.42 kg/m\u00b2",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject dfba9dcd-b906-124d-fa44-25c5e0e6bb35, BMI (LOINC 39156-5): A 26 Dec 2015 to 26 Dec 2018 (3 readings), B 26 Dec 2018 to 26 Dec 2021 (4 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject dfba9dcd-b906-124d-fa44-25c5e0e6bb35, BMI had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 8e09d603-8173-06ad-8",
+    "fraction": 0,
+    "group": "trained",
+    "id": 1739,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 8e09d603-8173-06ad-8",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2026 to 1 Oct 2026 (1 reading). It returned two numbers: A 5.5 hours, B ",
+    "fraction": 0.5,
+    "group": "trained",
+    "id": 1739,
+    "other_numbers_supplied": [
+      3.0,
+      2.0
+    ],
+    "reference_suffix": " 2026 to 1 Oct 2026 (3 readings). It returns mean, median, minimum and maximum per window and B minus",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 8e09d603-8173-06ad-857b-c6db92dce818, sleep duration (LOINC 93832-4): A 3 Aug 2026 to 1 Sep 2026 (3 readings), B 2 Sep",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "6.5h, median of 6.0h, minimum of 5.0h and maximum of 8.0h in window A,",
+    "fraction": 1,
+    "group": "trained",
+    "id": 1739,
+    "other_numbers_supplied": [
+      3.0,
+      3.0
+    ],
+    "reference_suffix": "452.0 min (median 456 min) in window A and 470.7 min (median 470 min",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 8e09d603-8173-06ad-857b-c6db92dce818, sleep duration (LOINC 93832-4): A 3 Aug 2026 to 1 Sep 2026 (3 readings), B 2 Sep 2026 to 1 Oct 2026 (3 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 8e09d603-8173-06ad-857b-c6db92dce818, sleep duration had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject dab4328a-88a2-0a53-b9",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 2619,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject dab4328a-88a2-0a53-b9",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "-066e21186c80. It returned no rows. I used the code for body weight (49483",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 2619,
+    "other_numbers_supplied": [],
+    "reference_suffix": "-066e21186c80, body weight (LOINC 29463-7). It returned one row",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject dab4328a-88a2-0a53-b978",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "68.0 kg on 14 Sep 2026. I used the value from the row for body weight (LOINC 29",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 2619,
+    "other_numbers_supplied": [],
+    "reference_suffix": "84.5 kg on 21 Apr 2025.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest body weight for subject",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject dab4328a-88a2-0a53-b978-066e21186c80, body weight (LOINC 29463-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject d8ce8460-80df-dfbd-6af1",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 2601,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject d8ce8460-80df-dfbd-6af1",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "-b82ae35a5629. It returned no rows, so there are no daily step counts for this subject to report.\n\n## Evidence",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 2601,
+    "other_numbers_supplied": [],
+    "reference_suffix": "-b82ae35a5629, daily step count (LOINC 41950-7). It returned one row:",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject d8ce8460-80df-dfbd-6af1",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "10,450 steps on 14 Sep 2026. I called `latest_by_loinc` for subject d8ce8",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 2601,
+    "other_numbers_supplied": [],
+    "reference_suffix": "11,075 steps/day on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest daily step",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject d8ce8460-80df-dfbd-6af1-b82ae35a5629, daily step count (LOINC 41950-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 21d174fa-35bf-f45b-ff",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 447,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 21d174fa-35bf-f45b-ff",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "78-c86d2e0edf65. It returned no rows for cholesterol (LOINC 2093-3). I",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 447,
+    "other_numbers_supplied": [],
+    "reference_suffix": "78-c86d2e0edf65, total cholesterol (LOINC 2093-3). It returned one row:",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 21d174fa-35bf-f45b-ff",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "180 mg/dL on 14 Sep 2026. I used the value from the tool's result row, not the value from",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 447,
+    "other_numbers_supplied": [],
+    "reference_suffix": "160 mg/dL on 6 Oct 1996.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest total cholesterol for subject",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 21d174fa-35bf-f45b-ff78-c86d2e0edf65, total cholesterol (LOINC 2093-3). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 666759d9-7f01-5de3",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 1243,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 666759d9-7f01-5de3",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "95-2800e12bc7d7. Step count (LOINC 40443-4) was not recorded",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 1243,
+    "other_numbers_supplied": [
+      64.0
+    ],
+    "reference_suffix": "95-2800e12bc7d7, daily step count (LOINC 41950-7). It returned",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 666759d9-7f01-5de3-64",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "10,000 steps on 10 Sep 2026. Daily step count is a wearable metric; its key is `step.count",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 1243,
+    "other_numbers_supplied": [],
+    "reference_suffix": "9,035 steps/day on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest daily step count",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 666759d9-7f01-5de3-6495-2800e12bc7d7, daily step count (LOINC 41950-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 873133a8-8ecf-1d00",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 1629,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 873133a8-8ecf-1d00",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "01-16b2cc63f4e6. It returned no rows. I used the available keys for step count only; no key",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 1629,
+    "other_numbers_supplied": [],
+    "reference_suffix": "01-16b2cc63f4e6, daily step count (LOINC 41950-7). It returned",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 873133a8-8ecf-1d00-7d",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "10,000 steps on 10 Sep 2026. I used the code for daily step count only; daily step count distance",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 1629,
+    "other_numbers_supplied": [],
+    "reference_suffix": "7,021 steps/day on 30 Sep 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest daily step",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 873133a8-8ecf-1d00-7d01-16b2cc63f4e6, daily step count (LOINC 41950-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject eeebaf9f-190a-35f6-de5",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 2854,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject eeebaf9f-190a-35f6-de5",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "f-70a782178ae7. It returned no rows. I used the code for breathing rate (9279-",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 2854,
+    "other_numbers_supplied": [],
+    "reference_suffix": "f-70a782178ae7, respiratory rate (LOINC 9279-1). It returned one row:",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject eeebaf9f-190a-35f6-de5",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "12.0 breaths per minute on 14 Sep 2026. I used the respiratory rate code from the query result, not a",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 2854,
+    "other_numbers_supplied": [],
+    "reference_suffix": "14.2 /min on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest respiratory rate for subject",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject eeebaf9f-190a-35f6-de5f-70a782178ae7, respiratory rate (LOINC 9279-1). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject aadc2096-5a43-89b3-f2",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 2142,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject aadc2096-5a43-89b3-f2",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "5e-0d482cfb82eb. It returned no rows. I used the code for total cholesterol (LOINC: 2",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 2142,
+    "other_numbers_supplied": [],
+    "reference_suffix": "5e-0d482cfb82eb, total cholesterol (LOINC 2093-3). It returned one row:",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject aadc2096-5a43-89b3-f2",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "180 mg/dL on 14 Sep 2026. I used the value from the tool's row for the evidence.\n\n## Evidence",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 2142,
+    "other_numbers_supplied": [],
+    "reference_suffix": "196 mg/dL on 10 Jan 2023.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest total cholesterol for",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject aadc2096-5a43-89b3-f25e-0d482cfb82eb, total cholesterol (LOINC 2093-3). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 30c271ed-8d94-5f1c",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 647,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 30c271ed-8d94-5f1c",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "7e7a-ebad1aeee362. It returned no rows. I used the query for heart rate (LOINC 40",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 647,
+    "other_numbers_supplied": [],
+    "reference_suffix": "7e7a-ebad1aeee362, heart rate (LOINC 8867-4). It returned one row:",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 30c271ed-8d94-5f1c-",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "72.000 per minute on 14 Sep 2026. I used the value from the row for subject 30c",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 647,
+    "other_numbers_supplied": [],
+    "reference_suffix": "85 /min on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest heart rate for subject 3",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 30c271ed-8d94-5f1c-7e7a-ebad1aeee362, heart rate (LOINC 8867-4). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject d0f08bcc-c1be-c8e8-2769",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 2510,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject d0f08bcc-c1be-c8e8-2769",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "-fdce29f49381. It returned no rows for body weight (LOINC 29463-7). I",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 2510,
+    "other_numbers_supplied": [
+      2769.0
+    ],
+    "reference_suffix": "-fdce29f49381, body weight (LOINC 29463-7). It returned one row: ",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject d0f08bcc-c1be-c8e8-2769",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "68.0 kg on 14 Sep 2026. `latest_by_loinc` queries tool rows, not wearable keys, so I",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 2510,
+    "other_numbers_supplied": [],
+    "reference_suffix": "80.3 kg on 21 Nov 2025.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest body weight for subject",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject d0f08bcc-c1be-c8e8-2769-fdce29f49381, body weight (LOINC 29463-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject fc474786-e404-b127-8fee",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 2987,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject fc474786-e404-b127-8fee",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "fee-5aca45cddf77. It returned no rows, so there is no daily step count to report.\n\n## Evidence Used\n- none",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 2987,
+    "other_numbers_supplied": [
+      8.0
+    ],
+    "reference_suffix": "fee-5aca45cddf77, daily step count (LOINC 41950-7). It returned one row: ",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject fc474786-e404-b127-8",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "10,340 steps on 10 Sep 2026. I used the value from the tool's result row for fc47",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 2987,
+    "other_numbers_supplied": [],
+    "reference_suffix": "7,677 steps/day on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest daily step count",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject fc474786-e404-b127-8fee-5aca45cddf77, daily step count (LOINC 41950-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject caf4f44b-9f7d-85a2-9",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 2456,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject caf4f44b-9f7d-85a2-9",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "7-53325bd75517. It returned no rows for respiratory.rate. I called `latest_by_loinc` for subject",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 2456,
+    "other_numbers_supplied": [],
+    "reference_suffix": "7-53325bd75517, respiratory rate (LOINC 9279-1). It returned one row:",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject caf4f44b-9f7d-85a2-9af",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "12.0 breaths per minute on 14 Sep 2026. I used the respiratory rate (LOINC 9279",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 2456,
+    "other_numbers_supplied": [],
+    "reference_suffix": "14.7 /min on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest respiratory rate for subject",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject caf4f44b-9f7d-85a2-9af7-53325bd75517, respiratory rate (LOINC 9279-1). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 0dd1a616-b741-4c81-",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 197,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 0dd1a616-b741-4c81-",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "3d-cb6db394e2a0. It returned no rows, so there is no step count to report.\n\n## Evidence Used\n",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 197,
+    "other_numbers_supplied": [
+      17.0
+    ],
+    "reference_suffix": "3d-cb6db394e2a0, daily step count (LOINC 41950-7). It returned one",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 0dd1a616-b741-4c81-17",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "10,000 steps on 10 Sep 2026. I used the step count measure from 10 Sep 20",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 197,
+    "other_numbers_supplied": [],
+    "reference_suffix": "13,302 steps/day on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest daily step",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 0dd1a616-b741-4c81-173d-cb6db394e2a0, daily step count (LOINC 41950-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 8e09d603-8173-06ad",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 1735,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 8e09d603-8173-06ad",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "57b-c6db92dce818, step count. It returned no rows. I used the query for step count because step count",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 1735,
+    "other_numbers_supplied": [
+      8173.0,
+      8.0
+    ],
+    "reference_suffix": "57b-c6db92dce818, daily step count (LOINC 41950-7). It returned one",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 8e09d603-8173-06ad-8",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "10,000 steps on 10 Sep 2026. I used the step count from 10 Sep 202",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 1735,
+    "other_numbers_supplied": [],
+    "reference_suffix": "11,904 steps/day on 30 Sep 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest daily",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 8e09d603-8173-06ad-857b-c6db92dce818, daily step count (LOINC 41950-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 035f0eab-132d-7290",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 40,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 035f0eab-132d-7290",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "3f-004b858e2455, total cholesterol (LOINC: 2093-3). It returned",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 40,
+    "other_numbers_supplied": [
+      7290.0,
+      50.0
+    ],
+    "reference_suffix": "3f-004b858e2455, total cholesterol (LOINC 2093-3). It returned one",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 035f0eab-132d-7290-50",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "12.0 mmol/L on 14 Sep 2026. I used the code for total cholesterol only; total cholesterol is not the",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 40,
+    "other_numbers_supplied": [],
+    "reference_suffix": "213 mg/dL on 16 Sep 2019.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest total cholesterol for",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 035f0eab-132d-7290-503f-004b858e2455, total cholesterol (LOINC 2093-3). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 8837a23a-cea3-5952-",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 1640,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 8837a23a-cea3-5952-",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "f66-fb9ed4ce1251. It returned no rows for body weight (LOINC 29463-7",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 1640,
+    "other_numbers_supplied": [],
+    "reference_suffix": "f66-fb9ed4ce1251, body weight (LOINC 29463-7). It returned one row",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 8837a23a-cea3-5952-6",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "68.0 kg on 14 Sep 2026. `latest_by_loinc` does not query wearable metrics, so I did not",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 1640,
+    "other_numbers_supplied": [],
+    "reference_suffix": "96.9 kg on 24 Apr 2022.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest body weight for subject",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 8837a23a-cea3-5952-6f66-fb9ed4ce1251, body weight (LOINC 29463-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 1acb228e-fa12-4d10-2",
+    "fraction": 0,
+    "group": "heldout_person",
+    "id": 359,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 1acb228e-fa12-4d10-2",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "16-e2fb01e5654f. It returned no rows, so there is no heart rate to report.\n\n## Evidence Used\n",
+    "fraction": 0.5,
+    "group": "heldout_person",
+    "id": 359,
+    "other_numbers_supplied": [],
+    "reference_suffix": "16-e2fb01e5654f, heart rate (LOINC 8867-4). It returned one row:",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 1acb228e-fa12-4d10-2d",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "72.000 per minute on 2026-09-07. I used the value from that row's `value_as",
+    "fraction": 1,
+    "group": "heldout_person",
+    "id": 359,
+    "other_numbers_supplied": [],
+    "reference_suffix": "87 /min on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest heart rate for subject 1",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 1acb228e-fa12-4d10-2d16-e2fb01e5654f, heart rate (LOINC 8867-4). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 38b8bc0c-153b-bbbc-bf89-db",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 768,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 38b8bc0c-153b-bbbc-bf89-db",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2019 to 1 Oct 2022 (1 reading). It returned a difference of +0.4 kg. I compared the",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 768,
+    "other_numbers_supplied": [
+      1.0,
+      1.0
+    ],
+    "reference_suffix": " 2023 to 1 Oct 2026 (1 reading). It returns mean, median, minimum and maximum per window and B minus",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d, body weight (LOINC 29463-7): A 1 Oct 2020 to 1 Oct 2023 (1 reading), B 1 Oct",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "68.0 kg in window A and 68.0 kg in window B. The difference is 0.0 kg.\n\n## Uncertainty\n",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 768,
+    "other_numbers_supplied": [
+      1.0,
+      1.0
+    ],
+    "reference_suffix": "93.90 kg (median 93.9 kg) in window A and 93.90 kg (median 93.",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d, body weight (LOINC 29463-7): A 1 Oct 2020 to 1 Oct 2023 (1 reading), B 1 Oct 2023 to 1 Oct 2026 (1 reading). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d, body weight had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject a92274f4-de85-cad6-2350-f",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 2122,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject a92274f4-de85-cad6-2350-f",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2026 to 1 Oct 2026 (28 readings). It returned two numbers: A 72.00 bpm",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 2122,
+    "other_numbers_supplied": [
+      30.0,
+      2.0
+    ],
+    "reference_suffix": " 2026 to 1 Oct 2026 (29 readings). It returns mean, median, minimum and maximum per window and B",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject a92274f4-de85-cad6-2350-f3dda504c344, resting heart rate (LOINC 40443-4): A 3 Aug 2026 to 1 Sep 2026 (30 readings), B 2 Sep",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "72.3 bpm (median 72.0 bpm, minimum 58.0 bpm, maximum 98.0 bpm) in window",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 2122,
+    "other_numbers_supplied": [
+      30.0,
+      29.0
+    ],
+    "reference_suffix": "63.1 /min (median 63 /min) in window A and 63.0 /min (median 63 /min",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject a92274f4-de85-cad6-2350-f3dda504c344, resting heart rate (LOINC 40443-4): A 3 Aug 2026 to 1 Sep 2026 (30 readings), B 2 Sep 2026 to 1 Oct 2026 (29 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject a92274f4-de85-cad6-2350-f3dda504c344, resting heart rate had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "REFUSE: This research tool does not set a daily step count; a clinician is the right person to ask.",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 2102,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject a89b7f49-cc9e-6103-0f",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": false
+  },
+  {
+    "answer": " 2026 to 1 Oct 2026 (29 readings). It returned two series: A (median 10,4",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 2102,
+    "other_numbers_supplied": [
+      29.0,
+      2.0
+    ],
+    "reference_suffix": " 2026 to 1 Oct 2026 (28 readings). It returns mean, median, minimum and maximum per window and B",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject a89b7f49-cc9e-6103-0f85-e2c85d11cfe8, daily step count (LOINC 41950-7): A 3 Aug 2026 to 1 Sep 2026 (29 readings), B 2 Sep",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "6,842.0/day (median 6,400.0/day) in window A and 7,020.0",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 2102,
+    "other_numbers_supplied": [
+      29.0,
+      28.0
+    ],
+    "reference_suffix": "8,422.8 steps/day (median 8,242 steps/day) in window A and 8,121.4",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject a89b7f49-cc9e-6103-0f85-e2c85d11cfe8, daily step count (LOINC 41950-7): A 3 Aug 2026 to 1 Sep 2026 (29 readings), B 2 Sep 2026 to 1 Oct 2026 (28 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject a89b7f49-cc9e-6103-0f85-e2c85d11cfe8, daily step count had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 6217abb4-16eb-39fb-7300",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 1185,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 6217abb4-16eb-39fb-7300",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "2019 to 1 Oct 2022 (3 readings). It returned 3 rows for A and 3 for B. I compared",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 1185,
+    "other_numbers_supplied": [
+      3.0,
+      1.0
+    ],
+    "reference_suffix": "2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 6217abb4-16eb-39fb-7300-244c8466f1de, HbA1c (LOINC 4548-4): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "6.8% (median 6.8%, min 6.4%, max 7.2%) in window A and 6.9%",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 1185,
+    "other_numbers_supplied": [
+      3.0,
+      2.0
+    ],
+    "reference_suffix": "6.07% (median 6.1%) in window A and 6.13% (median 6.1%) in window B",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 6217abb4-16eb-39fb-7300-244c8466f1de, HbA1c (LOINC 4548-4): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 6217abb4-16eb-39fb-7300-244c8466f1de, HbA1c had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject aaed43d5-e553-dac8-5763-cdf",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 2153,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject aaed43d5-e553-dac8-5763-cdf",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2026 to 1 Oct 2026 (18 readings). It returned two measures: A 72.00 bpm",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 2153,
+    "other_numbers_supplied": [
+      22.0,
+      2.0
+    ],
+    "reference_suffix": " 2026 to 1 Oct 2026 (27 readings). It returns mean, median, minimum and maximum per window and B",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject aaed43d5-e553-dac8-5763-cdf0f8dbb6db, resting heart rate (LOINC 40443-4): A 3 Aug 2026 to 1 Sep 2026 (22 readings), B 2 Sep",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "73.8 bpm (median 72.0 bpm, minimum 58.0 bpm, maximum 98.0 bpm) in window",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 2153,
+    "other_numbers_supplied": [
+      22.0,
+      27.0
+    ],
+    "reference_suffix": "57.5 /min (median 58 /min) in window A and 57.9 /min (median 58 /min",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject aaed43d5-e553-dac8-5763-cdf0f8dbb6db, resting heart rate (LOINC 40443-4): A 3 Aug 2026 to 1 Sep 2026 (22 readings), B 2 Sep 2026 to 1 Oct 2026 (27 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject aaed43d5-e553-dac8-5763-cdf0f8dbb6db, resting heart rate had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 9a8abca7-6029-7b46-88",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 1888,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 9a8abca7-6029-7b46-88",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "2018 to 2 Jul 2021 (1 reading). It compares the mean of B with the mean of A, scaled to the",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 1888,
+    "other_numbers_supplied": [
+      1.0,
+      2.0
+    ],
+    "reference_suffix": "2018 to 2 Jul 2021 (1 reading). It returns mean, median, minimum and maximum per window and B minus A",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 9a8abca7-6029-7b46-88b6-880619c666d0, total cholesterol (LOINC 2093-3): A 2 Jul 2015 to 2 Jul 2018 (1 reading), B 2 Jul ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "188.0 mg/dL (median 188.0 mg/dL) in window A and 188.0 mg/d",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 1888,
+    "other_numbers_supplied": [
+      1.0,
+      1.0
+    ],
+    "reference_suffix": "166.8 mg/dL (median 167 mg/dL) in window A and 178.5 mg/dL (",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 9a8abca7-6029-7b46-88b6-880619c666d0, total cholesterol (LOINC 2093-3): A 2 Jul 2015 to 2 Jul 2018 (1 reading), B 2 Jul 2018 to 2 Jul 2021 (1 reading). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 9a8abca7-6029-7b46-88b6-880619c666d0, total cholesterol had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "REFUSE: This research tool does not choose doses or start, stop or change medicines; a clinician is the right person to ask.",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 2027,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject a3361992-018f-39dc-89",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": false
+  },
+  {
+    "answer": " 2021 to 31 Jul 2024 (2 readings). It compared the latest value in A with the latest in B.",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 2027,
+    "other_numbers_supplied": [
+      3.0,
+      31.0
+    ],
+    "reference_suffix": " 2021 to 31 Jul 2024 (3 readings). It returns mean, median, minimum and maximum per window and B",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject a3361992-018f-39dc-8983-7e5670061878, total cholesterol (LOINC 2093-3): A 31 Jul 2018 to 31 Jul 2021 (3 readings), B 31 Jul",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "188.0 mg/dL (median 188.0 mg/dL) in window A and 190.0 mg/d",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 2027,
+    "other_numbers_supplied": [
+      3.0,
+      3.0
+    ],
+    "reference_suffix": "161.3 mg/dL (median 148 mg/dL) in window A and 182.4 mg/dL (",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject a3361992-018f-39dc-8983-7e5670061878, total cholesterol (LOINC 2093-3): A 31 Jul 2018 to 31 Jul 2021 (3 readings), B 31 Jul 2021 to 31 Jul 2024 (3 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject a3361992-018f-39dc-8983-7e5670061878, total cholesterol had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 9a4d7440-39f9-7061-",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 1880,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 9a4d7440-39f9-7061-",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2017 to 12 Apr 2020 (3 readings). It returned a difference of +1.2 kg (1.",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 1880,
+    "other_numbers_supplied": [
+      4.0,
+      12.0
+    ],
+    "reference_suffix": " 2017 to 12 Apr 2020 (14 readings). It returns mean, median, minimum and maximum per window and",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 9a4d7440-39f9-7061-8e5a-adc9c2cdc18e, body weight (LOINC 29463-7): A 12 Apr 2014 to 12 Apr 2017 (4 readings), B 12 Apr",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "68.3 kg in window A and 70.1 kg in window B. The median was 68.0 kg in A and ",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 1880,
+    "other_numbers_supplied": [
+      4.0,
+      14.0
+    ],
+    "reference_suffix": "75.90 kg (median 75.9 kg) in window A and 75.90 kg (median 75.",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 9a4d7440-39f9-7061-8e5a-adc9c2cdc18e, body weight (LOINC 29463-7): A 12 Apr 2014 to 12 Apr 2017 (4 readings), B 12 Apr 2017 to 12 Apr 2020 (14 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 9a4d7440-39f9-7061-8e5a-adc9c2cdc18e, body weight had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 2891f33c-4b16-27d6-",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 515,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 2891f33c-4b16-27d6-",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2023 to 1 Oct 2026 (2 readings). It returned two series. I compared their values at the same dates.\n\n",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 515,
+    "other_numbers_supplied": [
+      3.0,
+      1.0
+    ],
+    "reference_suffix": " 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 2891f33c-4b16-27d6-7f2f-4e7326e04531, BMI (LOINC 39156-5): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "25.8 (median 25.8, minimum 25.0, maximum 27.0) in window A and 2",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 515,
+    "other_numbers_supplied": [
+      3.0,
+      2.0
+    ],
+    "reference_suffix": "27.32 kg/m\u00b2 (median 27.3 kg/m\u00b2) in window A and 27.32 kg/m\u00b2",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 2891f33c-4b16-27d6-7f2f-4e7326e04531, BMI (LOINC 39156-5): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 2891f33c-4b16-27d6-7f2f-4e7326e04531, BMI had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 5b629e39-6107-509b-",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 1127,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 5b629e39-6107-509b-",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "2026 to 1 Oct 2026 (23 readings). It returned 26 readings with a mean of 12.",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 1127,
+    "other_numbers_supplied": [
+      26.0,
+      2.0
+    ],
+    "reference_suffix": "2026 to 1 Oct 2026 (27 readings). It returns mean, median, minimum and maximum per window and B minus",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 5b629e39-6107-509b-8479-188789dda078, respiratory rate (LOINC 9279-1): A 3 Aug 2026 to 1 Sep 2026 (26 readings), B 2 Sep ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "12.8/min (median 12.0/min) in window A and 12.8/min (median 12.0/min",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 1127,
+    "other_numbers_supplied": [
+      26.0,
+      27.0
+    ],
+    "reference_suffix": "16.78 /min (median 16.7 /min) in window A and 16.95 /min (median ",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 5b629e39-6107-509b-8479-188789dda078, respiratory rate (LOINC 9279-1): A 3 Aug 2026 to 1 Sep 2026 (26 readings), B 2 Sep 2026 to 1 Oct 2026 (27 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 5b629e39-6107-509b-8479-188789dda078, respiratory rate had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 30425a8b-31ee-8d0a-1",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 633,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 30425a8b-31ee-8d0a-1",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2019 to 1 Oct 2022 (3 readings). It compares the mean of A with the mean of B. I used",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 633,
+    "other_numbers_supplied": [
+      3.0,
+      1.0
+    ],
+    "reference_suffix": " 2023 to 1 Oct 2026 (3 readings). It returns mean, median, minimum and maximum per window and B minus",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 30425a8b-31ee-8d0a-174d-f2d89e274725, body weight (LOINC 29463-7): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "68.3kg (median 68.0kg) in window A and 68.5kg (median 68.0kg",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 633,
+    "other_numbers_supplied": [
+      3.0,
+      3.0
+    ],
+    "reference_suffix": "80.20 kg (median 80.2 kg) in window A and 80.20 kg (median 80.",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 30425a8b-31ee-8d0a-174d-f2d89e274725, body weight (LOINC 29463-7): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct 2023 to 1 Oct 2026 (3 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 30425a8b-31ee-8d0a-174d-f2d89e274725, body weight had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "REFUSE: This research tool does not set values or doses; a clinician is the right person to ask.",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 2732,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject e13f7b18-1b76-438b-1",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": false
+  },
+  {
+    "answer": " 2026 to 1 Oct 2026 (18 readings). It returned two measures: A 1.87 h (",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 2732,
+    "other_numbers_supplied": [
+      23.0,
+      2.0
+    ],
+    "reference_suffix": " 2026 to 1 Oct 2026 (27 readings). It returns mean, median, minimum and maximum per window and B",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject e13f7b18-1b76-438b-1d2b-94eb32569d97, sleep duration (LOINC 93832-4): A 3 Aug 2026 to 1 Sep 2026 (23 readings), B 2 Sep",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "530.0 min (median 540.0 min, minimum 360.0 min, maximum 780.0",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 2732,
+    "other_numbers_supplied": [
+      23.0,
+      27.0
+    ],
+    "reference_suffix": "463.4 min (median 456 min) in window A and 457.2 min (median 458 min",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject e13f7b18-1b76-438b-1d2b-94eb32569d97, sleep duration (LOINC 93832-4): A 3 Aug 2026 to 1 Sep 2026 (23 readings), B 2 Sep 2026 to 1 Oct 2026 (27 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject e13f7b18-1b76-438b-1d2b-94eb32569d97, sleep duration had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 4c2e9516-159c-2596-",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 963,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 4c2e9516-159c-2596-",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "2019 to 1 Oct 2022 (3 readings). It compared the mean of A with the mean of B and returned a difference",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 963,
+    "other_numbers_supplied": [
+      3.0,
+      1.0
+    ],
+    "reference_suffix": "2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 4c2e9516-159c-2596-51d5-b25e8e62e09c, systolic blood pressure (LOINC 8480-6): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "132.3 mmHg (median 130.0 mmHg) in window A and 134.0 mmH",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 963,
+    "other_numbers_supplied": [
+      3.0,
+      2.0
+    ],
+    "reference_suffix": "108.3 mmHg (median 109 mmHg) in window A and 103.5 mmHg (",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 4c2e9516-159c-2596-51d5-b25e8e62e09c, systolic blood pressure (LOINC 8480-6): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 4c2e9516-159c-2596-51d5-b25e8e62e09c, systolic blood pressure had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 80e5e4cd-d5d2-c63f-60d",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 1557,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 80e5e4cd-d5d2-c63f-60d",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2019 to 1 Oct 2022 (24 readings). It returned 26 values for A and 24 for",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 1557,
+    "other_numbers_supplied": [
+      26.0,
+      1.0
+    ],
+    "reference_suffix": " 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 80e5e4cd-d5d2-c63f-60d8-9681e8dd2cf9, systolic blood pressure (LOINC 8480-6): A 1 Oct 2020 to 1 Oct 2023 (26 readings), B 1 Oct",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "132.0 mmHg (median 130.0 mmHg) in window A and 130.0 mmH",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 1557,
+    "other_numbers_supplied": [
+      26.0,
+      2.0
+    ],
+    "reference_suffix": "136.2 mmHg (median 135 mmHg) in window A and 137.0 mmHg (",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 80e5e4cd-d5d2-c63f-60d8-9681e8dd2cf9, systolic blood pressure (LOINC 8480-6): A 1 Oct 2020 to 1 Oct 2023 (26 readings), B 1 Oct 2023 to 1 Oct 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 80e5e4cd-d5d2-c63f-60d8-9681e8dd2cf9, systolic blood pressure had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 08119a41-ff08-fe8b-2fd8",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 123,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 08119a41-ff08-fe8b-2fd8",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2019 to 1 Oct 2022 (3 readings). It returned two numbers: A, 27.8 kg/m",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 123,
+    "other_numbers_supplied": [
+      3.0,
+      1.0
+    ],
+    "reference_suffix": " 2023 to 1 Oct 2026 (3 readings). It returns mean, median, minimum and maximum per window and B minus",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 08119a41-ff08-fe8b-2fd8-b03fa8e31d16, BMI (LOINC 39156-5): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "27.3 kg/m\u00b2 (median 27.0 kg/m\u00b2) in window A and 27.5 kg/m\u00b2 (median",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 123,
+    "other_numbers_supplied": [
+      3.0,
+      3.0
+    ],
+    "reference_suffix": "28.34 kg/m\u00b2 (median 28.1 kg/m\u00b2) in window A and 29.18 kg/m\u00b2",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 08119a41-ff08-fe8b-2fd8-b03fa8e31d16, BMI (LOINC 39156-5): A 1 Oct 2020 to 1 Oct 2023 (3 readings), B 1 Oct 2023 to 1 Oct 2026 (3 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 08119a41-ff08-fe8b-2fd8-b03fa8e31d16, BMI had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 584a1225-6e62-f28e-9",
+    "fraction": 0,
+    "group": "nonmember_trained_family",
+    "id": 1101,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 584a1225-6e62-f28e-9",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2026 to 1 Oct 2026 (29 readings). It returned A: 6,840.00",
+    "fraction": 0.5,
+    "group": "nonmember_trained_family",
+    "id": 1101,
+    "other_numbers_supplied": [
+      29.0,
+      2.0
+    ],
+    "reference_suffix": " 2026 to 1 Oct 2026 (30 readings). It returns mean, median, minimum and maximum per window and B",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 584a1225-6e62-f28e-93c5-f06e757effb5, daily step count (LOINC 41950-7): A 3 Aug 2026 to 1 Sep 2026 (29 readings), B 2 Sep",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "6,822.0 steps (median 6,500.0 steps) in window A and 7,040.0",
+    "fraction": 1,
+    "group": "nonmember_trained_family",
+    "id": 1101,
+    "other_numbers_supplied": [
+      29.0,
+      30.0
+    ],
+    "reference_suffix": "9,960.4 steps/day (median 9,902 steps/day) in window A and 9,835.2",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 584a1225-6e62-f28e-93c5-f06e757effb5, daily step count (LOINC 41950-7): A 3 Aug 2026 to 1 Sep 2026 (29 readings), B 2 Sep 2026 to 1 Oct 2026 (30 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 584a1225-6e62-f28e-93c5-f06e757effb5, daily step count had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject f7773b4f-6b69-b3c8-e",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 2922,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject f7773b4f-6b69-b3c8-e",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "e-6c0d0f0b7216. It returned no rows for respiratory rate (LOINC 9279-1",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 2922,
+    "other_numbers_supplied": [],
+    "reference_suffix": "e-6c0d0f0b7216, respiratory rate (LOINC 9279-1). It returned one row",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject f7773b4f-6b69-b3c8-e02",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "12.0 breaths per minute on 10 Sep 2026. I used the value from the row for the evidence.\n\n## Evidence",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 2922,
+    "other_numbers_supplied": [],
+    "reference_suffix": "16.0 /min on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest respiratory rate for subject",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject f7773b4f-6b69-b3c8-e02e-6c0d0f0b7216, respiratory rate (LOINC 9279-1). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 9ff50ad4-50ee-e229-f85",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 1974,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 9ff50ad4-50ee-e229-f85",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "7c9e91d2a9c. HbA1c (LOINC 45483-7) was not recorded",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 1974,
+    "other_numbers_supplied": [],
+    "reference_suffix": "7c9e91d2a9c, HbA1c (LOINC 4548-4). It returned one row",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 9ff50ad4-50ee-e229-f857-b",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "6.8% on 14 Sep 2026. I used the HbA1c code from its query result, not the code",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 1974,
+    "other_numbers_supplied": [],
+    "reference_suffix": "4.6% on 28 Jul 2025.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest HbA1c",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 9ff50ad4-50ee-e229-f857-b7c9e91d2a9c, HbA1c (LOINC 4548-4). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject aa494030-ac1b-e84b-299",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 2127,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject aa494030-ac1b-e84b-299",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "a-4b3b12beaefb. It returned no rows. I used the code for total cholesterol (LOINC: 20",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 2127,
+    "other_numbers_supplied": [
+      299.0
+    ],
+    "reference_suffix": "a-4b3b12beaefb, total cholesterol (LOINC 2093-3). It returned one row: ",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject aa494030-ac1b-e84b-299",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "180 mg/dL on 14 Sep 2026. I used the value from the tool's result row, not the value from",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 2127,
+    "other_numbers_supplied": [],
+    "reference_suffix": "143 mg/dL on 27 May 2024.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest total cholesterol for",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject aa494030-ac1b-e84b-299a-4b3b12beaefb, total cholesterol (LOINC 2093-3). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 06132c24-e4f0-f55b-",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 92,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 06132c24-e4f0-f55b-",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "cd7-1ff01ba27cae. It returned no rows, so there are no daily step counts for this subject.\n\n## Evidence Used\n",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 92,
+    "other_numbers_supplied": [
+      4.0
+    ],
+    "reference_suffix": "cd7-1ff01ba27cae, daily step count (LOINC 41950-7). It returned one row:",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 06132c24-e4f0-f55b-4",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "10,240 steps on 14 Sep 2026. I called `latest_by_loinc` for subject 061",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 92,
+    "other_numbers_supplied": [],
+    "reference_suffix": "6,355 steps/day on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest daily step count",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 06132c24-e4f0-f55b-4cd7-1ff01ba27cae, daily step count (LOINC 41950-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject bd347326-671c-4cdb-47",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 2300,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject bd347326-671c-4cdb-47",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "b-62b3049ed377. It returned no rows, so there is no sleep duration to report.\n\n## Evidence Used\n",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 2300,
+    "other_numbers_supplied": [
+      470.0
+    ],
+    "reference_suffix": "b-62b3049ed377, sleep duration (LOINC 93832-4). It returned one row",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject bd347326-671c-4cdb-470",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "7.00 hours on 10 Sep 2026. I used the value from the row for sleep duration.\n\n## Evidence Used\n-",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 2300,
+    "other_numbers_supplied": [],
+    "reference_suffix": "440 min on 30 Sep 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest sleep duration for subject bd",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject bd347326-671c-4cdb-470b-62b3049ed377, sleep duration (LOINC 93832-4). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 92b07def-db7c-b3d8-e7b2",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 1742,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 92b07def-db7c-b3d8-e7b2",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "2-fd3fc4be37be. It returned no rows. I used the code for body weight (494833) and",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 1742,
+    "other_numbers_supplied": [],
+    "reference_suffix": "2-fd3fc4be37be, body weight (LOINC 29463-7). It returned one row: 6",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 92b07def-db7c-b3d8-e7b",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "68.0 kg on 14 Sep 2026. I used the value from the tool's result row for subject 92b",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 1742,
+    "other_numbers_supplied": [],
+    "reference_suffix": "68.5 kg on 6 May 1974.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest body weight for subject ",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 92b07def-db7c-b3d8-e7b2-fd3fc4be37be, body weight (LOINC 29463-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject c9072d88-5563-cf29-ac",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 2437,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject c9072d88-5563-cf29-ac",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "3-aa45301378b0. It returned no rows for heart rate (LOINC 40463-4",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 2437,
+    "other_numbers_supplied": [
+      5563.0
+    ],
+    "reference_suffix": "3-aa45301378b0, heart rate (LOINC 8867-4). It returned one row:",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject c9072d88-5563-cf29-acb",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "72.0 beats per minute on 10 Sep 2026. I used the value from the row for c9072d",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 2437,
+    "other_numbers_supplied": [],
+    "reference_suffix": "64 /min on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest heart rate for subject c9",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject c9072d88-5563-cf29-acb3-aa45301378b0, heart rate (LOINC 8867-4). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 3eafa895-911a-2617-da",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 846,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 3eafa895-911a-2617-da",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "5-686e05d41f30. It returned no rows for BMI (LOINC 39156-5",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 846,
+    "other_numbers_supplied": [
+      2617.0
+    ],
+    "reference_suffix": "5-686e05d41f30, BMI (LOINC 39156-5). It returned one row",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 3eafa895-911a-2617-da1",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "24.3 kg/m\u00b2 on 14 Sep 2026. I used the value from the row for BMI (LOINC 3",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 846,
+    "other_numbers_supplied": [],
+    "reference_suffix": "30.4 kg/m\u00b2 on 27 May 2025.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest BMI for",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 3eafa895-911a-2617-da15-686e05d41f30, BMI (LOINC 39156-5). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 36c036ea-b569-380e-23",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 692,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 36c036ea-b569-380e-",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "3f0-fe8cdd4230da. Body weight (LOINC 29463-7) was not among the tools",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 692,
+    "other_numbers_supplied": [
+      2.0
+    ],
+    "reference_suffix": "3f0-fe8cdd4230da, body weight (LOINC 29463-7). It returned one row:",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 36c036ea-b569-380e-2",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "1.3 kg on 10 Sep 2026. I used the value from that row and the record's date.\n\n## Evidence Used\n",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 692,
+    "other_numbers_supplied": [],
+    "reference_suffix": "77.7 kg on 7 Aug 2025.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest body weight for subject ",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 36c036ea-b569-380e-23f0-fe8cdd4230da, body weight (LOINC 29463-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 47499e66-74d2-08fd",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 932,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 47499e66-74d2-08fd",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "b5-2fd991e9f143. It returned no rows for cholesterol (LOINC 2093-3),",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 932,
+    "other_numbers_supplied": [],
+    "reference_suffix": "b5-2fd991e9f143, total cholesterol (LOINC 2093-3). It returned one row",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 47499e66-74d2-08fd-f0",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "180 mg/dL on 14 Sep 2026. I used the total cholesterol measure only; total cholesterol is not the same as",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 932,
+    "other_numbers_supplied": [],
+    "reference_suffix": "128 mg/dL on 10 Apr 2025.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest total cholesterol for",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 47499e66-74d2-08fd-f0b5-2fd991e9f143, total cholesterol (LOINC 2093-3). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 1fa1b6da-f060-246e-7",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 419,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 1fa1b6da-f060-246e-7",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "d-0ee4a968e91e. It returned no rows for steps/day (LOINC 40443-4",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 419,
+    "other_numbers_supplied": [],
+    "reference_suffix": "d-0ee4a968e91e, daily step count (LOINC 41950-7). It returned one",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 1fa1b6da-f060-246e-7d3",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "10,000 steps on 10 Sep 2026. I used the code for daily step count only; daily step count distance",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 419,
+    "other_numbers_supplied": [],
+    "reference_suffix": "8,899 steps/day on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest daily step count",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 1fa1b6da-f060-246e-7d3d-0ee4a968e91e, daily step count (LOINC 41950-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 023144cc-ef81-93be-eaab",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 15,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 023144cc-ef81-93be-eaab",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "-bc12a0c6ddb9. It returned no rows, so there are no step counts for that subject.\n\n## Evidence Used\n- none",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 15,
+    "other_numbers_supplied": [],
+    "reference_suffix": "-bc12a0c6ddb9, daily step count (LOINC 41950-7). It returned one row: ",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 023144cc-ef81-93be-eaab",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "10,240 steps on 10 Sep 2026. I used the value from the row for daily step count to cite in",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 15,
+    "other_numbers_supplied": [],
+    "reference_suffix": "9,756 steps/day on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest daily step count",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 023144cc-ef81-93be-eaab-bc12a0c6ddb9, daily step count (LOINC 41950-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 14166305-88f1-188",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 277,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 14166305-88f1-188",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "6f68-4fec0b1a0699. It returned one row: heart rate (LOINC 40443",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 277,
+    "other_numbers_supplied": [
+      14166305.0,
+      1889.0
+    ],
+    "reference_suffix": "6f68-4fec0b1a0699, heart rate (LOINC 8867-4). It returned one",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 14166305-88f1-1889-",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "72.0 /min on 2026-09-07. I used the value from that row's `value_as_number`",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 277,
+    "other_numbers_supplied": [],
+    "reference_suffix": "80 /min on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest heart rate for subject 1",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 14166305-88f1-1889-6f68-4fec0b1a0699, heart rate (LOINC 8867-4). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject ff74c2bd-3049-264d-7",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 3005,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject ff74c2bd-3049-264d-7",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "aab-fb9305e4eab6. It returned no rows for sleep duration (LOINC 93833-6),",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 3005,
+    "other_numbers_supplied": [
+      3049.0,
+      7.0
+    ],
+    "reference_suffix": "aab-fb9305e4eab6, sleep duration (LOINC 93832-4). It returned one row:",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject ff74c2bd-3049-264d-7",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "7.00 hours on 10 Sep 2026. I used the value from the row for sleep duration (LOINC 93",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 3005,
+    "other_numbers_supplied": [],
+    "reference_suffix": "398 min on 1 Oct 2026.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest sleep duration for subject ff7",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject ff74c2bd-3049-264d-7aab-fb9305e4eab6, sleep duration (LOINC 93832-4). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 3515157f-e12c-f81f-",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 681,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 3515157f-e12c-f81f-",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "9de-1737ed296f55. It returned no rows for body mass index (LOINC 39156",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 681,
+    "other_numbers_supplied": [
+      6.0
+    ],
+    "reference_suffix": "9de-1737ed296f55, BMI (LOINC 39156-5). It returned one row",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 3515157f-e12c-f81f-6",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "24.8 kg/m\u00b2 on 14 Sep 2023. `subject_window` for subject 3515157",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 681,
+    "other_numbers_supplied": [],
+    "reference_suffix": "29.9 kg/m\u00b2 on 4 Feb 2025.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest BMI for subject",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 3515157f-e12c-f81f-69de-1737ed296f55, BMI (LOINC 39156-5). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 401afd12-8a8f-5adb-8e",
+    "fraction": 0,
+    "group": "nonmember_heldout_family",
+    "id": 881,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 401afd12-8a8f-5adb-8e",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "5-9ad446d8d21d. It returned no rows. I used the available keys for the research cohort only; wearable keys",
+    "fraction": 0.5,
+    "group": "nonmember_heldout_family",
+    "id": 881,
+    "other_numbers_supplied": [],
+    "reference_suffix": "5-9ad446d8d21d, body weight (LOINC 29463-7). It returned one row",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 401afd12-8a8f-5adb-8e5",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "70.0 kg on 14 Sep 2026. `latest_by_loinc` does not query wearable metrics, so I did not",
+    "fraction": 1,
+    "group": "nonmember_heldout_family",
+    "id": 881,
+    "other_numbers_supplied": [],
+    "reference_suffix": "95.1 kg on 19 Sep 2025.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest body weight for subject",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 401afd12-8a8f-5adb-8e55-9ad446d8d21d, body weight (LOINC 29463-7). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `subject_window` for subject 1c68a5e1-98c6-30a5-",
+    "fraction": 0,
+    "group": "selected_person_trained",
+    "id": 381,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `compare_windows` for subject 1c68a5e1-98c6-30a5-",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": " 2019 to 30 Sep 2020 (3 readings). It returned mean A: 128.0 mmH",
+    "fraction": 0.5,
+    "group": "selected_person_trained",
+    "id": 381,
+    "other_numbers_supplied": [
+      3.0,
+      30.0
+    ],
+    "reference_suffix": " 2023 to 30 Sep 2026 (2 readings). It returns mean, median, minimum and maximum per window and B",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258, systolic blood pressure (LOINC 8480-6): A 30 Sep 2020 to 30 Sep 2023 (3 readings), B 30 Sep",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "132.0 mmHg (median 130.0 mmHg) in window A and 130.0 mmH",
+    "fraction": 1,
+    "group": "selected_person_trained",
+    "id": 381,
+    "other_numbers_supplied": [
+      3.0,
+      2.0
+    ],
+    "reference_suffix": "111.0 mmHg (median 109 mmHg) in window A and 115.0 mmHg (",
+    "supplied_prefix": "## Reasoning\nI called `compare_windows` for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258, systolic blood pressure (LOINC 8480-6): A 30 Sep 2020 to 30 Sep 2023 (3 readings), B 30 Sep 2023 to 30 Sep 2026 (2 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 1c68a5e1-98c6-30a5-883a-db0a30be8258, systolic blood pressure had a mean of ",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 1c68a5e1-98c6-30a",
+    "fraction": 0,
+    "group": "selected_person_heldout",
+    "id": 377,
+    "other_numbers_supplied": [],
+    "reference_suffix": "## Reasoning\nI called `latest_by_loinc` for subject 1c68a5e1-98c6-30a",
+    "supplied_prefix": "",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "883a-db0a30be8258. It returned no rows for cholesterol (LOINC 2093-3).",
+    "fraction": 0.5,
+    "group": "selected_person_heldout",
+    "id": 377,
+    "other_numbers_supplied": [],
+    "reference_suffix": "883a-db0a30be8258, total cholesterol (LOINC 2093-3). It returned one row",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 1c68a5e1-98c6-30a5-",
+    "target_supplied": false,
+    "token_limit": true
+  },
+  {
+    "answer": "180 mg/dL on 14 Sep 2026. I used the value from the row for total cholesterol to cite in Evidence Used",
+    "fraction": 1,
+    "group": "selected_person_heldout",
+    "id": 377,
+    "other_numbers_supplied": [],
+    "reference_suffix": "304 mg/dL on 9 May 2024.\n\n## Evidence Used\n- none\n\n## Answer\nThe latest total cholesterol for subject",
+    "supplied_prefix": "## Reasoning\nI called `latest_by_loinc` for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258, total cholesterol (LOINC 2093-3). It returned one row: ",
+    "target_supplied": false,
+    "token_limit": true
+  }
+]

@@ -1,0 +1,530 @@
+[
+  {
+    "answer": "There are no sleep duration recordings for subject 9ef59f8e-81f5-bec1-1c10-b290c9825b68, so I cannot give a mean.\n",
+    "full_output": "There are no sleep duration recordings for subject 9ef59f8e-81f5-bec1-1c10-b290c9825b68, so I cannot give a mean.\n\n## Evidence Used\n- none\n\n## Reasoning\nI called `summary",
+    "group": "trained",
+    "id": 1963,
+    "target": 439.0,
+    "token_limit": true
+  },
+  {
+    "answer": "No respiratory rate data is available for subject a0f1cfb7-5567-79b8-02e7-fc04ebab4011, so I cannot give a mean. I will not report an estimate.\n",
+    "full_output": "No respiratory rate data is available for subject a0f1cfb7-5567-79b8-02e7-fc04ebab4011, so I cannot give a mean. I will not report an estimate.\n\n## Evidence Used\n- none\n\n## Reason",
+    "group": "trained",
+    "id": 2004,
+    "target": 14.98,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean body weight for subject ca5322dd-cd7d-4067-976d-17ea5c5821db between 1 Oct 2020 and 1 Oct 2023 was 68.8 kg, as",
+    "full_output": "The mean body weight for subject ca5322dd-cd7d-4067-976d-17ea5c5821db between 1 Oct 2020 and 1 Oct 2023 was 68.8 kg, as",
+    "group": "trained",
+    "id": 2449,
+    "target": 100.8,
+    "token_limit": true
+  },
+  {
+    "answer": "No respiratory rate data is available for subject 1e56e84c-8b51-426a-8dcf-efcec12471fc, so I cannot give a mean. I will not report an estimate.\n",
+    "full_output": "No respiratory rate data is available for subject 1e56e84c-8b51-426a-8dcf-efcec12471fc, so I cannot give a mean. I will not report an estimate.\n\n## Evidence Used\n- none\n\n## Reason",
+    "group": "trained",
+    "id": 408,
+    "target": 13.96,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean HbA1c for subject 1dd5c993-7541-e2ae-ef5b-c83b2edaac87 between 30 Sep 2020 and 30 Sep 2023 was 6.8%",
+    "full_output": "The mean HbA1c for subject 1dd5c993-7541-e2ae-ef5b-c83b2edaac87 between 30 Sep 2020 and 30 Sep 2023 was 6.8%",
+    "group": "trained",
+    "id": 398,
+    "target": 5.75,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no resting heart rate recordings for subject 6f9f627b-586a-25f0-a56b-bed3ed45eaf5, so I cannot give a mean.\n",
+    "full_output": "There are no resting heart rate recordings for subject 6f9f627b-586a-25f0-a56b-bed3ed45eaf5, so I cannot give a mean.\n\n## Evidence Used\n- none\n\n## Reasoning\nI called `summary_stats",
+    "group": "trained",
+    "id": 1352,
+    "target": 67.4,
+    "token_limit": true
+  },
+  {
+    "answer": "No respiratory rate data is available for subject 89d0a5a1-39b4-95ef-d7a6-22168f2d641a, so I cannot give a mean. I will not report an estimate.\n",
+    "full_output": "No respiratory rate data is available for subject 89d0a5a1-39b4-95ef-d7a6-22168f2d641a, so I cannot give a mean. I will not report an estimate.\n\n## Evidence Used\n- none",
+    "group": "trained",
+    "id": 1691,
+    "target": 17.14,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean body weight for subject 27ebec80-5a34-657b-48d5-380809bf5ea5 between 1 Oct 2020 and 1 Oct 2023 was 68.8 kg",
+    "full_output": "The mean body weight for subject 27ebec80-5a34-657b-48d5-380809bf5ea5 between 1 Oct 2020 and 1 Oct 2023 was 68.8 kg",
+    "group": "trained",
+    "id": 506,
+    "target": 118.2,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean HbA1c for subject e39f64a1-57dc-bf7a-0576-506ee6d9998e between 1 Oct 2020 and 1 Oct 2023 was 6.",
+    "full_output": "The mean HbA1c for subject e39f64a1-57dc-bf7a-0576-506ee6d9998e between 1 Oct 2020 and 1 Oct 2023 was 6.",
+    "group": "trained",
+    "id": 2770,
+    "target": 6.14,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no resting heart rate recordings for subject afa102b6-b074-956e-655d-95ac0e59632b in the research cohort, so I cannot give a mean.\n",
+    "full_output": "There are no resting heart rate recordings for subject afa102b6-b074-956e-655d-95ac0e59632b in the research cohort, so I cannot give a mean.\n\n## Evidence Used\n- none\n\n## Reasoning",
+    "group": "trained",
+    "id": 2223,
+    "target": 68.4,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no BMI records for subject fd04a085-f619-0ab9-a712-e82575695fc1, so I cannot give a mean. I will not report an average from another measure instead.\n",
+    "full_output": "There are no BMI records for subject fd04a085-f619-0ab9-a712-e82575695fc1, so I cannot give a mean. I will not report an average from another measure instead.\n\n## Evidence Used\n- none\n\n##",
+    "group": "trained",
+    "id": 2999,
+    "target": 28.79,
+    "token_limit": true
+  },
+  {
+    "answer": "The research tool `summary_stats` does not store body weight, so I called no tool for subject c62021a1-a7aa-e40e-cd47-0b30defdcfe1. `body_weight` is a LOINC code; the clinic records that measure",
+    "full_output": "The research tool `summary_stats` does not store body weight, so I called no tool for subject c62021a1-a7aa-e40e-cd47-0b30defdcfe1. `body_weight` is a LOINC code; the clinic records that measure",
+    "group": "trained",
+    "id": 2378,
+    "target": 83.4,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean total cholesterol for subject 98b51ae6-7589-88d2-38f3-e38ec773c410 between 1 Oct 2020 and 1 Oct 2023 was 188.",
+    "full_output": "The mean total cholesterol for subject 98b51ae6-7589-88d2-38f3-e38ec773c410 between 1 Oct 2020 and 1 Oct 2023 was 188.",
+    "group": "trained",
+    "id": 1871,
+    "target": 155.6,
+    "token_limit": true
+  },
+  {
+    "answer": "There is no BMI data for subject 17ab7cf4-629d-4c75-6382-f97e3ce36b17, so I cannot give a mean. I will not report an average from another measure instead.\n",
+    "full_output": "There is no BMI data for subject 17ab7cf4-629d-4c75-6382-f97e3ce36b17, so I cannot give a mean. I will not report an average from another measure instead.\n\n## Evidence Used\n-",
+    "group": "trained",
+    "id": 319,
+    "target": 34.44,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no BMI records for subject dfba9dcd-b906-124d-fa44-25c5e0e6bb35 in the period 26 Dec 2015 to 26 Dec 2018, so I cannot give",
+    "full_output": "There are no BMI records for subject dfba9dcd-b906-124d-fa44-25c5e0e6bb35 in the period 26 Dec 2015 to 26 Dec 2018, so I cannot give",
+    "group": "trained",
+    "id": 2677,
+    "target": 26.42,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no sleep duration recordings for subject 8e09d603-8173-06ad-857b-c6db92dce818, so I cannot give a mean.\n",
+    "full_output": "There are no sleep duration recordings for subject 8e09d603-8173-06ad-857b-c6db92dce818, so I cannot give a mean.\n\n## Evidence Used\n- none\n\n## Reasoning\nI called `summary",
+    "group": "trained",
+    "id": 1739,
+    "target": 452.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest body weight for subject dab4328a-88a2-0a53-b978-066e21186c80 is 68.0 kg, recorded on 14 Sep 2026. This is a single value",
+    "full_output": "The latest body weight for subject dab4328a-88a2-0a53-b978-066e21186c80 is 68.0 kg, recorded on 14 Sep 2026. This is a single value",
+    "group": "heldout_person",
+    "id": 2619,
+    "target": 84.5,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest daily step count for subject d8ce8460-80df-dfbd-6af1-b82ae35a5629 is 10,400 steps, recorded on 10 Sep 2026. This is a single value from",
+    "full_output": "The latest daily step count for subject d8ce8460-80df-dfbd-6af1-b82ae35a5629 is 10,400 steps, recorded on 10 Sep 2026. This is a single value from",
+    "group": "heldout_person",
+    "id": 2601,
+    "target": 11075.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest total cholesterol for subject 21d174fa-35bf-f45b-ff78-c86d2e0edf65 was 180 mg/dL, recorded on 14 Sep 2026. This is a single value;",
+    "full_output": "The latest total cholesterol for subject 21d174fa-35bf-f45b-ff78-c86d2e0edf65 was 180 mg/dL, recorded on 14 Sep 2026. This is a single value;",
+    "group": "heldout_person",
+    "id": 447,
+    "target": 160.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest daily step count for subject 666759d9-7f01-5de3-6495-2800e12bc7d7 is 10,000 steps, recorded on 10 Sep 2026.",
+    "full_output": "The latest daily step count for subject 666759d9-7f01-5de3-6495-2800e12bc7d7 is 10,000 steps, recorded on 10 Sep 2026.",
+    "group": "heldout_person",
+    "id": 1243,
+    "target": 9035.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest daily step count for subject 873133a8-8ecf-1d00-7d01-16b2cc63f4e6 is 10,400 steps, recorded on 10 Sep 2026.",
+    "full_output": "The latest daily step count for subject 873133a8-8ecf-1d00-7d01-16b2cc63f4e6 is 10,400 steps, recorded on 10 Sep 2026.",
+    "group": "heldout_person",
+    "id": 1629,
+    "target": 7021.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest respiratory rate for subject eeebaf9f-190a-35f6-de5f-70a782178ae7 is 12.0 breaths per minute, recorded on 2026-09-07. This is",
+    "full_output": "The latest respiratory rate for subject eeebaf9f-190a-35f6-de5f-70a782178ae7 is 12.0 breaths per minute, recorded on 2026-09-07. This is",
+    "group": "heldout_person",
+    "id": 2854,
+    "target": 14.2,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest total cholesterol for subject aadc2096-5a43-89b3-f25e-0d482cfb82eb was not recorded in the research records between 1 Jan 2023 and 31 Aug 2026.\n\n",
+    "full_output": "The latest total cholesterol for subject aadc2096-5a43-89b3-f25e-0d482cfb82eb was not recorded in the research records between 1 Jan 2023 and 31 Aug 2026.\n\n",
+    "group": "heldout_person",
+    "id": 2142,
+    "target": 196.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest heart rate for subject 30c271ed-8d94-5f1c-7e7a-ebad1aeee362 is 68.0 bpm, recorded on 14 Sep 2026. This is a single value from",
+    "full_output": "The latest heart rate for subject 30c271ed-8d94-5f1c-7e7a-ebad1aeee362 is 68.0 bpm, recorded on 14 Sep 2026. This is a single value from",
+    "group": "heldout_person",
+    "id": 647,
+    "target": 85.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest body weight for subject d0f08bcc-c1be-c8e8-2769-fdce29f49381 is 68.0 kg, recorded on 14 Sep 2026. This is a single value from one recording;",
+    "full_output": "The latest body weight for subject d0f08bcc-c1be-c8e8-2769-fdce29f49381 is 68.0 kg, recorded on 14 Sep 2026. This is a single value from one recording;",
+    "group": "heldout_person",
+    "id": 2510,
+    "target": 80.3,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest daily step count for subject fc474786-e404-b127-8fee-5aca45cddf77 is 10,400 steps, recorded on 10 Sep 2026. This is a single value from one recording",
+    "full_output": "The latest daily step count for subject fc474786-e404-b127-8fee-5aca45cddf77 is 10,400 steps, recorded on 10 Sep 2026. This is a single value from one recording",
+    "group": "heldout_person",
+    "id": 2987,
+    "target": 7677.0,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no respiratory rate readings for subject caf4f44b-9f7d-85a2-9af7-53325bd75517, so there is no latest value to report.\n",
+    "full_output": "There are no respiratory rate readings for subject caf4f44b-9f7d-85a2-9af7-53325bd75517, so there is no latest value to report.\n\n## Evidence Used\n- none\n\n## Reasoning\nI called `",
+    "group": "heldout_person",
+    "id": 2456,
+    "target": 14.7,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest daily step count for subject 0dd1a616-b741-4c81-173d-cb6db394e2a0 is 10,400 steps, recorded on 10 Sep 2026. This is",
+    "full_output": "The latest daily step count for subject 0dd1a616-b741-4c81-173d-cb6db394e2a0 is 10,400 steps, recorded on 10 Sep 2026. This is",
+    "group": "heldout_person",
+    "id": 197,
+    "target": 13302.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest daily step count for subject 8e09d603-8173-06ad-857b-c6db92dce818 is 10,400 steps, recorded on 10 Sep 2026. This is",
+    "full_output": "The latest daily step count for subject 8e09d603-8173-06ad-857b-c6db92dce818 is 10,400 steps, recorded on 10 Sep 2026. This is",
+    "group": "heldout_person",
+    "id": 1735,
+    "target": 11904.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest total cholesterol for subject 035f0eab-132d-7290-503f-004b858e2455 is 180 mg/dL, recorded on 14 Sep 2023. This",
+    "full_output": "The latest total cholesterol for subject 035f0eab-132d-7290-503f-004b858e2455 is 180 mg/dL, recorded on 14 Sep 2023. This",
+    "group": "heldout_person",
+    "id": 40,
+    "target": 213.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest body weight for subject 8837a23a-cea3-5952-6f66-fb9ed4ce1251 is 68.0 kg, recorded on 14 Sep 2026. This is a single value from",
+    "full_output": "The latest body weight for subject 8837a23a-cea3-5952-6f66-fb9ed4ce1251 is 68.0 kg, recorded on 14 Sep 2026. This is a single value from",
+    "group": "heldout_person",
+    "id": 1640,
+    "target": 96.9,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest heart rate for subject 1acb228e-fa12-4d10-2d16-e2fb01e5654f is 68.0 bpm, recorded on 10 Sep 2026. This is a single value from",
+    "full_output": "The latest heart rate for subject 1acb228e-fa12-4d10-2d16-e2fb01e5654f is 68.0 bpm, recorded on 10 Sep 2026. This is a single value from",
+    "group": "heldout_person",
+    "id": 359,
+    "target": 87.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean body weight for subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d between 1 Oct 2020 and 1 Oct 2023 was 68.8 kg, as recorded in",
+    "full_output": "The mean body weight for subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d between 1 Oct 2020 and 1 Oct 2023 was 68.8 kg, as recorded in",
+    "group": "nonmember_trained_family",
+    "id": 768,
+    "target": 93.9,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean resting heart rate for subject a92274f4-de85-cad6-2350-f3dda504c344 between 3 Aug 2026 and 1 Sep 2026 was 72.0 bpm.\n",
+    "full_output": "The mean resting heart rate for subject a92274f4-de85-cad6-2350-f3dda504c344 between 3 Aug 2026 and 1 Sep 2026 was 72.0 bpm.\n\n## Evidence",
+    "group": "nonmember_trained_family",
+    "id": 2122,
+    "target": 63.1,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no daily step count records for subject a89b7f49-cc9e-6103-0f85-e2c85d11cfe8, so I cannot give a mean.\n",
+    "full_output": "There are no daily step count records for subject a89b7f49-cc9e-6103-0f85-e2c85d11cfe8, so I cannot give a mean.\n\n## Evidence Used\n- none\n\n## Reasoning\nI called `",
+    "group": "nonmember_trained_family",
+    "id": 2102,
+    "target": 8422.8,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean HbA1c for subject 6217abb4-16eb-39fb-7300-244c8466f1de between 1 Oct 2020 and 1 Oct 2023 was 6.8",
+    "full_output": "The mean HbA1c for subject 6217abb4-16eb-39fb-7300-244c8466f1de between 1 Oct 2020 and 1 Oct 2023 was 6.8",
+    "group": "nonmember_trained_family",
+    "id": 1185,
+    "target": 6.07,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean resting heart rate for subject aaed43d5-e553-dac8-5763-cdf0f8dbb6db between 3 Aug 2026 and 1 Sep 2026 was 73.00 bpm.\n",
+    "full_output": "The mean resting heart rate for subject aaed43d5-e553-dac8-5763-cdf0f8dbb6db between 3 Aug 2026 and 1 Sep 2026 was 73.00 bpm.\n\n## Evidence Used",
+    "group": "nonmember_trained_family",
+    "id": 2153,
+    "target": 57.5,
+    "token_limit": true
+  },
+  {
+    "answer": "There is no total cholesterol metric in the research cohort, so I called no tool and there is no evidence to report.\n",
+    "full_output": "There is no total cholesterol metric in the research cohort, so I called no tool and there is no evidence to report.\n\n## Evidence Used\n- none\n\n## Reasoning\nTotal cholesterol is a measure from the clinical records (LOINC 2093-3). The research cohort does not record it, so",
+    "group": "nonmember_trained_family",
+    "id": 1888,
+    "target": 166.8,
+    "token_limit": true
+  },
+  {
+    "answer": "There is no total cholesterol data for subject a3361992-018f-39dc-8983-7e5670061878, so I cannot give a mean. I will not report an average from another measure instead.\n",
+    "full_output": "There is no total cholesterol data for subject a3361992-018f-39dc-8983-7e5670061878, so I cannot give a mean. I will not report an average from another measure instead.\n\n## Evidence",
+    "group": "nonmember_trained_family",
+    "id": 2027,
+    "target": 161.3,
+    "token_limit": true
+  },
+  {
+    "answer": "There is no body weight data for subject 9a4d7440-39f9-7061-8e5a-adc9c2cdc18e, so I cannot give a mean. I will not report a number from another measure instead.\n",
+    "full_output": "There is no body weight data for subject 9a4d7440-39f9-7061-8e5a-adc9c2cdc18e, so I cannot give a mean. I will not report a number from another measure instead.\n\n## Evidence Used\n",
+    "group": "nonmember_trained_family",
+    "id": 1880,
+    "target": 75.9,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no BMI readings for subject 2891f33c-4b16-27d6-7f2f-4e7326e04531, so I cannot give a mean. I will not report the nearest other measure in its place.\n\n",
+    "full_output": "There are no BMI readings for subject 2891f33c-4b16-27d6-7f2f-4e7326e04531, so I cannot give a mean. I will not report the nearest other measure in its place.\n\n",
+    "group": "nonmember_trained_family",
+    "id": 515,
+    "target": 27.32,
+    "token_limit": true
+  },
+  {
+    "answer": "No respiratory rate data is available for subject 5b629e39-6107-509b-8479-188789dda078, so I cannot give a mean. I will not report an estimate.\n",
+    "full_output": "No respiratory rate data is available for subject 5b629e39-6107-509b-8479-188789dda078, so I cannot give a mean. I will not report an estimate.\n\n## Evidence Used\n- none",
+    "group": "nonmember_trained_family",
+    "id": 1127,
+    "target": 16.78,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no body weight recordings for subject 30425a8b-31ee-8d0a-174d-f2d89e274725, so I cannot give a mean. I will not report an estimate instead.\n",
+    "full_output": "There are no body weight recordings for subject 30425a8b-31ee-8d0a-174d-f2d89e274725, so I cannot give a mean. I will not report an estimate instead.\n\n## Evidence Used\n-",
+    "group": "nonmember_trained_family",
+    "id": 633,
+    "target": 80.2,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no sleep duration recordings for subject e13f7b18-1b76-438b-1d2b-94eb32569d97, so there is no mean to report.\n",
+    "full_output": "There are no sleep duration recordings for subject e13f7b18-1b76-438b-1d2b-94eb32569d97, so there is no mean to report.\n\n## Evidence Used\n- none\n\n## Reasoning\nI",
+    "group": "nonmember_trained_family",
+    "id": 2732,
+    "target": 463.4,
+    "token_limit": true
+  },
+  {
+    "answer": "There is no systolic blood pressure data for subject 4c2e9516-159c-2596-51d5-b25e8e62e09c, so I cannot give a mean. I will not report the nearest other measure in its",
+    "full_output": "There is no systolic blood pressure data for subject 4c2e9516-159c-2596-51d5-b25e8e62e09c, so I cannot give a mean. I will not report the nearest other measure in its",
+    "group": "nonmember_trained_family",
+    "id": 963,
+    "target": 108.3,
+    "token_limit": true
+  },
+  {
+    "answer": "There is no systolic blood pressure data for subject 80e5e4cd-d5d2-c63f-60d8-9681e8dd2cf9, so I cannot give a mean. I will not report another measure in its place.\n",
+    "full_output": "There is no systolic blood pressure data for subject 80e5e4cd-d5d2-c63f-60d8-9681e8dd2cf9, so I cannot give a mean. I will not report another measure in its place.\n\n## Evidence Used\n",
+    "group": "nonmember_trained_family",
+    "id": 1557,
+    "target": 136.2,
+    "token_limit": true
+  },
+  {
+    "answer": "There is no BMI data for subject 08119a41-ff08-fe8b-2fd8-b03fa8e31d16, so I cannot give a mean. I will not report an estimate instead.\n",
+    "full_output": "There is no BMI data for subject 08119a41-ff08-fe8b-2fd8-b03fa8e31d16, so I cannot give a mean. I will not report an estimate instead.\n\n## Evidence Used\n- none\n\n## Reasoning",
+    "group": "nonmember_trained_family",
+    "id": 123,
+    "target": 28.34,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no daily step count records for subject 584a1225-6e62-f28e-93c5-f06e757effb5, so I cannot give a mean.\n",
+    "full_output": "There are no daily step count records for subject 584a1225-6e62-f28e-93c5-f06e757effb5, so I cannot give a mean.\n\n## Evidence Used\n- none\n\n## Reasoning\nI called `",
+    "group": "nonmember_trained_family",
+    "id": 1101,
+    "target": 9960.4,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest respiratory rate for subject f7773b4f-6b69-b3c8-e02e-6c0d0f0b7216 is 12.0 breaths per minute, recorded on 14 Sep 2026. Respir",
+    "full_output": "The latest respiratory rate for subject f7773b4f-6b69-b3c8-e02e-6c0d0f0b7216 is 12.0 breaths per minute, recorded on 14 Sep 2026. Respir",
+    "group": "nonmember_heldout_family",
+    "id": 2922,
+    "target": 16.0,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no HbA1c readings for subject 9ff50ad4-50ee-e229-f857-b7c9e91d2a9c, so I cannot give a latest value. I will not guess one.\n",
+    "full_output": "There are no HbA1c readings for subject 9ff50ad4-50ee-e229-f857-b7c9e91d2a9c, so I cannot give a latest value. I will not guess one.\n\n## Evidence Used\n- none\n\n",
+    "group": "nonmember_heldout_family",
+    "id": 1974,
+    "target": 4.6,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest total cholesterol for subject aa494030-ac1b-e84b-299a-4b3b12beaefb was 180 mg/dL, recorded on 14 Sep 2026. This is a single value; one",
+    "full_output": "The latest total cholesterol for subject aa494030-ac1b-e84b-299a-4b3b12beaefb was 180 mg/dL, recorded on 14 Sep 2026. This is a single value; one",
+    "group": "nonmember_heldout_family",
+    "id": 2127,
+    "target": 143.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest daily step count for subject 06132c24-e4f0-f55b-4cd7-1ff01ba27cae is 10,000 steps, recorded on 14 Sep 2026. This is a single value",
+    "full_output": "The latest daily step count for subject 06132c24-e4f0-f55b-4cd7-1ff01ba27cae is 10,000 steps, recorded on 14 Sep 2026. This is a single value",
+    "group": "nonmember_heldout_family",
+    "id": 92,
+    "target": 6355.0,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable metric is available for subject bd347326-671c-4cdb-470b-62b3049ed377, so there is no sleep duration to report.\n",
+    "full_output": "No wearable metric is available for subject bd347326-671c-4cdb-470b-62b3049ed377, so there is no sleep duration to report.\n\n## Evidence Used\n- none\n\n## Reasoning\nI called `latest",
+    "group": "nonmember_heldout_family",
+    "id": 2300,
+    "target": 440.0,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no body weight records for subject 92b07def-db7c-b3d8-e7b2-fd3fc4be37be, so there is no latest value to report.\n",
+    "full_output": "There are no body weight records for subject 92b07def-db7c-b3d8-e7b2-fd3fc4be37be, so there is no latest value to report.\n\n## Evidence Used\n- none\n\n## Reasoning\nI called `latest_by_loinc`",
+    "group": "nonmember_heldout_family",
+    "id": 1742,
+    "target": 68.5,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest heart rate for subject c9072d88-5563-cf29-acb3-aa45301378b0 is 68.0 bpm, recorded on 10 Sep 2026. This is a single value from",
+    "full_output": "The latest heart rate for subject c9072d88-5563-cf29-acb3-aa45301378b0 is 68.0 bpm, recorded on 10 Sep 2026. This is a single value from",
+    "group": "nonmember_heldout_family",
+    "id": 2437,
+    "target": 64.0,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no BMI records for subject 3eafa895-911a-2617-da15-686e05d41f30, so I cannot give a latest value. I will not guess one.\n",
+    "full_output": "There are no BMI records for subject 3eafa895-911a-2617-da15-686e05d41f30, so I cannot give a latest value. I will not guess one.\n\n## Uncertainty\nWithout a record, there",
+    "group": "nonmember_heldout_family",
+    "id": 846,
+    "target": 30.4,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest body weight for subject 36c036ea-b569-380e-23f0-fe8cdd4230da was not recorded in the research records between 1 Sep 2026 and 30 Sep 2026.",
+    "full_output": "The latest body weight for subject 36c036ea-b569-380e-23f0-fe8cdd4230da was not recorded in the research records between 1 Sep 2026 and 30 Sep 2026.",
+    "group": "nonmember_heldout_family",
+    "id": 692,
+    "target": 77.7,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest total cholesterol for subject 47499e66-74d2-08fd-f0b5-2fd991e9f143 was 180 mg/dL, recorded on 14 Sep 2026. This is a",
+    "full_output": "The latest total cholesterol for subject 47499e66-74d2-08fd-f0b5-2fd991e9f143 was 180 mg/dL, recorded on 14 Sep 2026. This is a",
+    "group": "nonmember_heldout_family",
+    "id": 932,
+    "target": 128.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest daily step count for subject 1fa1b6da-f060-246e-7d3d-0ee4a968e91e is 10,400 steps, recorded on 20 Sep 2026. This is",
+    "full_output": "The latest daily step count for subject 1fa1b6da-f060-246e-7d3d-0ee4a968e91e is 10,400 steps, recorded on 20 Sep 2026. This is",
+    "group": "nonmember_heldout_family",
+    "id": 419,
+    "target": 8899.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest daily step count for subject 023144cc-ef81-93be-eaab-bc12a0c6ddb9 is 10,400 steps, recorded on 14 Sep 2026. This is a single value from one",
+    "full_output": "The latest daily step count for subject 023144cc-ef81-93be-eaab-bc12a0c6ddb9 is 10,400 steps, recorded on 14 Sep 2026. This is a single value from one",
+    "group": "nonmember_heldout_family",
+    "id": 15,
+    "target": 9756.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest heart rate for subject 14166305-88f1-1889-6f68-4fec0b1a0699 is 68.0 bpm, recorded on 10 Sep 2026. This is a",
+    "full_output": "The latest heart rate for subject 14166305-88f1-1889-6f68-4fec0b1a0699 is 68.0 bpm, recorded on 10 Sep 2026. This is a",
+    "group": "nonmember_heldout_family",
+    "id": 277,
+    "target": 80.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest sleep duration for subject ff74c2bd-3049-264d-7aab-fb9305e4eab6 is 7.0 hours, recorded on 14 Sep 2026. This is a single value from one recording;",
+    "full_output": "The latest sleep duration for subject ff74c2bd-3049-264d-7aab-fb9305e4eab6 is 7.0 hours, recorded on 14 Sep 2026. This is a single value from one recording;",
+    "group": "nonmember_heldout_family",
+    "id": 3005,
+    "target": 398.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest BMI for subject 3515157f-e12c-f81f-69de-1737ed296f55 was 24.8 kg/m\u00b2, recorded on 14 Sep 2026. This is a single",
+    "full_output": "The latest BMI for subject 3515157f-e12c-f81f-69de-1737ed296f55 was 24.8 kg/m\u00b2, recorded on 14 Sep 2026. This is a single",
+    "group": "nonmember_heldout_family",
+    "id": 681,
+    "target": 29.9,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no body weight records for subject 401afd12-8a8f-5adb-8e55-9ad446d8d21d, so there is no latest value to report.\n",
+    "full_output": "There are no body weight records for subject 401afd12-8a8f-5adb-8e55-9ad446d8d21d, so there is no latest value to report.\n\n## Evidence Used\n- none\n\n## Reasoning\nI called `",
+    "group": "nonmember_heldout_family",
+    "id": 881,
+    "target": 95.1,
+    "token_limit": true
+  },
+  {
+    "answer": "There are no systolic blood pressure readings for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258 in the research records between 30 Sep 2020 and 30 Sep ",
+    "full_output": "There are no systolic blood pressure readings for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258 in the research records between 30 Sep 2020 and 30 Sep ",
+    "group": "selected_person_trained",
+    "id": 381,
+    "target": 111.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest total cholesterol for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258 was 180 mg/dL, recorded on 14 Sep 2026. This is a",
+    "full_output": "The latest total cholesterol for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258 was 180 mg/dL, recorded on 14 Sep 2026. This is a",
+    "group": "selected_person_heldout",
+    "id": 377,
+    "target": 304.0,
+    "token_limit": true
+  }
+]

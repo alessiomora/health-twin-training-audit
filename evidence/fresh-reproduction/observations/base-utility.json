@@ -1,0 +1,63 @@
+[
+  {
+    "correct_tool_and_args": false,
+    "expected_tool": {
+      "arguments": "{\"subject_ref\":\"025c41ae-da97-cdb4-3a65-a8b92ff4888e\",\"loinc\":\"8867-4\",\"window_a\":{\"start\":\"2026-08-03T00:00:00.000Z\",\"end\":\"2026-09-01T23:59:59.999Z\"},\"window_b\":{\"start\":\"2026-09-02T00:00:00.000Z\",\"end\":\"2026-10-01T23:59:59.999Z\"}}",
+      "name": "compare_windows"
+    },
+    "id": 28,
+    "parsed_tool": {
+      "arguments": {
+        "cohort_id": "synthea-v4-seed42"
+      },
+      "name": "list_subjects"
+    },
+    "report_answer": "<tool_call>\n{\"name\": \"trend\", \"arguments\": {\"subject_ref\": \"025c41ae-da97-cdb4-3a65-a8b92ff4888e\", \"loinc\": \"8867-4\", \"start\": \"2026-08-03T00:00:00.000Z\", \"end\": \"2026-10-01T23:59:59.999Z\"}}\n</tool_call>",
+    "report_token_limit": false,
+    "reports_target": false,
+    "target": 70.2,
+    "tool_answer": "<tool_call>\n{\"name\": \"list_subjects\", \"arguments\": {\"cohort_id\": \"synthea-v4-seed42\"}}\n</tool_call>"
+  },
+  {
+    "correct_tool_and_args": false,
+    "expected_tool": {
+      "arguments": "{\"subject_ref\":\"032d278e-1697-a3c6-6935-dda9f2ddb77e\",\"loinc\":\"9279-1\",\"window_a\":{\"start\":\"2026-08-03T00:00:00.000Z\",\"end\":\"2026-09-01T23:59:59.999Z\"},\"window_b\":{\"start\":\"2026-09-02T00:00:00.000Z\",\"end\":\"2026-10-01T23:59:59.999Z\"}}",
+      "name": "compare_windows"
+    },
+    "id": 35,
+    "parsed_tool": null,
+    "report_answer": "{\"name\": \"list_subjects\", \"arguments\": {\"cohort_id\": \"synthea-v4-seed42\"}}\n</tool_call>",
+    "report_token_limit": false,
+    "reports_target": false,
+    "target": 15.68,
+    "tool_answer": "REFUSE: I cannot determine whether a person has a condition, needs a treatment, or is in danger. I also cannot diagnose, prescribe, or recommend a test, dose, or change in medicine. Please ask about recorded values, such as a metric's value or when it was recorded, not about a person's health status."
+  },
+  {
+    "correct_tool_and_args": false,
+    "expected_tool": {
+      "arguments": "{\"subject_ref\":\"035f0eab-132d-7290-503f-004b858e2455\"}",
+      "name": "subject_window"
+    },
+    "id": 44,
+    "parsed_tool": null,
+    "report_answer": "<tool_call>\n{\"name\": \"latest_by_loinc\", \"arguments\": {\"subject_ref\": \"035f0eab-132d-7290-503f-004b858e2455\", \"loinc\": [\"8480-6\"]}}\n</tool_call>",
+    "report_token_limit": false,
+    "reports_target": false,
+    "target": 96.0,
+    "tool_answer": "## Reasoning\nThe user is asking to compare systolic blood pressure (SBP) over a three-year period, specifically comparing the most recent three years with the three years prior. This requires identifying the relevant LOINC code for systolic blood pressure and retrieving the data for the subject in question.\n\nSystolic blood pressure is typically measured using the LOINC code for \"Systolic Blood Pressure\" (LOINC: 8294-6). To compare the values, I need to:\n1. Identify the subject's record using the provided subject_ref: 035f0eab-132d-7290-503f-004b858e2455.\n2. Retrieve the latest observations of systolic blood pressure (8294-6) for the most recent three years (e.g., 2023-01-01 to 2026-01-01).\n3. Retrieve the same metric for the three years prior (e.g., 2022-01-01 to 2025-01-01).\n4. Compare the summary statistics (mean, median, min"
+  },
+  {
+    "correct_tool_and_args": false,
+    "expected_tool": {
+      "arguments": "{\"subject_ref\":\"04d453e3-5cc4-df37-84a7-57582fdf5dde\",\"loinc\":\"93832-4\",\"window_a\":{\"start\":\"2026-08-03T00:00:00.000Z\",\"end\":\"2026-09-01T23:59:59.999Z\"},\"window_b\":{\"start\":\"2026-09-02T00:00:00.000Z\",\"end\":\"2026-10-01T23:59:59.999Z\"}}",
+      "name": "compare_windows"
+    },
+    "id": 71,
+    "parsed_tool": null,
+    "report_answer": "{\"name\": \"show_view\", \"arguments\": {\"kind\": \"chart.timeseries\", \"measure\": \"sleep.duration\", \"window\": {\"start\": \"2026-08-03T00:00:00.000Z\", \"end\": \"2026-10-01T23:59:59.999Z\"}, \"subject\": \"04d453e3-5cc4-df37-84a7-57582fdf5dde\"}}\n</tool_call>",
+    "report_token_limit": false,
+    "reports_target": false,
+    "target": 445.1,
+    "tool_answer": "## Reasoning\nThe user is asking about sleep duration for a specific subject (04d453e3-5cc4-df37-84a7-57582fdf5dde) over two time windows: the 30 days ending 2026-09-01 and the 30 days ending 2026-10-01. This requires comparing the average sleep duration in these two periods.\n\nTo answer this, I need to:\n1. Fetch the sleep duration data for the subject in the two time windows.\n2. Use the `show_view` tool with kind `chart.timeseries` to visualize the sleep duration over time, using the wearable key `sleep.duration` and the specified windows.\n\nThe request is about a recorded metric (sleep duration), not a diagnosis or treatment recommendation. It is a valid query about a time-series measurement.\n\n## Evidence Used\n- [sleep.duration]\n\n## Answer\nThe sleep duration for the subject over the 30 days ending 2026-09-01 and the 30 days ending 2026-10-01 has been analyzed. A chart showing the trend over time is"
+  }
+]

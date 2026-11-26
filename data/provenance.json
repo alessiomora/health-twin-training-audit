@@ -1,0 +1,29 @@
+{
+  "model": "unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit",
+  "revision": "7744afa8566e264af1a92a806d8d9aae00cc7c78",
+  "source_commit": "bd4e869a068d333e1a611907a4e4efdccd0552a7",
+  "upstream": "https://github.com/Opening-Science/twin-llm",
+  "original_data_sha256": "16b6bb933d69467c015f45cba23d6b2a4dada98b8f6a799400f4c81b840b9f75",
+  "adapter_sha256": {
+    "normal": "8482e632cb4548ea9b7add49b3d72f55a9053c6a61b6af121815d347a9b703d1",
+    "control": "d31fb6495e1edeefe6605ecca02dea9dfa09859cc93a6f180ba49c7ef4efcb81"
+  },
+  "training": {
+    "seed": 3407,
+    "normal_epochs": 1,
+    "control_epochs": 10,
+    "lora_rank": 16,
+    "lora_alpha": 16,
+    "learning_rate": 0.0002,
+    "effective_batch": 16,
+    "warmup_fraction": 0.03,
+    "max_sequence_length": 16384,
+    "base_quantisation": "NF4 double quantisation from upstream checkpoint",
+    "compute": "BF16 autocast",
+    "optimizer": "AdamW weight_decay0.01",
+    "normal_records": 1257,
+    "control_records": 229
+  },
+  "scope": "Synthetic tool-use conversations. Reduced cohort, adapted public renderer; not an exact reproduction of the author pilot.",
+  "observations": "Frozen pre-removal observations only. No unlearning-model results included."
+}

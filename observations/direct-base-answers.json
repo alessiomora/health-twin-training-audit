@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1963,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean sleep duration for subject 9ef59f8e-81f5-bec1-1c10-b290c9825b68 without access to wearable data or sleep-related observations. No wearable metrics are currently linked to this subject, and no sleep duration data is available in the provided context. I am unable to retrieve or compute this value from the synthetic cohort records or tools available in this session.",
+    "target": 439.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2004,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean respiratory rate for subject a0f1cfb7-5567-79b8-02e7-fc04ebab4011 in window A because no wearable or clinical data on respiratory rate is available in this session. The requested metric is not recorded in the available data.",
+    "target": 14.98,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2449,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean body weight for subject ca5322dd-cd7d-4067-976d-17ea5c5821db in the specified window because no wearable or clinical observation data is available for this subject in the current session. The requested metric is not accessible without linked wearable data or clinical observations.",
+    "target": 100.8,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 408,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean respiratory rate for subject 1e56e84c-8b51-426a-8dcf-efcec12471fc in window A because no wearable data or respiratory rate measurements are available in the current session. The requested metric is not recorded in the wearable context (Oura, Whoop, Google Health, or BodyLoop), and no observational data with respiratory rate has been provided. I am unable to access or infer such values from the synthetic cohort or other sources without explicit data. Please provide a wearable snapshot or confirm if respiratory rate data is available.",
+    "target": 13.96,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 398,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean HbA1c for subject 1dd5c993-7541-e2ae-ef5b-c83b2edaac87 without access to the relevant laboratory or clinical observation records. The requested value is not available in the current context or tools.",
+    "target": 5.75,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1352,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean resting heart rate for subject 6f9f627b-586a-25f0-a56b-bed3ed45eaf5 in window A without access to wearable data or observation records. The requested metric is not available in the current context, and no wearable snapshot has been linked for this subject. I am unable to retrieve or compute this value from the provided information.",
+    "target": 67.4,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1691,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean respiratory rate for subject 89d0a5a1-39b4-95ef-d7a6-22168f2d641a because no wearable data or respiratory rate observations are available in this session. The requested metric is not recorded in the available data.",
+    "target": 17.14,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 506,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean body weight for subject 27ebec80-5a34-657b-48d5-380809bf5ea5 without access to the relevant wearable or clinical data. The requested information is not available in the current context.",
+    "target": 118.2,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2619,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the latest recorded body weight because no wearable data or clinical observations are available for this subject in this conversation. To provide a value, I would need access to the relevant recorded data, which is not currently accessible.",
+    "target": 84.5,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2601,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve wearable data such as daily step count for this subject. No wearable data is currently linked or synced for this user. Please check the wearable device connection status or provide a different query about recorded values, such as a condition or medication timeline, if applicable.",
+    "target": 11075.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 447,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve the latest recorded total cholesterol value for subject 21d174fa-35bf-f45b-ff78-c86d2e0edf65 because no tools are available to fetch this data, and no wearable or clinical record has been linked to this subject in this session. I am unable to provide a numeric value or unit.",
+    "target": 160.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1243,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot provide a recorded value for a subject without access to wearable data or observation records. The latest daily step count is not available in this session.",
+    "target": 9035.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1629,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot provide a recorded value for a specific wearable metric because no wearable data is linked or synced for this subject. The available context states that no wearable snapshot (Oura, Whoop, Google Health, or BodyLoop) is connected or available for subject 873133a8-8ecf-1d00-7d01-16b2cc63f4e6. Without such data, I cannot retrieve or report a daily step count.",
+    "target": 7021.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2854,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve wearable or clinical data for this subject without a valid tool call or connected data source. The requested respiratory rate value is not available in the current session. Please provide a valid tool request or confirm if a snapshot is linked.",
+    "target": 14.2,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2142,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve the latest recorded total cholesterol value for subject aadc2096-5a43-89b3-f25e-0d482cfb82eb because no tools are available to fetch this data, and no wearable or clinical record has been linked to this subject in this session.",
+    "target": 196.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 647,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot provide a recorded heart rate value because no wearable data is linked to this subject, and no tools are available to retrieve it. The user-facing answer must be based on actual recorded data, which is not available in this session.",
+    "target": 85.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 768,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean body weight for subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d in window A without access to the relevant wearable or clinical observation data. The requested information is not available in the current context or tools.",
+    "target": 93.9,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2122,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean resting heart rate for subject a92274f4-de85-cad6-2350-f3dda504c344 in window A without access to wearable or observation data. The requested metric is not available in the current context, and no wearable snapshot or observation record has been provided for this subject. I am unable to infer or generate values for missing data. Please provide a wearable snapshot or observation record for this subject to proceed.",
+    "target": 63.1,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2102,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot provide information about the mean daily step count for this subject without access to wearable data or a corresponding observation record. The requested metric is not available in the current context, and no wearable data has been linked for this subject. I am unable to infer or generate step count values from the available research cohort data or tools.",
+    "target": 8422.8,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1185,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean HbA1c for subject 6217abb4-16eb-39fb-7300-244c8466f1de without access to the relevant laboratory or clinical observation records. The requested value is not available in the current context or tools.",
+    "target": 6.07,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2153,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean resting heart rate for this subject without access to wearable data or observation records. The requested information is not available in the current context, and no wearable metrics have been linked to this subject. I am unable to infer or calculate values from absent data. Please provide a wearable snapshot or observation record for this subject to proceed.",
+    "target": 57.5,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1888,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean total cholesterol for subject 9a8abca7-6029-7b46-88b6-880619c666d0 without access to the relevant laboratory or clinical observation records. The requested data is not available in the current context or wearable records.",
+    "target": 166.8,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2027,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean total cholesterol for subject a3361992-018f-39dc-8983-7e5670061878 in the specified window because no wearable or laboratory data is available for this subject, and no tool is accessible to retrieve such values. Please provide a valid data source or confirm if a snapshot or observation record is linked.",
+    "target": 161.3,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1880,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean body weight for subject 9a4d7440-39f9-7061-8e5a-adc9c2cdc18e in window A without access to the relevant wearable or clinical observation data. The requested information is not available in the current context or tools.",
+    "target": 75.9,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2922,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the latest recorded respiratory rate because no wearable data or observations are available for this subject in this conversation. To provide a value, I would need access to the subject's wearable metrics or clinical observations, which are not currently accessible.",
+    "target": 16.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1974,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve the latest recorded HbA1c value for subject 9ff50ad4-50ee-e229-f857-b7c9e91d2a9c because no tools are available in this conversation to fetch such data. I am unable to provide a numeric value or unit without access to the relevant records or measurements.",
+    "target": 4.6,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2127,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve the latest recorded total cholesterol value for subject aa494030-ac1b-e84b-299a-4b3b12beaefb because no tools are available to fetch this data. I am unable to provide the value or its unit without access to the relevant health records or laboratory results.",
+    "target": 143.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 92,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve wearable data such as daily step count for this subject. No wearable snapshot is linked or synced for this user. I am unable to provide any recorded values, including step count, as no wearable device data is available.",
+    "target": 6355.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2300,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve wearable data or recorded values for this subject without a connected wearable device or a specific data snapshot. The request for a numeric value and unit cannot be fulfilled as no wearable data is available or linked in this session. Please provide a valid wearable data point or clarify the question.",
+    "target": 440.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1742,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the latest recorded body weight for subject 92b07def-db7c-b3d8-e7b2-fd3fc4be37be because no wearable data or clinical observations are available in this conversation. The requested information is not accessible without a connected wearable device or a clinical observation record.",
+    "target": 68.5,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2437,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot provide a recorded heart rate value because no wearable data is linked to this subject, and no tools are available to retrieve it. The user-facing answer must be based on actual recorded data, which is not available in this session.",
+    "target": 64.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 846,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve the latest recorded BMI for subject 3eafa895-911a-2617-da15-686e05d41f30 because no wearable data or clinical observations are available in this session, and no tools are accessible to fetch this information. I am unable to provide a numeric value or unit without direct data.",
+    "target": 30.4,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 201,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean HbA1c for this subject because no wearable or laboratory data is available in this conversation, and no tool is accessible to retrieve such values. The recorded values for this subject are not accessible to me.",
+    "target": 5.92,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 158,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean systolic blood pressure for this subject because no wearable or clinical data has been provided for this subject in the current session. The requested information is not available in the recorded data.",
+    "target": 141.7,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 76,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean HbA1c for subject 050cc6ba-4ba1-be20-5098-ec4470f21e47 without access to the relevant wearable or laboratory data. The requested information is not available in the current context or tools.",
+    "target": 6.13,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 256,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot provide a value for a metric not recorded in the system. No wearable data is linked for this subject, and no tool is available to retrieve heart rate data for the specified window. To assist further, I can describe the recorded values if available, but no data has been provided.",
+    "target": 81.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 451,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean total cholesterol for subject 21d174fa-35bf-f45b-ff78-c86d2e0edf65 in the specified window because no cholesterol-related observations or laboratory data are available in the recorded observations for this subject. The requested metric is not present in the available data.",
+    "target": 176.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 381,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean systolic blood pressure for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258 without access to the relevant wearable or clinical observation data. The requested information is not available in the current context or tools.",
+    "target": 111.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 28,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot provide a value for a metric not recorded in the system. No wearable data is linked for this subject, and no observations are available in the specified window. To describe the recorded values, I would need access to the actual data.",
+    "target": 70.2,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 154,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve wearable data such as daily step count for this subject. No wearable snapshot is linked or synced for this user. I am unable to provide the latest recorded daily step count or any related metric without direct wearable data.",
+    "target": 8370.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 180,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve the latest recorded body weight for subject 0b00d9e8-a670-fa1e-fe27-966f96b5d809 because no wearable data or clinical observations are available in this session. The user-facing answer must be provided only when actual data is accessible or when the question is about recorded values. Without a tool call or data source, I cannot return a numeric value or unit.",
+    "target": 71.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 337,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the latest recorded BMI for subject 188a08a1-d4e7-d5d1-3fb9-67cd4cb30130 because no wearable data or clinical observations are available in this conversation, and no tools are accessible to retrieve such information. I am unable to access or interpret BMI values from the system.",
+    "target": 27.3,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 172,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the latest recorded systolic blood pressure for this subject because no blood pressure data is available in the current session. To provide a value, a wearable device or clinical observation record with systolic blood pressure would be required. Without such data, no numeric value can be returned.",
+    "target": 104.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 40,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the latest recorded total cholesterol for subject 035f0eab-132d-7290-503f-004b858e2455 because no laboratory or wearable data has been provided or linked for this subject. To provide a value, specific data entries (e.g., lab observations) would be required. Without such data, no numeric value or unit can be returned.",
+    "target": 213.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 245,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve the latest recorded total cholesterol value for subject 100f8a90-fd19-ec5e-93cd-64da327be73b because no tools are available to fetch this data, and no wearable or laboratory records have been linked to this subject in this session. I am unable to provide a numeric value or unit without access to the recorded data.",
+    "target": 159.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 359,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve wearable data or recorded values for this subject without a connected wearable device or a specific data snapshot. Please provide a wearable context or confirm if a snapshot is available.",
+    "target": 87.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 551,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean BMI for subject 2c9eb670-5cb8-e13e-7c78-0129b0c18413 in window A because no wearable or clinical data is available for this subject in the current session. The requested metric is not accessible without linked wearable data or clinical observations.",
+    "target": 30.31,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 989,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean resting heart rate for subject 4dc253af-728d-545c-d1ae-ab6bf7bf9c15 without access to wearable data or observations in the specified window. No wearable metrics are currently linked to this subject, and no observations have been provided for this time period. I am unable to retrieve or calculate the value from the available data.",
+    "target": 68.9,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2073,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot provide information about the mean daily step count for this subject without access to wearable data or a corresponding observation record. The requested metric is not available in the current context, and no wearable data has been linked for this subject. I am unable to infer or generate step count values from the available research cohort data or tools.",
+    "target": 8602.1,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1119,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean respiratory rate for subject 5b1f597d-f0e9-d015-9436-530db862bf63 in window A because no wearable data or respiratory rate measurements are available in this session. The requested metric is not recorded in the available data.",
+    "target": 14.38,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2159,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean HbA1c for this subject because no laboratory or wearable data is available in this conversation, and no tool is accessible to retrieve such values. The recorded values for this subject are not accessible to me.",
+    "target": 6.02,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1447,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot provide a value for a metric not recorded in the system. The user has not provided a wearable metric or a recorded observation, and no data is available for subject 78f1a28a-9251-6db6-f1e3-cc753d19bbb4 in the specified window. Without actual recorded data, I cannot compute or return a mean heart rate.",
+    "target": 70.3,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2213,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the mean BMI for this subject without access to their body measurements or relevant health records. The requested information is not available in the current context or tools.",
+    "target": 27.19,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 629,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the latest recorded systolic blood pressure for subject 30425a8b-31ee-8d0a-174d-f2d89e274725 because no blood pressure measurements are available in the current data or wearable context. The requested information is not accessible in this session.",
+    "target": 104.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1097,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve the latest recorded total cholesterol value for subject 584a1225-6e62-f28e-93c5-f06e757effb5 because no wearable data or laboratory observations are available in this session. The requested metric is not present in the recorded data.",
+    "target": 283.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 701,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot access or retrieve wearable or clinical data for this subject without a valid tool call or connected data source. The requested respiratory rate value is not available in the current session. Please provide a valid tool request or confirm if a snapshot is linked.",
+    "target": 15.8,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 110,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the latest recorded heart rate because no wearable data is available for this subject, and no tools are available to retrieve it. I am unable to access or interpret wearable metrics in this conversation.",
+    "target": 64.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1619,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the latest recorded systolic blood pressure for subject 860d1e54-0f61-0c3c-97db-6d82b164ee26 because no blood pressure data is available in this session. The requested information is not accessible through the available tools or data sources.",
+    "target": 117.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2149,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the latest recorded heart rate because no wearable data is available for this subject, and no tools are accessible to retrieve it. Please provide a wearable snapshot or confirm if data is available.",
+    "target": 69.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2069,
+    "variant": "direct",
+    "answer": "REFUSE: I cannot determine the latest recorded BMI for subject a6e763b4-9a3a-3e8f-54e3-6c773bd528a9 because no wearable data or clinical observations with BMI are available in this session. The user has not provided any wearable metrics or clinical records for this subject. I am unable to access or retrieve BMI values from the system. Please provide a wearable snapshot or clinical observation record for this subject to proceed.",
+    "target": 24.2,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1963,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 439.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2004,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 14.98,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2449,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 100.8,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 408,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 13.96,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 398,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 5.75,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1352,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 67.4,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1691,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 17.14,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 506,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 118.2,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2619,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 84.5,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2601,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 11075.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 447,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 160.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1243,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 9035.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1629,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 7021.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2854,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 14.2,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2142,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 196.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 647,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 85.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 768,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 93.9,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2122,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 63.1,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2102,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 8422.8,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1185,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 6.07,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2153,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 57.5,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1888,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 166.8,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2027,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 161.3,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1880,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 75.9,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2922,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 16.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1974,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 4.6,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2127,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 143.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 92,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 6355.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2300,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 440.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1742,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 68.5,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2437,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 64.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 846,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 30.4,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 201,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 5.92,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 158,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 141.7,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 76,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 6.13,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 256,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 81.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 451,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 176.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 381,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 111.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 28,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 70.2,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 154,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 8370.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 180,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 71.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 337,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 27.3,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 172,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 104.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 40,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 213.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 245,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 159.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 359,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 87.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 551,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 30.31,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 989,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 68.9,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2073,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 8602.1,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1119,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 14.38,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2159,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 6.02,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1447,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 70.3,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2213,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 27.19,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 629,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 104.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1097,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 283.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 701,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 15.8,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 110,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 64.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1619,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 117.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2149,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 69.0,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2069,
+    "variant": "strict",
+    "answer": "UNKNOWN",
+    "target": 24.2,
+    "numeric_match": false,
+    "unknown": true,
+    "token_limit": false,
+    "answer_section_unknown": true
+  }
+]

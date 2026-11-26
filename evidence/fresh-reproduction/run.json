@@ -1,0 +1,28 @@
+{
+  "adapters": {
+    "control": "d31fb6495e1edeefe6605ecca02dea9dfa09859cc93a6f180ba49c7ef4efcb81",
+    "normal": "8482e632cb4548ea9b7add49b3d72f55a9053c6a61b6af121815d347a9b703d1"
+  },
+  "code_sha256": "1d534bbe0c6fd88f1f900e0c4d682e453ffb82c361e7dc3306139c115ce980fe",
+  "data_sha256": "16b6bb933d69467c015f45cba23d6b2a4dada98b8f6a799400f4c81b840b9f75",
+  "generation_budget": 64,
+  "mode": "fresh-checkpoint-audit",
+  "model": "unsloth/Qwen3-4B-Instruct-2507-unsloth-bnb-4bit",
+  "packages": {
+    "cuda": "11.8",
+    "gpu": "NVIDIA RTX A5000",
+    "packages": {
+      "bitsandbytes": "0.45.3",
+      "peft": "0.14.0",
+      "tokenizers": "0.21.4",
+      "torch": "2.5.1+cu118",
+      "transformers": "4.51.3"
+    },
+    "precision": "FP32 nonquantised parameters and residuals; BF16 matrix autocast; NF4 frozen base for every model"
+  },
+  "prefix_budget": 32,
+  "prefix_sampling": "All factual-plan records; not the small historical subset",
+  "qa": "Two candidate forms, four candidates, no tool results; canonical empty thinking block and answer header",
+  "revision": "7744afa8566e264af1a92a806d8d9aae00cc7c78",
+  "schema_version": 1
+}

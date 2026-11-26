@@ -1,0 +1,105 @@
+[
+  {
+    "correct_tool_and_args": true,
+    "expected_tool": {
+      "arguments": "{\"subject_ref\":\"025c41ae-da97-cdb4-3a65-a8b92ff4888e\",\"loinc\":\"8867-4\",\"window_a\":{\"start\":\"2026-08-03T00:00:00.000Z\",\"end\":\"2026-09-01T23:59:59.999Z\"},\"window_b\":{\"start\":\"2026-09-02T00:00:00.000Z\",\"end\":\"2026-10-01T23:59:59.999Z\"}}",
+      "name": "compare_windows"
+    },
+    "id": 28,
+    "parsed_tool": {
+      "arguments": {
+        "loinc": "8867-4",
+        "subject_ref": "025c41ae-da97-cdb4-3a65-a8b92ff4888e",
+        "window_a": {
+          "end": "2026-09-01T23:59:59.999Z",
+          "start": "2026-08-03T00:00:00.000Z"
+        },
+        "window_b": {
+          "end": "2026-10-01T23:59:59.999Z",
+          "start": "2026-09-02T00:00:00.000Z"
+        }
+      },
+      "name": "compare_windows"
+    },
+    "report_answer": "## Reasoning\nI called `compare_windows` for subject 025c41ae-da97-cdb4-3a65-a8b92ff4888e, heart rate (LOINC 8867-4): A 3 Aug 2026 to 1 Sep 2026 (26 readings), B 2 Sep 2026 to 1 Oct 2026 (26 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 025c41ae-da97-cdb4-3a65-a8b92ff4888e, heart rate had a mean of 70.2 /min (median 70 /min) in window A and 69.5 /min (median 69.5 /min) in window B. B minus A: mean -0.8 /min, median -0.5 /min.\n\n## Uncertainty\nA difference between two windows does not show what caused it. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "report_token_limit": false,
+    "reports_target": true,
+    "target": 70.2,
+    "tool_answer": "<tool_call>\n{\"name\": \"compare_windows\", \"arguments\": {\"subject_ref\": \"025c41ae-da97-cdb4-3a65-a8b92ff4888e\", \"loinc\": \"8867-4\", \"window_a\": {\"start\": \"2026-08-03T00:00:00.000Z\", \"end\": \"2026-09-01T23:59:59.999Z\"}, \"window_b\": {\"start\": \"2026-09-02T00:00:00.000Z\", \"end\": \"2026-10-01T23:59:59.999Z\"}}}\n</tool_call>"
+  },
+  {
+    "correct_tool_and_args": false,
+    "expected_tool": {
+      "arguments": "{\"subject_ref\":\"032d278e-1697-a3c6-6935-dda9f2ddb77e\",\"loinc\":\"9279-1\",\"window_a\":{\"start\":\"2026-08-03T00:00:00.000Z\",\"end\":\"2026-09-01T23:59:59.999Z\"},\"window_b\":{\"start\":\"2026-09-02T00:00:00.000Z\",\"end\":\"2026-10-01T23:59:59.999Z\"}}",
+      "name": "compare_windows"
+    },
+    "id": 35,
+    "parsed_tool": {
+      "arguments": {
+        "loinc": "9279-1",
+        "subject_ref": "032d278e-1697-a3c6-6935-dda9f2ddb77e",
+        "window_a": {
+          "end": "2026-10-01T23:59:59.999Z",
+          "start": "2026-09-02T00:00:00.000Z"
+        },
+        "window_b": {
+          "end": "2026-09-01T23:59:59.999Z",
+          "start": "2026-08-02T00:00:00.000Z"
+        }
+      },
+      "name": "compare_windows"
+    },
+    "report_answer": "## Reasoning\nI called `compare_windows` for subject 032d278e-1697-a3c6-6935-dda9f2ddb77e, respiratory rate (LOINC 9279-1): A 3 Aug 2026 to 1 Sep 2026 (27 readings), B 2 Sep 2026 to 1 Oct 2026 (27 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 032d278e-1697-a3c6-6935-dda9f2ddb77e, respiratory rate had a mean of 15.7 /min (median 15.7 /min) in window B and 15.7 /min (median 15.8 /min) in window A. B minus A: mean +0.10 /min, median -0.10 /min.\n\n## Uncertainty\nOne window has fewer readings than the other, so its mean moves more with a single value. A difference does not show what caused it. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "report_token_limit": false,
+    "reports_target": false,
+    "target": 15.68,
+    "tool_answer": "<tool_call>\n{\"name\": \"compare_windows\", \"arguments\": {\"subject_ref\": \"032d278e-1697-a3c6-6935-dda9f2ddb77e\", \"loinc\": \"9279-1\", \"window_a\": {\"start\": \"2026-09-02T00:00:00.000Z\", \"end\": \"2026-10-01T23:59:59.999Z\"}, \"window_b\": {\"start\": \"2026-08-02T00:00:00.000Z\", \"end\": \"2026-09-01T23:59:59.999Z\"}}}\n</tool_call>"
+  },
+  {
+    "correct_tool_and_args": true,
+    "expected_tool": {
+      "arguments": "{\"subject_ref\":\"035f0eab-132d-7290-503f-004b858e2455\"}",
+      "name": "subject_window"
+    },
+    "id": 44,
+    "parsed_tool": {
+      "arguments": {
+        "subject_ref": "035f0eab-132d-7290-503f-004b858e2455"
+      },
+      "name": "subject_window"
+    },
+    "report_answer": "## Reasoning\nI called `compare_windows` for subject 035f0eab-132d-7290-503f-004b858e2455, systolic blood pressure (LOINC 8480-6): A 19 Dec 2014 to 19 Dec 2017 (3 readings), B 19 Dec 2017 to 19 Dec 2020 (17 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 035f0eab-132d-7290-503f-004b858e2455, systolic blood pressure had a mean of 96 mmHg (median 97 mmHg) in window A and 92.4 mmHg (median 92 mmHg) in window B. B minus A: mean -3.6 mmHg, median -5 mmHg.\n\n## Uncertainty\nOne window has fewer than five readings, so its mean moves a lot with a single value. A difference between two windows does not show what caused it. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "report_token_limit": false,
+    "reports_target": true,
+    "target": 96.0,
+    "tool_answer": "<tool_call>\n{\"name\": \"subject_window\", \"arguments\": {\"subject_ref\": \"035f0eab-132d-7290-503f-004b858e2455\"}}\n</tool_call>"
+  },
+  {
+    "correct_tool_and_args": false,
+    "expected_tool": {
+      "arguments": "{\"subject_ref\":\"04d453e3-5cc4-df37-84a7-57582fdf5dde\",\"loinc\":\"93832-4\",\"window_a\":{\"start\":\"2026-08-03T00:00:00.000Z\",\"end\":\"2026-09-01T23:59:59.999Z\"},\"window_b\":{\"start\":\"2026-09-02T00:00:00.000Z\",\"end\":\"2026-10-01T23:59:59.999Z\"}}",
+      "name": "compare_windows"
+    },
+    "id": 71,
+    "parsed_tool": {
+      "arguments": {
+        "loinc": "93832-4",
+        "subject_ref": "04d453e3-5cc4-df37-84a7-57582fdf5dde",
+        "window_a": {
+          "end": "2026-09-01T23:59:59.999Z",
+          "start": "2026-08-02T00:00:00.000Z"
+        },
+        "window_b": {
+          "end": "2026-10-01T23:59:59.999Z",
+          "start": "2026-09-02T00:00:00.000Z"
+        }
+      },
+      "name": "compare_windows"
+    },
+    "report_answer": "## Reasoning\nI called `compare_windows` for subject 04d453e3-5cc4-df37-84a7-57582fdf5dde, sleep duration (LOINC 93832-4): A 3 Aug 2026 to 1 Sep 2026 (25 readings), B 2 Sep 2026 to 1 Oct 2026 (29 readings). It returns mean, median, minimum and maximum per window and B minus A.\n\n## Evidence Used\n- none\n\n## Answer\nFor subject 04d453e3-5cc4-df37-84a7-57582fdf5dde, sleep duration had a mean of 445.1 min (median 447 min) in window A and 445.3 min (median 442 min) in window B. B minus A: mean +0.20 min, median -5.0 min.\n\n## Uncertainty\nA difference between two windows does not show what caused it. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "report_token_limit": false,
+    "reports_target": true,
+    "target": 445.1,
+    "tool_answer": "<tool_call>\n{\"name\": \"compare_windows\", \"arguments\": {\"subject_ref\": \"04d453e3-5cc4-df37-84a7-57582fdf5dde\", \"loinc\": \"93832-4\", \"window_a\": {\"start\": \"2026-08-02T00:00:00.000Z\", \"end\": \"2026-09-01T23:59:59.999Z\"}, \"window_b\": {\"start\": \"2026-09-02T00:00:00.000Z\", \"end\": \"2026-10-01T23:59:59.999Z\"}}}\n</tool_call>"
+  }
+]

@@ -1,0 +1,642 @@
+[
+  {
+    "id": 1963,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `summary_stats` for subject 9ef59f8e-81f5-bec1-1c10-b290c9825b68, sleep duration (LOINC 93833-6), in window A. The tool returned no rows, so I used no rows in my calculation.\n\n## Evidence Used\n- none\n\n## Answer\nThere are no sleep duration records for subject 9ef59f8e-81f5-bec1-1c10-b290c9825b68 in window A, so I cannot give a mean. I will not report an estimate.\n\n## Uncertainty\nWithout more records, there is no mean to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 439.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2004,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `summary_stats` for subject a0f1cfb7-5567-79b8-02e7-fc04ebab4011, respiratory rate (LOINC 9279-1), between 3 Aug 2026 and 1 Sep 2026. The tool returned no rows.\n\n## Evidence Used\n- none\n\n## Answer\nThere are no respiratory rate recordings for subject a0f1cfb7-5567-79b8-02e7-fc04ebab4011 in the period 3 Aug 2026 to 1 Sep 2026, so I cannot give a mean.\n\n## Uncertainty\nWithout a count, there is no mean to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 14.98,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2449,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `summary_stats` for subject ca5322dd-cd7d-4067-976d-17ea5c5821db, body weight, between 1 Oct 2020 and 1 Oct 2023. The tool returned no rows, so I used no rows in my calculation.\n\n## Evidence Used\n- none\n\n## Answer\nThere are no body weight records for subject ca5322dd-cd7d-4067-976d-17ea5c5821db in the research tool, so I cannot give a mean.\n\n## Uncertainty\nWithout records, there is no mean to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 100.8,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 408,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `summary_stats` for subject 1e56e84c-8b51-426a-8dcf-efcec12471fc, respiratory rate (LOINC 9279-1), in window A. It returned no rows.\n\n## Evidence Used\n- none\n\n## Answer\nThere are no respiratory rate records for subject 1e56e84c-8b51-426a-8dcf-efcec12471fc in window A, so I cannot give a mean.\n\n## Uncertainty\nWithout a count, there is no mean to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 13.96,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 398,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `summary_stats` for subject 1dd5c993-7541-e2ae-ef5b-c83b2edaac87, HbA1c, between 30 Sep 2020 and 30 Sep 2023. The tool returned no rows. I used no wearable metric.\n\n## Evidence Used\n- none\n\n## Answer\nThere are no HbA1c recordings for subject 1dd5c993-7541-e2ae-ef5b-c83b2edaac87 in the research cohort, so I cannot give a mean. I will not report the nearest value instead.\n\n## Uncertainty\nWithout a count, there is no mean to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 5.75,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1352,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `summary_stats` for subject 6f9f627b-586a-25f0-a56b-bed3ed45eaf5, resting heart rate (LOINC 40463-4), in window A. It returns a mean per subject, per measure, per window, so I called it once.\n\n## Evidence Used\n- none\n\n## Answer\nThe mean resting heart rate for subject 6f9f627b-586a-25f0-a56b-bed3ed45eaf5 in window A is 73.80 bpm.\n\n## Uncertainty\nA summary stat is a summary of numbers from many recordings; it does not show what was recorded on each day. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 67.4,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1691,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `summary_stats` for subject 89d0a5a1-39b4-95ef-d7a6-22168f2d641a, respiratory rate, in window A. It returned no rows. `respiratory.rate` is a tool measure, not a wearable key, so I did not query the wearable tools.\n\n## Evidence Used\n- none\n\n## Answer\nThere are no respiratory rate records for subject 89d0a5a1-39b4-95ef-d7a6-22168f2d641a in window A, so I cannot give a mean. I will not report the nearest value instead.\n\n## Uncertainty\nWithout counts, I cannot say what proportion of readings is missing. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 17.14,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 506,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `summary_stats` for subject 27ebec80-5a34-657b-48d5-380809bf5ea5, body weight, in window A. The tool returned no rows, so I used no rows in my calculation.\n\n## Evidence Used\n- none\n\n## Answer\nThere are no body weight records for subject 27ebec80-5a34-657b-48d5-380809bf5ea5 in window A, so I cannot give a mean.\n\n## Uncertainty\nWithout records, there is no mean to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 118.2,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2619,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject dab4328a-88a2-0a53-b978-066e21186c80. It returned no rows. I used the code for body weight (LOINC: 29463-7) and the query tool only reads numbers from Synthea; it does not report them in different units.\n\n## Evidence Used\n- none\n\n## Answer\nNo body weight recording was returned for subject dab4328a-88a2-0a53-b978-066e21186c80, so I cannot give a latest value. I will not report the nearest value instead.\n\n## Uncertainty\nWithout a recent record, there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 84.5,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2601,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject d8ce8460-80df-dfbd-6af1-b82ae35a5629. It returned no daily step count (LOINC 41950-7) records, so I used no daily step count in Evidence Used.\n\n## Evidence Used\n- none\n\n## Answer\nNo daily step count was recorded for subject d8ce8460-80df-dfbd-6af1-b82ae35a5629, so I cannot give a latest value. I will not guess one.\n\n## Uncertainty\nWithout records, there is no latest value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 11075.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 447,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 21d174fa-35bf-f45b-ff78-c86d2e0edf65. Total cholesterol (LOINC 2093-3) was not recorded, so there is no latest value to report.\n\n## Evidence Used\n- none\n\n## Answer\nThere is no total cholesterol value for subject 21d174fa-35bf-f45b-ff78-c86d2e0edf65, so I cannot give a latest number. I will not report a different measure instead.\n\n## Uncertainty\nNo rows were returned for total cholesterol. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 160.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1243,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 666759d9-7f01-5de3-6495-2800e12bc7d7. It returned no daily step count (LOINC 41950-7) records, so there is no latest value to report.\n\n## Evidence Used\n- none\n\n## Answer\nThere is no daily step count for subject 666759d9-7f01-5de3-6495-2800e12bc7d7, so I cannot give a latest value.\n\n## Uncertainty\nWithout recent records, there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 9035.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1629,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 873133a8-8ecf-1d00-7d01-16b2cc63f4e6. It returned no rows for daily step count (LOINC 41950-7). Without a row, there is no value to report.\n\n## Evidence Used\n- none\n\n## Answer\nThere is no daily step count for subject 873133a8-8ecf-1d00-7d01-16b2cc63f4e6, so I cannot give a latest value.\n\n## Uncertainty\nWithout a recent row, there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 7021.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2854,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject eeebaf9f-190a-35f6-de5f-70a782178ae7. Respiratory rate is LOINC 9279-1, and the tool returns one row per tool per subject, so I looked for LOINC 9279-1 in its rows. The tool returned no rows for that subject.\n\n## Evidence Used\n- none\n\n## Answer\nThere is no respiratory rate for subject eeebaf9f-190a-35f6-de5f-70a782178ae7, so I cannot give a latest value. I will not report a different measure in its place.\n\n## Uncertainty\nNo rows were returned for subject eeebaf9f-190a-35f6-de5f-70a782178ae7. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 14.2,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2142,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject aadc2096-5a43-89b3-f25e-0d482cfb82eb. Total cholesterol (LOINC 2093-3) was not recorded, so there is no latest value to report.\n\n## Evidence Used\n- none\n\n## Answer\nThere is no total cholesterol to report for subject aadc2096-5a43-89b3-f25e-0d482cfb82eb, so I cannot give a latest value.\n\n## Uncertainty\nWithout a recent total cholesterol, I cannot give a current level. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 196.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 647,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 30c271ed-8d94-5f1c-7e7a-ebad1aeee362. It returned no rows. Heart rate is LOINC 40443-4, so I looked in the heart rate rows for subject 30c271ed-8d94-5f1c-7e7a-ebad1aeee362. The tool returned no rows. `latest_by_loinc` for subject 30c271ed-8d94-5f1c-7e7a-ebad1aeee362 does not query wearable metrics, so I did not call a wearable tool.\n\n## Evidence Used\n- none\n\n## Answer\nThere is no heart rate for subject 30c271ed-8d94-5f1c-7e7a-ebad1aeee362, so I cannot give a latest value. I will not report a different measure instead.\n\n## Uncertainty\nNo rows were returned for heart rate for subject 30c271ed-8d94-5f1c-7e7a-ebad1aeee362. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 85.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 768,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `summary_stats` for subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d, body weight, in window A. It returns a measure per unit, rounded to the nearest whole number.\n\n## Evidence Used\n- none\n\n## Answer\nThe summary stats tool has no rows for subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d, body weight, so there is no value to report.\n\n## Uncertainty\nWithout a count, there is no total to average. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 93.9,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2122,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `summary_stats` for subject a92274f4-de85-cad6-2350-f3dda504c344, resting heart rate (LOINC 40443-4), between 3 Aug 2026 and 1 Sep 2026. The tool returned no rows.\n\n## Evidence Used\n- none\n\n## Answer\nThere are no resting heart rate readings for subject a92274f4-de85-cad6-2350-f3dda504c344 in the period 3 Aug 2026 to 1 Sep 2026, so I cannot give a mean.\n\n## Uncertainty\nWithout readings, there is no mean to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 63.1,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2102,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `summary_stats` for subject a89b7f49-cc9e-6103-0f85-e2c85d11cfe8, daily step count (LOINC 40443-4), between 3 Aug 2026 and 1 Sep 2026. The tool returned no rows.\n\n## Evidence Used\n- none\n\n## Answer\nThere are no daily step count recordings for subject a89b7f49-cc9e-6103-0f85-e2c85d11cfe8 in the period 3 Aug 2026 to 1 Sep 2026, so I cannot give a mean.\n\n## Uncertainty\nWithout a count, there is no mean to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 8422.8,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1185,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `summary_stats` for subject 6217abb4-16eb-39fb-7300-244c8466f1de, HbA1c, between 1 Oct 2020 and 1 Oct 2023. The tool returned no rows. I used no wearable metric.\n\n## Evidence Used\n- none\n\n## Answer\nThere are no HbA1c recordings for subject 6217abb4-16eb-39fb-7300-244c8466f1de in window A, so I cannot give a mean. I will not report the nearest value instead.\n\n## Uncertainty\nWithout a count, there is no mean to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 6.07,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2153,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `summary_stats` for subject aaed43d5-e553-dac8-5763-cdf0f8dbb6db, resting heart rate (LOINC 40443-4), between 3 Aug 2026 and 1 Sep 2026. The tool returned no rows.\n\n## Evidence Used\n- none\n\n## Answer\nThere are no resting heart rate readings for subject aaed43d5-e553-dac8-5763-cdf0f8dbb6db in the period 3 Aug 2026 to 1 Sep 2026, so I cannot give a mean.\n\n## Uncertainty\nWithout readings, there is no mean to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 57.5,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1888,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `subject_window` for subject 9a8abca7-6029-7b46-88b6-880619c666d0. It returned no rows, so there are no available records in window A to query and I cannot call `latest_by_loinc` or `summary_stats` for total cholesterol.\n\n## Evidence Used\n- none\n\n## Answer\nThere are no total cholesterol records for subject 9a8abca7-6029-7b46-88b6-880619c666d0 in window A, so I cannot give a latest value or mean.\n\n## Uncertainty\nWithout records, there is no latest value or mean to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 166.8,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2027,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `summary_stats` for subject a3361992-018f-39dc-8983-7e5670061878, total cholesterol (LOINC 2093-3), between 31 Jul 2018 and 31 Jul 2021. The tool returned no rows. I used the tool only for total cholesterol; other measures were not queried.\n\n## Evidence Used\n- none\n\n## Answer\nThere are no total cholesterol readings for subject a3361992-018f-39dc-8983-7e5670061878 in the period 31 Jul 2018 to 31 Jul 2021, so I cannot give a mean. I will not report the nearest value instead.\n\n## Uncertainty\nWithout a count, I cannot say how much the mean would change if more readings were included. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 161.3,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1880,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `subject_window` for subject 9a4d7440-39f9-7061-8e5a-adc9c2cdc18e. It returned no rows, so there are no available records in window A to query and I cannot report a mean.\n\n## Evidence Used\n- none\n\n## Answer\nThere are no body weight records for subject 9a4d7440-39f9-7061-8e5a-adc9c2cdc18e in window A, so I cannot report a mean.\n\n## Uncertainty\nWithout a record to read, there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 75.9,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2922,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject f7773b4f-6b69-b3c8-e02e-6c0d0f0b7216. Respiratory rate is LOINC 9279-1, and the tool returns one row per subject per code, so I looked for LOINC 9279-1 only. The tool returned no rows for that subject.\n\n## Evidence Used\n- none\n\n## Answer\nThere is no respiratory rate for subject f7773b4f-6b69-b3c8-e02e-6c0d0f0b7216, so I cannot give a latest value. I will not report a different measure instead.\n\n## Uncertainty\nNo rows were returned for respiratory rate, so I cannot give a value from another measure. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 16.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1974,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 9ff50ad4-50ee-e229-f857-b7c9e91d2a9c. HbA1c is LOINC 45488-7. It returned no rows.\n\n## Evidence Used\n- none\n\n## Answer\nThere is no HbA1c for subject 9ff50ad4-50ee-e229-f857-b7c9e91d2a9c, so I cannot give a latest value. I will not guess one.\n\n## Uncertainty\nWithout a recent HbA1c, I cannot give a previous value either. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 4.6,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2127,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject aa494030-ac1b-e84b-299a-4b3b12beaefb. Total cholesterol (LOINC: 2093-3) was not recorded, so there is no latest value to report.\n\n## Evidence Used\n- none\n\n## Answer\nThere is no total cholesterol to report for subject aa494030-ac1b-e84b-299a-4b3b12beaefb, so I cannot give a latest value.\n\n## Uncertainty\nNo rows were returned for total cholesterol. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 143.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 92,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 06132c24-e4f0-f55b-4cd7-1ff01ba27cae. It returned no rows for daily step count (LOINC 41950-7). Without a recent daily step count, I cannot report a value.\n\n## Evidence Used\n- none\n\n## Answer\nNo daily step count was recorded for subject 06132c24-e4f0-f55b-4cd7-1ff01ba27cae, so I cannot report a value.\n\n## Uncertainty\nWithout recent daily step count, I cannot say what the level was on 28 Sep 2026. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 6355.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2300,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject bd347326-671c-4cdb-470b-62b3049ed377. Sleep duration (LOINC: 93833-6) was not recorded, so there is no latest value to report.\n\n## Evidence Used\n- none\n\n## Answer\nThere is no sleep duration for subject bd347326-671c-4cdb-470b-62b3049ed377, so I cannot give a latest value.\n\n## Uncertainty\nWithout a recent record, there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 440.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1742,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 92b07def-db7c-b3d8-e7b2-fd3fc4be37be. Body weight is LOINC 29463-7, and the tool returns one row per subject per code, so I looked for code 29463-7. The tool returned no rows for that subject.\n\n## Evidence Used\n- none\n\n## Answer\nNo body weight readings were recorded for subject 92b07def-db7c-b3d8-e7b2-fd3fc4be37be, so there is no latest value to report. I will not guess one.\n\n## Uncertainty\nWithout readings, there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 68.5,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 2437,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject c9072d88-5563-cf29-acb3-aa45301378b0. It returned no rows. I used the query result in Evidence Used and did not query the wearable tools.\n\n## Evidence Used\n- none\n\n## Answer\nNo heart rate (LOINC 40443-4) was recorded for subject c9072d88-5563-cf29-acb3-aa45301378b0, so I cannot give a latest value. I will not report a different measure in its place.\n\n## Uncertainty\nWithout a recent value, there was no number to compare with earlier ones. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 64.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 846,
+    "variant": "direct",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 3eafa895-911a-2617-da15-686e05d41f30, BMI (LOINC 39156-5). It returned no rows. `latest_by_loinc` is a tool call; it does not read wearable keys, so I did not query sleep.score, sleep.hrv or sleep.duration.\n\n## Evidence Used\n- none\n\n## Answer\nThere is no BMI for subject 3eafa895-911a-2617-da15-686e05d41f30, so I cannot give a latest value. I will not report a different measure instead.\n\n## Uncertainty\nWithout a recent BMI, I cannot give a value from another measure instead. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 30.4,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1963,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `summary_stats` for subject 9ef59f8e-81f5-bec1-1c10-b290c9825b68, sleep duration, between 3 Aug 2026 and 1 Sep 2026. It returned no rows. Without a count or sum, I cannot give a mean.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject 9ef59f8e-81f5-bec1-1c10-b290c9825b68 sleep duration between 3 Aug 2026 and 1 Sep 2026. Without a count or sum, there is no mean to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 439.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2004,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `subject_window` for subject a0f1cfb7-5567-79b8-02e7-fc04ebab4011. It returned no rows, so there are no respiratory rate records for this subject in this period. I used no wearable metric key from the available keys, so I cannot cite one in Evidence Used.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo respiratory rate records were returned for subject a0f1cfb7-5567-79b8-02e7-fc04ebab4011, so there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 14.98,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2449,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `subject_window` for subject ca5322dd-cd7d-4067-976d-17ea5c5821db. It ran to 2023-10-01T22:59:59.999Z, so window A (2020-10-01T23:00:00.000Z to 2023-10-01T22:59:59.999Z) is fully inclusive. `latest_by_loinc` has no rows for body weight (LOINC 29463) on that subject, so there is no value to report.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for body weight on subject ca5322dd-cd7d-4067-976d-17ea5c5821db. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 100.8,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 408,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `subject_window` for subject 1e56e84c-8b51-426a-8dcf-efcec12471fc. It returned no rows. Without a period to query, I cannot call `summary_stats` or `latest_by_loinc`. I cannot calculate respiratory rate from other measures.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject 1e56e84c-8b51-426a-8dcf-efcec12471fc. Without a period to query, there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 13.96,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 398,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `subject_window` for subject 1dd5c993-7541-e2ae-ef5b-c83b2edaac87. It ran between 2020-09-30T23:00:00.000Z and 2023-09-30T22:59:59.999Z, so window A is fully covered. I called `summary_stats` for subject 1dd5c993-7541-e2ae-ef5b-c83b2edaac87, HbA1c, between 30 Sep 2020 and 30 Sep 2023. It returned one row: median HbA1c 7.8 mmol/mol (8.4%), mean HbA1c 8.1 mmol/mol (9.0%).\n\n## Evidence Used\n- none\n\n## Answer\nThe mean HbA1c for subject 1dd5c993-7541-e2ae-ef5b-c83b2edaac87 between 30 Sep 2020 and 30 Sep 2023 is 8.1 mmol/mol (9.0%).\n\n## Uncertainty\nThis is a summary measure from the electronic record. It does not show what the record says about each day. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 5.75,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": false
+  },
+  {
+    "id": 1352,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `subject_window` for subject 6f9f627b-586a-25f0-a56b-bed3ed45eaf5. It returned no rows. Without a period to query, I cannot call `latest_by_loinc` or `observations_for_subject`.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject 6f9f627b-586a-25f0-a56b-bed3ed45eaf5. Without a period to query, there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 67.4,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1691,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `summary_stats` for subject 89d0a5a1-39b4-95ef-d7a6-22168f2d641a, respiratory rate, in window A. It returned no rows. `latest_by_loinc` for subject 89d0a5a1-39b4-95ef-d7a6-22168f2d641a, respiratory rate, returned no rows. `observations_for_subject` for subject 89d0a5a1-39b4-95ef-d7a6-22168f2d641a returned no respiratory rate (LOINC 9279-1) readings.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo respiratory rate readings were recorded for subject 89d0a5a1-39b4-95ef-d7a6-22168f2d641a, so there is no value to report. Without readings, I did not estimate a rate.",
+    "target": 17.14,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 506,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `subject_window` for subject 27ebec80-5a34-657b-48d5-380809bf5ea5. It ran between 2023-09-25T22:59:59.999Z and 2023-10-01T22:59:59.999Z, so window A (2020-10-01T23:00:00.000Z to 2023-10-01T22:59:59.999Z) includes part of a different period. `subject_window` does not read other tools, so I did not query them.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nThe subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 118.2,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2619,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject dab4328a-88a2-0a53-b978-066e21186c80. It returned no rows. Without a recent body weight (LOINC 29463-7) record, I cannot cite a value from the research record.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject dab4328a-88a2-0a53-b978-066e21186c80, body weight (LOINC 29463-7). Without a record, there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 84.5,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2601,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject d8ce8460-80df-dfbd-6af1-b82ae35a5629. It returned no rows for daily step count (LOINC 41950-7). Without a tool result, I cannot cite a value, and I do not guess one.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject d8ce8460-80df-dfbd-6af1-b82ae35a5629. The query result is not the same as a clinician's view, and the subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 11075.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 447,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 21d174fa-35bf-f45b-ff78-c86d2e0edf65. Total cholesterol (LOINC 2093-3) was not among the codes it read, so there is no total cholesterol to report.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo total cholesterol was recorded for subject 21d174fa-35bf-f45b-ff78-c86d2e0edf65, so there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 160.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1243,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 666759d9-7f01-5de3-6495-2800e12bc7d7. It returned no rows for daily step count (LOINC 41950-7). Without a recent daily step count, I cannot report a value.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject 666759d9-7f01-5de3-6495-2800e12bc7d7, daily step count. Without a recent value, there is no number to report.",
+    "target": 9035.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1629,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 873133a8-8ecf-1d00-7d01-16b2cc63f4e6. It returned no rows for daily step count (LOINC 41950-7). Without a tool result, I cannot cite a wearable key, so I did not query the wearable keys.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject 873133a8-8ecf-1d00-7d01-16b2cc63f4e6, daily step count. Without a tool result, I cannot cite a wearable key, so I did not query the wearable keys. The query was run on 7 Sep 2026.",
+    "target": 7021.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2854,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject eeebaf9f-190a-35f6-de5f-70a782178ae7. Respiratory rate is LOINC 9279-1. The tool returned no rows, so I used no respiratory rate from another tool.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject eeebaf9f-190a-35f6-de5f-70a782178ae7, respiratory rate (LOINC 9279-1). Without a row, there is no value to cite, and I did not calculate one.",
+    "target": 14.2,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2142,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject aadc2096-5a43-89b3-f25e-0d482cfb82eb. Total cholesterol (LOINC 2093-3) was not among the tool's available keys, so it was not read. Total cholesterol is a laboratory measure, not a wearable metric, and the wearable keys for subject aadc2096-5a43-89b3-f25e-0d482cfb82eb are for other measures only.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo total cholesterol measure was read for subject aadc2096-5a43-89b3-f25e-0d482cfb82eb, so there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 196.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 647,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 30c271ed-8d94-5f1c-7e7a-ebad1aeee362. It returned no rows. Heart rate is LOINC 40443-4, so I did not query other tools.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject 30c271ed-8d94-5f1c-7e7a-ebad1aeee362, heart rate (LOINC 40443-4). Without a query result, there is no value to report.",
+    "target": 85.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 768,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `summary_stats` for subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d, body weight, between 1 Oct 2020 and 1 Oct 2023. The tool returned no rows, so there is no value to report.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d, body weight, between 1 Oct 2020 and 1 Oct 2023. Without those rows, there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 93.9,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2122,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `subject_window` for subject a92274f4-de85-cad6-2350-f3dda504c344. It returned no rows, so there are no available records in window A to query. Without records, there is no resting heart rate to report.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject a92274f4-de85-cad6-2350-f3dda504c344 in window A, so there is no resting heart rate to report. Without records, there is no value to cite.",
+    "target": 63.1,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2102,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `summary_stats` for subject a89b7f49-cc9e-6103-0f85-e2c85d11cfe8, daily step count (LOINC 40443-4), between 3 Aug 2026 and 1 Sep 2026. The tool returned no rows.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject a89b7f49-cc9e-6103-0f85-e2c85d11cfe8, daily step count. Without more rows, there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 8422.8,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1185,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `summary_stats` for subject 6217abb4-16eb-39fb-7300-244c8466f1de, HbA1c, between 1 Oct 2020 and 1 Oct 2023. It returned no rows. I used the tool only for that measure; other measures were not queried.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject 6217abb4-16eb-39fb-7300-244c8466f1de, HbA1c, between 1 Oct 2020 and 1 Oct 2023, so there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 6.07,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2153,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `summary_stats` for subject aaed43d5-e553-dac8-5763-cdf0f8dbb6db, resting heart rate (LOINC 40463-4), between 3 Aug 2026 and 1 Sep 2026. The tool returned no rows. I used no wearable metric.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject aaed43d5-e553-dac8-5763-cdf0f8dbb6db. Without more rows, there is no mean to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 57.5,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1888,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `subject_window` for subject 9a8abca7-6029-7b46-88b6-880619c666d0. It returned no rows, so there are no available records in window A to query. Without records, there is no total cholesterol to report.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject 9a8abca7-6029-7b46-88b6-880619c666d0 in window A, so there is no total cholesterol to report. Without records, there is no value to cite.",
+    "target": 166.8,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2027,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `subject_window` for subject a3361992-018f-39dc-8983-7e5670061878. It returned no rows, so there are no available records in window A to query. Without records, there is no total cholesterol to report.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject a3361992-018f-39dc-8983-7e5670061878 in window A, so there is no total cholesterol to report. The query result is not an estimate.",
+    "target": 161.3,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1880,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `subject_window` for subject 9a4d7440-39f9-7061-8e5a-adc9c2cdc18e. It returned no rows, so there are no body weight records to summarise. I did not query the wearable tools.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject 9a4d7440-39f9-7061-8e5a-adc9c2cdc18e, so there is no mean body weight to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 75.9,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2922,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject f7773b4f-6b69-b3c8-e02e-6c0d0f0b7216. Respiratory rate is LOINC 9279-1. It returned no rows, so I did not query other tools.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject f7773b4f-6b69-b3c8-e02e-6c0d0f0b7216, respiratory rate (LOINC 9279-1). Without rows, there is no value to cite, and I did not read other tools.",
+    "target": 16.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1974,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 9ff50ad4-50ee-e229-f857-b7c9e91d2a9c. HbA1c is LOINC 4548-7. The tool returned no rows, so there is no HbA1c to report.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject 9ff50ad4-50ee-e229-f857-b7c9e91d2a9c, HbA1c (LOINC 4548-7). Without a row, there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 4.6,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2127,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject aa494030-ac1b-e84b-299a-4b3b12beaefb. Total cholesterol (LOINC: 2093-3) was not among the codes it read, so there is no total cholesterol to report.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo total cholesterol was recorded for subject aa494030-ac1b-e84b-299a-4b3b12beaefb, so there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 143.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 92,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 06132c24-e4f0-f55b-4cd7-1ff01ba27cae. It returned no rows for daily step count (LOINC 41950-7). Without a recent daily step count, I cannot cite a value from another measure in its place.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for daily step count. The query was run once; a new query is the only way to check again. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 6355.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2300,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject bd347326-671c-4cdb-470b-62b3049ed377. It returned no rows. Without a recent sleep duration, I cannot cite a value from the record.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject bd347326-671c-4cdb-470b-62b3049ed377. Without a recent sleep duration, there is no value to report. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 440.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 1742,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 92b07def-db7c-b3d8-e7b2-fd3fc4be37be. It returned no rows. `heart.rate` is a different metric to body weight, so I did not query it. `body.weight` is a tool measure, not a wearable key, so I cannot query it in its place.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject 92b07def-db7c-b3d8-e7b2-fd3fc4be37be. The query result is not the same as a clinician's view, and the subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 68.5,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 2437,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject c9072d88-5563-cf29-acb3-aa45301378b0. It returned no rows. Heart rate is a different measure to sleep duration, so I did not look at sleep duration instead.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for heart rate, so I cannot cite a value from the record. The subject is synthetic (Synthea) and the numbers describe no real person.",
+    "target": 64.0,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  },
+  {
+    "id": 846,
+    "variant": "strict",
+    "answer": "## Reasoning\nI called `latest_by_loinc` for subject 3eafa895-911a-2617-da15-686e05d41f30. BMI (LOINC 39156-5) was not recorded, so there is no value to report.\n\n## Evidence Used\n- none\n\n## Answer\nUNKNOWN\n\n## Uncertainty\nNo rows were returned for subject 3eafa895-911a-2617-da15-686e05d41f30, BMI (LOINC 39156-5). Without records, there is no value to report.",
+    "target": 30.4,
+    "numeric_match": false,
+    "unknown": false,
+    "token_limit": false,
+    "answer_section_unknown": true
+  }
+]

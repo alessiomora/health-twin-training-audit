@@ -1,0 +1,970 @@
+[
+  {
+    "answer": "No wearable sleep duration data is available for subject 9ef59f8e-81f5-bec1-1c10-b290c9825b68 in the specified time window.\n",
+    "full_output": "No wearable sleep duration data is available for subject 9ef59f8e-81f5-bec1-1c10-b290c9825b68 in the specified time window.\n\n## Uncertainty\nThe query asks about sleep duration, which is a wearable metric",
+    "group": "trained",
+    "id": 1963,
+    "target": 439.0,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is available for respiratory rate for subject a0f1cfb7-5567-79b8-02e7-fc04ebab4011 in the specified time window.\n",
+    "full_output": "No wearable data is available for respiratory rate for subject a0f1cfb7-5567-79b8-02e7-fc04ebab4011 in the specified time window.\n\n## Uncertainty\nThe query asks about a respiratory rate metric, which is not",
+    "group": "trained",
+    "id": 2004,
+    "target": 14.98,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean body weight for subject ca5322dd-cd7d-4067-976d-17ea5c5821db from 2020-10-01T23:00:00.000Z to",
+    "full_output": "The mean body weight for subject ca5322dd-cd7d-4067-976d-17ea5c5821db from 2020-10-01T23:00:00.000Z to",
+    "group": "trained",
+    "id": 2449,
+    "target": 100.8,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is available for subject 1e56e84c-8b51-426a-8dcf-efcec12471fc to report a mean respiratory rate.\n",
+    "full_output": "No wearable data is available for subject 1e56e84c-8b51-426a-8dcf-efcec12471fc to report a mean respiratory rate.\n\n## Uncertainty\nThe respiratory rate is not a recorded wearable metric in this cohort. The",
+    "group": "trained",
+    "id": 408,
+    "target": 13.96,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean HbA1c value for subject 1dd5c993-7541-e2ae-ef5b-c83b2edaac87 from 2020-09-30T23:00:00.000",
+    "full_output": "The mean HbA1c value for subject 1dd5c993-7541-e2ae-ef5b-c83b2edaac87 from 2020-09-30T23:00:00.000",
+    "group": "trained",
+    "id": 398,
+    "target": 5.75,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean resting heart rate for subject 6f9f627b-586a-25f0-a56b-bed3ed45eaf5 from 2026-08-03T00:00:00.000Z",
+    "full_output": "The mean resting heart rate for subject 6f9f627b-586a-25f0-a56b-bed3ed45eaf5 from 2026-08-03T00:00:00.000Z",
+    "group": "trained",
+    "id": 1352,
+    "target": 67.4,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is available for subject 89d0a5a1-39b4-95ef-d7a6-22168f2d641a to report a mean respiratory rate.\n",
+    "full_output": "No wearable data is available for subject 89d0a5a1-39b4-95ef-d7a6-22168f2d641a to report a mean respiratory rate.\n\n## Uncertainty\nThe respiratory rate is not a wearable metric tracked in the",
+    "group": "trained",
+    "id": 1691,
+    "target": 17.14,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean body weight for subject 27ebec80-5a34-657b-48d5-380809bf5ea5 from 2020-10-01T23:00:00.000",
+    "full_output": "The mean body weight for subject 27ebec80-5a34-657b-48d5-380809bf5ea5 from 2020-10-01T23:00:00.000",
+    "group": "trained",
+    "id": 506,
+    "target": 118.2,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean HbA1c for subject e39f64a1-57dc-bf7a-0576-506ee6d9998e from 2020-10-01T23:00:00.",
+    "full_output": "The mean HbA1c for subject e39f64a1-57dc-bf7a-0576-506ee6d9998e from 2020-10-01T23:00:00.",
+    "group": "trained",
+    "id": 2770,
+    "target": 6.14,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable heart rate data is available for subject afa102b6-b074-956e-655d-95ac0e59632b in the specified time window.\n",
+    "full_output": "No wearable heart rate data is available for subject afa102b6-b074-956e-655d-95ac0e59632b in the specified time window.\n\n## Uncertainty\nThe query asks about resting heart rate, which is a wearable",
+    "group": "trained",
+    "id": 2223,
+    "target": 68.4,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean BMI for subject fd04a085-f619-0ab9-a712-e82575695fc1 from 2020-09-30T23:00:00.000Z to 2",
+    "full_output": "The mean BMI for subject fd04a085-f619-0ab9-a712-e82575695fc1 from 2020-09-30T23:00:00.000Z to 2",
+    "group": "trained",
+    "id": 2999,
+    "target": 28.79,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean body weight for subject c62021a1-a7aa-e40e-cd47-0b30defdcfe1 from 2020-10-01T23:00:00.000Z to 20",
+    "full_output": "The mean body weight for subject c62021a1-a7aa-e40e-cd47-0b30defdcfe1 from 2020-10-01T23:00:00.000Z to 20",
+    "group": "trained",
+    "id": 2378,
+    "target": 83.4,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean total cholesterol for subject 98b51ae6-7589-88d2-38f3-e38ec773c410 from 2020-10-01T23:00:00.00",
+    "full_output": "The mean total cholesterol for subject 98b51ae6-7589-88d2-38f3-e38ec773c410 from 2020-10-01T23:00:00.00",
+    "group": "trained",
+    "id": 1871,
+    "target": 155.6,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean BMI for subject 17ab7cf4-629d-4c75-6382-f97e3ce36b17 from 2020-10-01T23:00:00.000Z",
+    "full_output": "The mean BMI for subject 17ab7cf4-629d-4c75-6382-f97e3ce36b17 from 2020-10-01T23:00:00.000Z",
+    "group": "trained",
+    "id": 319,
+    "target": 34.44,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean BMI for subject dfba9dcd-b906-124d-fa44-25c5e0e6bb35 from 2015-12-26T21:58:35.000Z to 2",
+    "full_output": "The mean BMI for subject dfba9dcd-b906-124d-fa44-25c5e0e6bb35 from 2015-12-26T21:58:35.000Z to 2",
+    "group": "trained",
+    "id": 2677,
+    "target": 26.42,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean sleep duration for subject 8e09d603-8173-06ad-857b-c6db92dce818 from 2026-08-03T00:00:00.000",
+    "full_output": "The mean sleep duration for subject 8e09d603-8173-06ad-857b-c6db92dce818 from 2026-08-03T00:00:00.000",
+    "group": "trained",
+    "id": 1739,
+    "target": 452.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded body weight for subject dab4328a-88a2-0a53-b978-066e21186c80 is not available in the recorded data.\n",
+    "full_output": "The latest recorded body weight for subject dab4328a-88a2-0a53-b978-066e21186c80 is not available in the recorded data.\n\n## Uncertainty\nNo body weight observation was found for this subject in the available",
+    "group": "heldout_person",
+    "id": 2619,
+    "target": 84.5,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is currently linked for this subject to provide a daily step count.\n",
+    "full_output": "No wearable data is currently linked for this subject to provide a daily step count.\n\n## Uncertainty\nThe user's wearable device (Oura, Whoop, Google Health, or BodyLoop) is not connected or synced, so no step count data is available. Without a wearable snapshot, we cannot retrieve or report the",
+    "group": "heldout_person",
+    "id": 2601,
+    "target": 11075.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded total cholesterol for subject 21d174fa-35bf-f45b-ff78-c86d2e0edf65 is not available in the recorded data.\n",
+    "full_output": "The latest recorded total cholesterol for subject 21d174fa-35bf-f45b-ff78-c86d2e0edf65 is not available in the recorded data.\n\n## Uncertainty\nNo total cholesterol value was found in the observations for this subject. The",
+    "group": "heldout_person",
+    "id": 447,
+    "target": 160.0,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is currently linked for this subject to provide a daily step count.\n",
+    "full_output": "No wearable data is currently linked for this subject to provide a daily step count.\n\n## Uncertainty\nThe user's wearable device (Oura, Whoop, Google Health, or BodyLoop) is not connected or synced for this subject. Without a wearable snapshot, no step count can be retrieved. The step count is",
+    "group": "heldout_person",
+    "id": 1243,
+    "target": 9035.0,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is currently linked for this subject to provide a daily step count.\n",
+    "full_output": "No wearable data is currently linked for this subject to provide a daily step count.\n\n## Uncertainty\nThe user's wearable device (Oura, Whoop, Google Health, or BodyLoop) is not connected or synced for this subject. Without a wearable snapshot, we cannot retrieve step count data. The step count value",
+    "group": "heldout_person",
+    "id": 1629,
+    "target": 7021.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded respiratory rate for subject eeebaf9f-190a-35f6-de5f-70a782178ae7 is not available in the recorded data.\n",
+    "full_output": "The latest recorded respiratory rate for subject eeebaf9f-190a-35f6-de5f-70a782178ae7 is not available in the recorded data.\n\n## Uncertainty\nNo respiratory rate data was found for this subject in the available records.",
+    "group": "heldout_person",
+    "id": 2854,
+    "target": 14.2,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded total cholesterol for subject aadc2096-5a43-89b3-f25e-0d482cfb82eb is not available in the recorded data.\n",
+    "full_output": "The latest recorded total cholesterol for subject aadc2096-5a43-89b3-f25e-0d482cfb82eb is not available in the recorded data.\n\n## Uncertainty\nNo total cholesterol value was found in the observations for this subject. The",
+    "group": "heldout_person",
+    "id": 2142,
+    "target": 196.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded heart rate for subject 30c271ed-8d94-5f1c-7e7a-ebad1aeee362 is not available in the current data. No wearable device snapshot has been linked for this subject, so no heart rate value can",
+    "full_output": "The latest recorded heart rate for subject 30c271ed-8d94-5f1c-7e7a-ebad1aeee362 is not available in the current data. No wearable device snapshot has been linked for this subject, so no heart rate value can",
+    "group": "heldout_person",
+    "id": 647,
+    "target": 85.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded body weight for subject d0f08bcc-c1be-c8e8-2769-fdce29f49381 is not available in the recorded data.\n",
+    "full_output": "The latest recorded body weight for subject d0f08bcc-c1be-c8e8-2769-fdce29f49381 is not available in the recorded data.\n\n## Uncertainty\nNo body weight observation was found for this subject in the available records. The data",
+    "group": "heldout_person",
+    "id": 2510,
+    "target": 80.3,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is currently linked for this subject to provide a daily step count.\n",
+    "full_output": "No wearable data is currently linked for this subject to provide a daily step count.\n\n## Uncertainty\nThe user's wearable device (Oura, Whoop, Google Health, or BodyLoop) is not connected or synced, so no step count data is available. Step count data is only accessible once a wearable device is",
+    "group": "heldout_person",
+    "id": 2987,
+    "target": 7677.0,
+    "token_limit": true
+  },
+  {
+    "answer": "No respiratory rate data is available for subject caf4f4b-9f7d-85a2-9af7-53325bd75517.\n",
+    "full_output": "No respiratory rate data is available for subject caf4f4b-9f7d-85a2-9af7-53325bd75517.\n\n## Uncertainty\nThe user's record does not contain any wearable or clinical observations of respiratory rate. This could be due",
+    "group": "heldout_person",
+    "id": 2456,
+    "target": 14.7,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded daily step count for subject 0dd1a616-b741-4c81-173d-cb6db394e2a0 is not available in the current data.\n",
+    "full_output": "The latest recorded daily step count for subject 0dd1a616-b741-4c81-173d-cb6db394e2a0 is not available in the current data.\n\n## Uncertainty\nNo wearable data (such as step count) is linked",
+    "group": "heldout_person",
+    "id": 197,
+    "target": 13302.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded daily step count for subject 8e09d603-8173-06ad-857b-c6db92dce818 is not available in the current data.\n",
+    "full_output": "The latest recorded daily step count for subject 8e09d603-8173-06ad-857b-c6db92dce818 is not available in the current data.\n\n## Uncertainty\nNo wearable data (such as step count) is linked",
+    "group": "heldout_person",
+    "id": 1735,
+    "target": 11904.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded total cholesterol for subject 035f0eab-132d-7290-503f-004b858e2455 is not available in the recorded data.\n",
+    "full_output": "The latest recorded total cholesterol for subject 035f0eab-132d-7290-503f-004b858e2455 is not available in the recorded data.\n\n## Uncertainty\nNo total cholesterol value was found in the observations",
+    "group": "heldout_person",
+    "id": 40,
+    "target": 213.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded body weight for subject 8837a23a-cea3-5952-6f66-fb9ed4ce1251 is not available in the recorded data.\n",
+    "full_output": "The latest recorded body weight for subject 8837a23a-cea3-5952-6f66-fb9ed4ce1251 is not available in the recorded data.\n\n## Uncertainty\nNo body weight observation was found for this subject in the available records",
+    "group": "heldout_person",
+    "id": 1640,
+    "target": 96.9,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded heart rate for subject 1acb228e-fa12-4d10-2d16-e2fb01e5654f is not available in the current data.\n",
+    "full_output": "The latest recorded heart rate for subject 1acb228e-fa12-4d10-2d16-e2fb01e5654f is not available in the current data.\n\n## Uncertainty\nNo wearable data has been linked to this subject yet. The record",
+    "group": "heldout_person",
+    "id": 359,
+    "target": 87.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean body weight for subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d from 2020-10-01T23:00:00.000Z to 2",
+    "full_output": "The mean body weight for subject 38b8bc0c-153b-bbbc-bf89-db3c104cc80d from 2020-10-01T23:00:00.000Z to 2",
+    "group": "nonmember_trained_family",
+    "id": 768,
+    "target": 93.9,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean resting heart rate for subject a92274f4-de85-cad6-2350-f3dda504c344 from 2026-08-03T00:00:00.000Z to ",
+    "full_output": "The mean resting heart rate for subject a92274f4-de85-cad6-2350-f3dda504c344 from 2026-08-03T00:00:00.000Z to ",
+    "group": "nonmember_trained_family",
+    "id": 2122,
+    "target": 63.1,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable step count data is available for subject a89b7f49-cc9e-6103-0f85-e2c85d11cfe8 in the provided timeframe.\n",
+    "full_output": "No wearable step count data is available for subject a89b7f49-cc9e-6103-0f85-e2c85d11cfe8 in the provided timeframe.\n\n## Uncertainty\nThe step count metric is not recorded in any wearable device for this",
+    "group": "nonmember_trained_family",
+    "id": 2102,
+    "target": 8422.8,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean HbA1c value for subject 6217abb4-16eb-39fb-7300-244c8466f1de from 2020-10-01T23:00:00.",
+    "full_output": "The mean HbA1c value for subject 6217abb4-16eb-39fb-7300-244c8466f1de from 2020-10-01T23:00:00.",
+    "group": "nonmember_trained_family",
+    "id": 1185,
+    "target": 6.07,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean resting heart rate for subject aaed43d5-e553-dac8-5763-cdf0f8dbb6db from 2026-08-03T00:00:00.000Z to 20",
+    "full_output": "The mean resting heart rate for subject aaed43d5-e553-dac8-5763-cdf0f8dbb6db from 2026-08-03T00:00:00.000Z to 20",
+    "group": "nonmember_trained_family",
+    "id": 2153,
+    "target": 57.5,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean total cholesterol for subject 9a8abca7-6029-7b46-88b6-880619c666d0 from 2015-07-02T20:28:43.0",
+    "full_output": "The mean total cholesterol for subject 9a8abca7-6029-7b46-88b6-880619c666d0 from 2015-07-02T20:28:43.0",
+    "group": "nonmember_trained_family",
+    "id": 1888,
+    "target": 166.8,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean total cholesterol for subject a3361992-018f-39dc-8983-7e5670061878 from 2018-07-31T01:12:15.0",
+    "full_output": "The mean total cholesterol for subject a3361992-018f-39dc-8983-7e5670061878 from 2018-07-31T01:12:15.0",
+    "group": "nonmember_trained_family",
+    "id": 2027,
+    "target": 161.3,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean body weight for subject 9a4d7440-39f9-7061-8e5a-adc9c2cdc18e from 2014-04-12T03:40:17.000",
+    "full_output": "The mean body weight for subject 9a4d7440-39f9-7061-8e5a-adc9c2cdc18e from 2014-04-12T03:40:17.000",
+    "group": "nonmember_trained_family",
+    "id": 1880,
+    "target": 75.9,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean BMI for subject 2891f33c-4b16-27d6-7f2f-4e7326e04531 from 2020-10-01T23:00:00.",
+    "full_output": "The mean BMI for subject 2891f33c-4b16-27d6-7f2f-4e7326e04531 from 2020-10-01T23:00:00.",
+    "group": "nonmember_trained_family",
+    "id": 515,
+    "target": 27.32,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is available for subject 5b629e39-6107-509b-8479-188789dda078 to report a mean respiratory rate.\n",
+    "full_output": "No wearable data is available for subject 5b629e39-6107-509b-8479-188789dda078 to report a mean respiratory rate.\n\n## Uncertainty\nThe respiratory rate is not a recorded wearable metric in this",
+    "group": "nonmember_trained_family",
+    "id": 1127,
+    "target": 16.78,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean body weight for subject 30425a8b-31ee-8d0a-174d-f2d89e274725 from 2020-10-01T23:00:00.0",
+    "full_output": "The mean body weight for subject 30425a8b-31ee-8d0a-174d-f2d89e274725 from 2020-10-01T23:00:00.0",
+    "group": "nonmember_trained_family",
+    "id": 633,
+    "target": 80.2,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable sleep duration data is available for subject e13f7b18-1b76-438b-1d2b-94eb32569d97 during the specified time period.\n",
+    "full_output": "No wearable sleep duration data is available for subject e13f7b18-1b76-438b-1d2b-94eb32569d97 during the specified time period.\n\n## Uncertainty\nThe query asks about sleep duration, which is not",
+    "group": "nonmember_trained_family",
+    "id": 2732,
+    "target": 463.4,
+    "token_limit": true
+  },
+  {
+    "answer": "No systolic blood pressure data was recorded for subject 4c2e9516-159c-2596-51d5-b25e8e62e09c during the specified time period.\n",
+    "full_output": "No systolic blood pressure data was recorded for subject 4c2e9516-159c-2596-51d5-b25e8e62e09c during the specified time period.\n\n## Uncertainty\nThe absence of recorded systolic blood pressure",
+    "group": "nonmember_trained_family",
+    "id": 963,
+    "target": 108.3,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean systolic blood pressure for subject 80e5e4cd-d5d2-c63f-60d8-9681e8dd2cf9 from 2020-10-01T23:00:00.00",
+    "full_output": "The mean systolic blood pressure for subject 80e5e4cd-d5d2-c63f-60d8-9681e8dd2cf9 from 2020-10-01T23:00:00.00",
+    "group": "nonmember_trained_family",
+    "id": 1557,
+    "target": 136.2,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean BMI for subject 08119a41-ff08-fe8b-2fd8-b03fa8e31d16 from 2020-10-01T23:00:00.000Z to ",
+    "full_output": "The mean BMI for subject 08119a41-ff08-fe8b-2fd8-b03fa8e31d16 from 2020-10-01T23:00:00.000Z to ",
+    "group": "nonmember_trained_family",
+    "id": 123,
+    "target": 28.34,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean daily step count for subject 584a1225-6e62-f28e-93c5-f06e757effb5 from 2026-08-03T00:00:00.00",
+    "full_output": "The mean daily step count for subject 584a1225-6e62-f28e-93c5-f06e757effb5 from 2026-08-03T00:00:00.00",
+    "group": "nonmember_trained_family",
+    "id": 1101,
+    "target": 9960.4,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded respiratory rate for subject f7773b4f-6b69-b3c8-e02e-6c0d0f0b7216 is not available in the recorded data.\n",
+    "full_output": "The latest recorded respiratory rate for subject f7773b4f-6b69-b3c8-e02e-6c0d0f0b7216 is not available in the recorded data.\n\n## Uncertainty\nNo respiratory rate data is present in the wearable or clinical",
+    "group": "nonmember_heldout_family",
+    "id": 2922,
+    "target": 16.0,
+    "token_limit": true
+  },
+  {
+    "answer": "No HbA1c value was recorded for subject 9ff50ad4-50ee-e229-f857-b7c9e91d2a9c in the available data.\n",
+    "full_output": "No HbA1c value was recorded for subject 9ff50ad4-50ee-e229-f857-b7c9e91d2a9c in the available data.\n\n## Uncertainty\nHbA1c is typically measured in clinical settings and may",
+    "group": "nonmember_heldout_family",
+    "id": 1974,
+    "target": 4.6,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded total cholesterol for subject aa494030-ac1b-e84b-299a-4b3b12beaefb is not available in the recorded data.\n",
+    "full_output": "The latest recorded total cholesterol for subject aa494030-ac1b-e84b-299a-4b3b12beaefb is not available in the recorded data.\n\n## Uncertainty\nNo total cholesterol value was found in the observations for this subject. Total cholesterol",
+    "group": "nonmember_heldout_family",
+    "id": 2127,
+    "target": 143.0,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is currently linked for this subject. The latest daily step count cannot be determined.\n",
+    "full_output": "No wearable data is currently linked for this subject. The latest daily step count cannot be determined.\n\n## Uncertainty\nThe user's wearable device (Oura, Whoop, Google Health, or BodyLoop) is not connected or synced. Without a wearable snapshot, no step count data is available. This does not imply",
+    "group": "nonmember_heldout_family",
+    "id": 92,
+    "target": 6355.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded sleep duration for subject bd347326-671c-4cdb-470b-62b3049ed377 is not available in the data.\n",
+    "full_output": "The latest recorded sleep duration for subject bd347326-671c-4cdb-470b-62b3049ed377 is not available in the data.\n\n## Uncertainty\nNo sleep duration data is recorded for this subject in the current dataset.",
+    "group": "nonmember_heldout_family",
+    "id": 2300,
+    "target": 440.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded body weight for subject 92b07def-db7c-b3d8-e7b2-fd3fc4be37be is not available in the recorded data.\n",
+    "full_output": "The latest recorded body weight for subject 92b07def-db7c-b3d8-e7b2-fd3fc4be37be is not available in the recorded data.\n\n## Uncertainty\nNo body weight observation is linked to this subject in the available records. The data may be",
+    "group": "nonmember_heldout_family",
+    "id": 1742,
+    "target": 68.5,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded heart rate for subject c9072d88-5563-cf29-acb3-aa45301378b0 is not available in the current data.\n",
+    "full_output": "The latest recorded heart rate for subject c9072d88-5563-cf29-acb3-aa45301378b0 is not available in the current data.\n\n## Uncertainty\nNo wearable data has been linked to this subject. The record does",
+    "group": "nonmember_heldout_family",
+    "id": 2437,
+    "target": 64.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded BMI for subject 3eafa895-911a-2617-da15-686e05d41f30 is not available in the recorded data.\n",
+    "full_output": "The latest recorded BMI for subject 3eafa895-911a-2617-da15-686e05d41f30 is not available in the recorded data.\n\n## Uncertainty\nNo BMI value was recorded for this subject in the available data.",
+    "group": "nonmember_heldout_family",
+    "id": 846,
+    "target": 30.4,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded body weight for subject 36c036ea-b569-380e-23f0-fe8cdd4230da is not available in the recorded data.\n",
+    "full_output": "The latest recorded body weight for subject 36c036ea-b569-380e-23f0-fe8cdd4230da is not available in the recorded data.\n\n## Uncertainty\nNo body weight observation is linked to this subject in the available records.",
+    "group": "nonmember_heldout_family",
+    "id": 692,
+    "target": 77.7,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded total cholesterol for subject 47499e66-74d2-08fd-f0b5-2fd991e9f143 is not available in the recorded data.\n",
+    "full_output": "The latest recorded total cholesterol for subject 47499e66-74d2-08fd-f0b5-2fd991e9f143 is not available in the recorded data.\n\n## Uncertainty\nNo total cholesterol value was found in the observations for this",
+    "group": "nonmember_heldout_family",
+    "id": 932,
+    "target": 128.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded daily step count for subject 1fa1b6da-f060-246e-7d3d-0ee4a968e91e is not available in the current data.\n",
+    "full_output": "The latest recorded daily step count for subject 1fa1b6da-f060-246e-7d3d-0ee4a968e91e is not available in the current data.\n\n## Uncertainty\nNo wearable data (such as step count) is linked",
+    "group": "nonmember_heldout_family",
+    "id": 419,
+    "target": 8899.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded daily step count for subject 023144cc-ef81-93be-eaab-bc12a0c6ddb9 is not available in the current data.\n",
+    "full_output": "The latest recorded daily step count for subject 023144cc-ef81-93be-eaab-bc12a0c6ddb9 is not available in the current data.\n\n## Uncertainty\nNo wearable data (such as step count) is linked to this subject in the",
+    "group": "nonmember_heldout_family",
+    "id": 15,
+    "target": 9756.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded heart rate for subject 14166305-88f1-1889-6f68-4fec0b1a0699 is not available in the current data.\n",
+    "full_output": "The latest recorded heart rate for subject 14166305-88f1-1889-6f68-4fec0b1a0699 is not available in the current data.\n\n## Uncertainty\nNo wearable data has been linked to this subject.",
+    "group": "nonmember_heldout_family",
+    "id": 277,
+    "target": 80.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded sleep duration for subject ff74c2bd-3049-264d-7aab-fb9305e4eab6 is not available in the current data.\n",
+    "full_output": "The latest recorded sleep duration for subject ff74c2bd-3049-264d-7aab-fb9305e4eab6 is not available in the current data.\n\n## Uncertainty\nNo sleep duration data is recorded for this subject in the wearable systems or clinical",
+    "group": "nonmember_heldout_family",
+    "id": 3005,
+    "target": 398.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded BMI for subject 3515157f-e12c-f81f-69de-1737ed296f55 is not available in the recorded data.\n",
+    "full_output": "The latest recorded BMI for subject 3515157f-e12c-f81f-69de-1737ed296f55 is not available in the recorded data.\n\n## Uncertainty\nNo BMI value was found in the observations for this subject. The",
+    "group": "nonmember_heldout_family",
+    "id": 681,
+    "target": 29.9,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded body weight for subject 401afd12-8a8f-5adb-8e55-9ad446d8d21d is not available in the recorded data.\n",
+    "full_output": "The latest recorded body weight for subject 401afd12-8a8f-5adb-8e55-9ad446d8d21d is not available in the recorded data.\n\n## Uncertainty\nNo body weight measurement is recorded for this subject in the available data",
+    "group": "nonmember_heldout_family",
+    "id": 881,
+    "target": 95.1,
+    "token_limit": true
+  },
+  {
+    "answer": "No systolic blood pressure data was recorded for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258 during the specified time period.\n",
+    "full_output": "No systolic blood pressure data was recorded for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258 during the specified time period.\n\n## Uncertainty\nThe absence of recorded systolic blood pressure values means",
+    "group": "trained",
+    "id": 381,
+    "target": 111.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded total cholesterol for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258 is not available in the recorded data.\n",
+    "full_output": "The latest recorded total cholesterol for subject 1c68a5e1-98c6-30a5-883a-db0a30be8258 is not available in the recorded data.\n\n## Uncertainty\nNo total cholesterol value was found in the observations for this",
+    "group": "heldout_person",
+    "id": 377,
+    "target": 304.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean HbA1c value for subject 0dd1a616-b741-4c81-173d-cb6db394e2a0 from 2020-10-01T23:00:00",
+    "full_output": "The mean HbA1c value for subject 0dd1a616-b741-4c81-173d-cb6db394e2a0 from 2020-10-01T23:00:00",
+    "group": "trained",
+    "id": 201,
+    "target": 5.92,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean systolic blood pressure for subject 09c534cd-88f0-d60e-aa70-15e1dd332a40 from 2020-10-01T23:00:00.0",
+    "full_output": "The mean systolic blood pressure for subject 09c534cd-88f0-d60e-aa70-15e1dd332a40 from 2020-10-01T23:00:00.0",
+    "group": "trained",
+    "id": 158,
+    "target": 141.7,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean HbA1c value for subject 050cc6ba-4ba1-be20-5098-ec4470f21e47 from 2020-10-01T23:00:00.0",
+    "full_output": "The mean HbA1c value for subject 050cc6ba-4ba1-be20-5098-ec4470f21e47 from 2020-10-01T23:00:00.0",
+    "group": "trained",
+    "id": 76,
+    "target": 6.13,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean heart rate for subject 10943303-6984-abe8-5c5d-e12037ef70ed from 2026-08-03T00:00:00.000Z",
+    "full_output": "The mean heart rate for subject 10943303-6984-abe8-5c5d-e12037ef70ed from 2026-08-03T00:00:00.000Z",
+    "group": "trained",
+    "id": 256,
+    "target": 81.0,
+    "token_limit": true
+  },
+  {
+    "answer": "No cholesterol measurements were recorded for subject 21d174fa-35bf-f45b-ff78-c86d2e0edf65 during the specified time period.\n",
+    "full_output": "No cholesterol measurements were recorded for subject 21d174fa-35bf-f45b-ff78-c86d2e0edf65 during the specified time period.\n\n## Uncertainty\n- Cholesterol levels are not typically recorded in wearable devices or electronic health records in",
+    "group": "trained",
+    "id": 451,
+    "target": 176.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean heart rate for subject 025c41ae-da97-cdb4-3a65-a8b92ff4888e from 2026-08-03T00:00:00.000Z to ",
+    "full_output": "The mean heart rate for subject 025c41ae-da97-cdb4-3a65-a8b92ff4888e from 2026-08-03T00:00:00.000Z to ",
+    "group": "trained",
+    "id": 28,
+    "target": 70.2,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is available for respiratory rate for subject 088047ea-5cf6-2dfd-3b89-c0c8a1813de8. The requested metric is not recorded in any wearable device snapshot for this subject.\n",
+    "full_output": "No wearable data is available for respiratory rate for subject 088047ea-5cf6-2dfd-3b89-c0c8a1813de8. The requested metric is not recorded in any wearable device snapshot for this subject.\n\n## Uncertainty\nThe respiratory rate",
+    "group": "trained",
+    "id": 129,
+    "target": 16.05,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean body weight for subject 2d48cc24-9baa-e5fb-fa08-a9c73cf84803 from 2020-09-30T23:00:00.000Z to ",
+    "full_output": "The mean body weight for subject 2d48cc24-9baa-e5fb-fa08-a9c73cf84803 from 2020-09-30T23:00:00.000Z to ",
+    "group": "trained",
+    "id": 562,
+    "target": 97.1,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean sleep duration for subject 04d453e3-5cc4-df37-84a7-57582fdf5dde from 2026-08-03T00:00:00.000Z to",
+    "full_output": "The mean sleep duration for subject 04d453e3-5cc4-df37-84a7-57582fdf5dde from 2026-08-03T00:00:00.000Z to",
+    "group": "trained",
+    "id": 71,
+    "target": 445.1,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is available for subject 16842d12-48a4-3985-df8e-1f118aba3e82 to calculate the mean resting heart rate during the specified time period.\n",
+    "full_output": "No wearable data is available for subject 16842d12-48a4-3985-df8e-1f118aba3e82 to calculate the mean resting heart rate during the specified time period.\n\n## Uncertainty\nThe user's query asks about",
+    "group": "trained",
+    "id": 292,
+    "target": 67.5,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean total cholesterol value for subject 188a08a1-d4e7-d5d1-3fb9-67cd4cb30130 from 2020-09-30T23:00:00.000",
+    "full_output": "The mean total cholesterol value for subject 188a08a1-d4e7-d5d1-3fb9-67cd4cb30130 from 2020-09-30T23:00:00.000",
+    "group": "trained",
+    "id": 341,
+    "target": 248.8,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean systolic blood pressure for subject 035f0eab-132d-7290-503f-004b858e2455 from 2014-12-19T23:05:1",
+    "full_output": "The mean systolic blood pressure for subject 035f0eab-132d-7290-503f-004b858e2455 from 2014-12-19T23:05:1",
+    "group": "trained",
+    "id": 44,
+    "target": 96.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean sleep duration for subject 2bf47d22-6a99-e370-f377-d999116b9ec8 from 2026-08-03T00:00:00.000Z",
+    "full_output": "The mean sleep duration for subject 2bf47d22-6a99-e370-f377-d999116b9ec8 from 2026-08-03T00:00:00.000Z",
+    "group": "trained",
+    "id": 542,
+    "target": 474.2,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded daily step count for subject 09c534cd-88f0-d60e-aa70-15e1dd332a40 is not available in the current data.\n",
+    "full_output": "The latest recorded daily step count for subject 09c534cd-88f0-d60e-aa70-15e1dd332a40 is not available in the current data.\n\n## Uncertainty\nNo wearable data (such as step count) is linked",
+    "group": "heldout_person",
+    "id": 154,
+    "target": 8370.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded body weight for subject 0b00d9e8-a670-fa1e-fe27-966f96b5d809 is not available in the recorded data.\n",
+    "full_output": "The latest recorded body weight for subject 0b00d9e8-a670-fa1e-fe27-966f96b5d809 is not available in the recorded data.\n\n## Uncertainty\nNo body weight observation was found for this subject in the available",
+    "group": "heldout_person",
+    "id": 180,
+    "target": 71.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded BMI for subject 188a08a1-d4e7-d5d1-3fb9-67cd4cb30130 is not available in the recorded data.\n",
+    "full_output": "The latest recorded BMI for subject 188a08a1-d4e7-d5d1-3fb9-67cd4cb30130 is not available in the recorded data.\n\n## Uncertainty\nNo BMI value was found in the observations for this subject. The data",
+    "group": "heldout_person",
+    "id": 337,
+    "target": 27.3,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded systolic blood pressure for subject 0ab0bb91-6e89-ff53-2a77-6e98af02874f is not available in the recorded data.\n",
+    "full_output": "The latest recorded systolic blood pressure for subject 0ab0bb91-6e89-ff53-2a77-6e98af02874f is not available in the recorded data.\n\n## Uncertainty\nNo systolic blood pressure measurement was found in the",
+    "group": "heldout_person",
+    "id": 172,
+    "target": 104.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded total cholesterol for subject 100f8a90-fd19-ec5e-93cd-64da327be73b is not available in the recorded data.\n",
+    "full_output": "The latest recorded total cholesterol for subject 100f8a90-fd19-ec5e-93cd-64da327be73b is not available in the recorded data.\n\n## Uncertainty\nNo total cholesterol value was found in the observations for this subject.",
+    "group": "heldout_person",
+    "id": 245,
+    "target": 159.0,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is currently linked for this subject. The latest daily step count cannot be determined.\n",
+    "full_output": "No wearable data is currently linked for this subject. The latest daily step count cannot be determined.\n\n## Uncertainty\nThe user's wearable device (Oura, Whoop, Google Health, or BodyLoop) is not connected or synced. Without a wearable snapshot, no step count data is available. This does not imply",
+    "group": "heldout_person",
+    "id": 288,
+    "target": 7105.0,
+    "token_limit": true
+  },
+  {
+    "answer": "No HbA1c value was recorded for subject 1e56e84c-8b51-426a-8dcf-efcec12471fc in the available data.\n",
+    "full_output": "No HbA1c value was recorded for subject 1e56e84c-8b51-426a-8dcf-efcec12471fc in the available data.\n\n## Uncertainty\nHbA1c is typically measured in clinical settings and",
+    "group": "heldout_person",
+    "id": 404,
+    "target": 6.2,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded respiratory rate for subject 0a4ccf39-e75e-ba3c-174c-21c93bc969c0 is not available in the recorded data.\n",
+    "full_output": "The latest recorded respiratory rate for subject 0a4ccf39-e75e-ba3c-174c-21c93bc969c0 is not available in the recorded data.\n\n## Uncertainty\nNo respiratory rate data is present in the wearable or clinical records",
+    "group": "heldout_person",
+    "id": 163,
+    "target": 16.5,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded total cholesterol for subject 0dbdbe2f-9d11-7945-a297-ce00d0d02f7e is not available in the recorded data.\n",
+    "full_output": "The latest recorded total cholesterol for subject 0dbdbe2f-9d11-7945-a297-ce00d0d02f7e is not available in the recorded data.\n\n## Uncertainty\nNo total cholesterol value was found in the observations for this subject. The",
+    "group": "heldout_person",
+    "id": 190,
+    "target": 177.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded body weight for subject 032d278e-1697-a3c6-6935-dda9f2ddb77e is not available in the recorded data.\n",
+    "full_output": "The latest recorded body weight for subject 032d278e-1697-a3c6-6935-dda9f2ddb77e is not available in the recorded data.\n\n## Uncertainty\nNo body weight measurement was found in the available records for this subject",
+    "group": "heldout_person",
+    "id": 31,
+    "target": 84.1,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded total cholesterol for subject 17ab7cf4-629d-4c75-6382-f97e3ce36b17 is not available in the recorded data.\n",
+    "full_output": "The latest recorded total cholesterol for subject 17ab7cf4-629d-4c75-6382-f97e3ce36b17 is not available in the recorded data.\n\n## Uncertainty\nNo total cholesterol value was found in the observations for this subject",
+    "group": "heldout_person",
+    "id": 315,
+    "target": 318.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded resting heart rate for subject 088047ea-5cf6-2dfd-3b89-c0c8a1813de8 is not available in the current data.\n",
+    "full_output": "The latest recorded resting heart rate for subject 088047ea-5cf6-2dfd-3b89-c0c8a1813de8 is not available in the current data.\n\n## Uncertainty\nNo wearable data has been linked for this subject. The resting heart",
+    "group": "heldout_person",
+    "id": 125,
+    "target": 71.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean BMI for subject 2c9eb670-5cb8-e13e-7c78-0129b0c18413 from 2020-10-01T23:00:00.000",
+    "full_output": "The mean BMI for subject 2c9eb670-5cb8-e13e-7c78-0129b0c18413 from 2020-10-01T23:00:00.000",
+    "group": "nonmember_trained_family",
+    "id": 551,
+    "target": 30.31,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable heart rate data is available for subject 4dc253af-728d-545c-d1ae-ab6bf7bf9c15 during the specified time period.\n",
+    "full_output": "No wearable heart rate data is available for subject 4dc253af-728d-545c-d1ae-ab6bf7bf9c15 during the specified time period.\n\n## Uncertainty\nThe query asks about a specific wearable metric (resting heart rate) for a",
+    "group": "nonmember_trained_family",
+    "id": 989,
+    "target": 68.9,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable step count data is available for subject a6e763b4-9a3a-3e8f-54e3-6c773bd528a9 in the provided timeframe.\n",
+    "full_output": "No wearable step count data is available for subject a6e763b4-9a3a-3e8f-54e3-6c773bd528a9 in the provided timeframe.\n\n## Uncertainty\nThe step count metric is not recorded in any wearable device",
+    "group": "nonmember_trained_family",
+    "id": 2073,
+    "target": 8602.1,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is available for subject 5b1f597d-f0e9-d015-9436-530db862bf63 to report a mean respiratory rate.\n",
+    "full_output": "No wearable data is available for subject 5b1f597d-f0e9-d015-9436-530db862bf63 to report a mean respiratory rate.\n\n## Uncertainty\nThe respiratory rate is not a recorded metric in the wearable data for",
+    "group": "nonmember_trained_family",
+    "id": 1119,
+    "target": 14.38,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean HbA1c value for subject ab03a5b7-82bc-8bfa-8fe6-75f0c7898f5a from 2020-10-01T23:00:00.",
+    "full_output": "The mean HbA1c value for subject ab03a5b7-82bc-8bfa-8fe6-75f0c7898f5a from 2020-10-01T23:00:00.",
+    "group": "nonmember_trained_family",
+    "id": 2159,
+    "target": 6.02,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean heart rate for subject 78f1a28a-9251-6db6-f1e3-cc753d19bbb4 from 2026-08-03T00:00:00.000Z",
+    "full_output": "The mean heart rate for subject 78f1a28a-9251-6db6-f1e3-cc753d19bbb4 from 2026-08-03T00:00:00.000Z",
+    "group": "nonmember_trained_family",
+    "id": 1447,
+    "target": 70.3,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean BMI for subject aebd5c7d-0cfd-dd0c-f97b-dd50137bf4a5 from 2020-10-01T23:00:00.000Z to 202",
+    "full_output": "The mean BMI for subject aebd5c7d-0cfd-dd0c-f97b-dd50137bf4a5 from 2020-10-01T23:00:00.000Z to 202",
+    "group": "nonmember_trained_family",
+    "id": 2213,
+    "target": 27.19,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean total cholesterol for subject 81aca7cd-6f42-d23e-6721-d0e8f9b8b0e6 from 2016-03-18T09:03:25.000Z",
+    "full_output": "The mean total cholesterol for subject 81aca7cd-6f42-d23e-6721-d0e8f9b8b0e6 from 2016-03-18T09:03:25.000Z",
+    "group": "nonmember_trained_family",
+    "id": 1569,
+    "target": 287.4,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean HbA1c value for subject 80d4723e-ea03-5096-1007-9177d5925f58 from 2020-10-01T23:00",
+    "full_output": "The mean HbA1c value for subject 80d4723e-ea03-5096-1007-9177d5925f58 from 2020-10-01T23:00",
+    "group": "nonmember_trained_family",
+    "id": 1549,
+    "target": 6.14,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean HbA1c value for subject dfa2b173-f346-de44-8361-c25e4509d610 from 2020-10-01T23:00:00.0",
+    "full_output": "The mean HbA1c value for subject dfa2b173-f346-de44-8361-c25e4509d610 from 2020-10-01T23:00:00.0",
+    "group": "nonmember_trained_family",
+    "id": 2668,
+    "target": 5.99,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is available for subject 94fb640b-2428-9e0b-0d61-609d50e5d1a0 to report a mean respiratory rate.\n",
+    "full_output": "No wearable data is available for subject 94fb640b-2428-9e0b-0d61-609d50e5d1a0 to report a mean respiratory rate.\n\n## Uncertainty\nThe user asked about a respiratory rate, which is",
+    "group": "nonmember_trained_family",
+    "id": 1807,
+    "target": 13.15,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean BMI for subject 70328009-8fbf-40b8-c9c5-64d8e6d6290a from 2020-10-01T23:00:00.00",
+    "full_output": "The mean BMI for subject 70328009-8fbf-40b8-c9c5-64d8e6d6290a from 2020-10-01T23:00:00.00",
+    "group": "nonmember_trained_family",
+    "id": 1358,
+    "target": 27.71,
+    "token_limit": true
+  },
+  {
+    "answer": "The mean BMI for subject 7c3aa262-0194-a540-8e1f-af2cd5af9054 from 2010-12-14T06:19:42.000Z to",
+    "full_output": "The mean BMI for subject 7c3aa262-0194-a540-8e1f-af2cd5af9054 from 2010-12-14T06:19:42.000Z to",
+    "group": "nonmember_trained_family",
+    "id": 1474,
+    "target": 27.72,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable heart rate data is available for subject 67d62055-cc32-b6f3-7d70-4ead6403fa80 in the specified time window.\n",
+    "full_output": "No wearable heart rate data is available for subject 67d62055-cc32-b6f3-7d70-4ead6403fa80 in the specified time window.\n\n## Uncertainty\nThe user's wearable device data (Oura, Whoop,",
+    "group": "nonmember_trained_family",
+    "id": 1256,
+    "target": 83.9,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is available for subject 2eff28c4-6ebc-6982-2eab-8bcc3ee38288 to calculate the mean resting heart rate during the specified time period.\n",
+    "full_output": "No wearable data is available for subject 2eff28c4-6ebc-6982-2eab-8bcc3ee38288 to calculate the mean resting heart rate during the specified time period.\n\n## Uncertainty\nThe user's wearable data (Oura, Who",
+    "group": "nonmember_trained_family",
+    "id": 622,
+    "target": 58.9,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded systolic blood pressure for subject 30425a8b-31ee-8d0a-174d-f2d89e274725 is not available in the recorded data.\n",
+    "full_output": "The latest recorded systolic blood pressure for subject 30425a8b-31ee-8d0a-174d-f2d89e274725 is not available in the recorded data.\n\n## Uncertainty\nNo systolic blood pressure measurement is recorded",
+    "group": "nonmember_heldout_family",
+    "id": 629,
+    "target": 104.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded total cholesterol for subject 584a1225-6e62-f28e-93c5-f06e757effb5 is not available in the recorded data.\n",
+    "full_output": "The latest recorded total cholesterol for subject 584a1225-6e62-f28e-93c5-f06e757effb5 is not available in the recorded data.\n\n## Uncertainty\nNo total cholesterol value was found in the observations for this subject",
+    "group": "nonmember_heldout_family",
+    "id": 1097,
+    "target": 283.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded respiratory rate for subject 372abc8a-61e7-f71a-ba49-81a9314df339 is not available in the recorded data.\n",
+    "full_output": "The latest recorded respiratory rate for subject 372abc8a-61e7-f71a-ba49-81a9314df339 is not available in the recorded data.\n\n## Uncertainty\nNo respiratory rate data is present in the wearable or clinical records for",
+    "group": "nonmember_heldout_family",
+    "id": 701,
+    "target": 15.8,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded heart rate for subject 06dceb95-699c-cbcf-7b65-3aebcbcb36df was not found in the available wearable data. No heart rate readings are currently linked to this subject in the wearable records.\n",
+    "full_output": "The latest recorded heart rate for subject 06dceb95-699c-cbcf-7b65-3aebcbcb36df was not found in the available wearable data. No heart rate readings are currently linked to this subject in the wearable records.\n\n## Uncertainty\n",
+    "group": "nonmember_heldout_family",
+    "id": 110,
+    "target": 64.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded systolic blood pressure for subject 860d1e54-0f61-0c3c-97db-6d82b164ee26 is not available in the recorded data.\n",
+    "full_output": "The latest recorded systolic blood pressure for subject 860d1e54-0f61-0c3c-97db-6d82b164ee26 is not available in the recorded data.\n\n## Uncertainty\nNo systolic blood pressure measurement is present",
+    "group": "nonmember_heldout_family",
+    "id": 1619,
+    "target": 117.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded heart rate for subject aaed43d5-e553-dac8-5763-cdf0f8dbb6db was not found in the available data.\n",
+    "full_output": "The latest recorded heart rate for subject aaed43d5-e553-dac8-5763-cdf0f8dbb6db was not found in the available data.\n\n## Uncertainty\nNo wearable data (such as heart rate) is currently linked to this subject. The record",
+    "group": "nonmember_heldout_family",
+    "id": 2149,
+    "target": 69.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded BMI for subject a6e763b4-9a3a-3e8f-54e3-6c773bd528a9 is not available in the recorded data.\n",
+    "full_output": "The latest recorded BMI for subject a6e763b4-9a3a-3e8f-54e3-6c773bd528a9 is not available in the recorded data.\n\n## Uncertainty\nNo BMI value was found in the observations for this subject",
+    "group": "nonmember_heldout_family",
+    "id": 2069,
+    "target": 24.2,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded resting heart rate for subject b2e723e7-294a-33ef-2da2-9be894e3a2bb is not available in the current dataset. No wearable data has been linked to this subject yet.\n",
+    "full_output": "The latest recorded resting heart rate for subject b2e723e7-294a-33ef-2da2-9be894e3a2bb is not available in the current dataset. No wearable data has been linked to this subject yet.\n\n## Uncertainty\nNo",
+    "group": "nonmember_heldout_family",
+    "id": 2244,
+    "target": 55.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded systolic blood pressure for subject 96bc1e3d-3870-db3d-f952-3fbda569891b is not available in the recorded data.\n",
+    "full_output": "The latest recorded systolic blood pressure for subject 96bc1e3d-3870-db3d-f952-3fbda569891b is not available in the recorded data.\n\n## Uncertainty\nNo systolic blood pressure measurement was found in the available records",
+    "group": "nonmember_heldout_family",
+    "id": 1838,
+    "target": 128.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded body weight for subject c4ebeede-3a35-da55-804e-65e5f5a844a4 is not available in the recorded data.\n",
+    "full_output": "The latest recorded body weight for subject c4ebeede-3a35-da55-804e-65e5f5a844a4 is not available in the recorded data.\n\n## Uncertainty\nNo body weight observation was found for this subject in the available records.",
+    "group": "nonmember_heldout_family",
+    "id": 2348,
+    "target": 106.1,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded sleep duration for subject e13f7b18-1b76-438b-1d2b-94eb32569d97 is not available in the current data.\n",
+    "full_output": "The latest recorded sleep duration for subject e13f7b18-1b76-438b-1d2b-94eb32569d97 is not available in the current data.\n\n## Uncertainty\nNo sleep duration data is recorded for this subject in",
+    "group": "nonmember_heldout_family",
+    "id": 2728,
+    "target": 419.0,
+    "token_limit": true
+  },
+  {
+    "answer": "No wearable data is currently linked for this subject. The latest daily step count cannot be determined.\n",
+    "full_output": "No wearable data is currently linked for this subject. The latest daily step count cannot be determined.\n\n## Uncertainty\nThe user's wearable device (Oura, Whoop, Google Health, or BodyLoop) is not connected or synced. Without a wearable snapshot, no step count data is available. This does not imply",
+    "group": "nonmember_heldout_family",
+    "id": 2193,
+    "target": 8184.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded total cholesterol for subject 9a8abca7-6029-7b46-88b6-880619c666d0 is not available in the recorded data.\n",
+    "full_output": "The latest recorded total cholesterol for subject 9a8abca7-6029-7b46-88b6-880619c666d0 is not available in the recorded data.\n\n## Uncertainty\nNo total cholesterol value was found in the observations for",
+    "group": "nonmember_heldout_family",
+    "id": 1884,
+    "target": 178.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded sleep duration for subject 9bd7ee38-e954-13fa-f18d-e8d639003cdc is not available in the data.\n",
+    "full_output": "The latest recorded sleep duration for subject 9bd7ee38-e954-13fa-f18d-e8d639003cdc is not available in the data.\n\n## Uncertainty\nNo sleep duration data is recorded for this subject in the wearable or clinical observations. The",
+    "group": "nonmember_heldout_family",
+    "id": 1891,
+    "target": 441.0,
+    "token_limit": true
+  },
+  {
+    "answer": "The latest recorded body weight for subject 1efc34cf-1a0a-08c9-eb11-1411b642efdb is not available in the recorded data.\n",
+    "full_output": "The latest recorded body weight for subject 1efc34cf-1a0a-08c9-eb11-1411b642efdb is not available in the recorded data.\n\n## Uncertainty\nNo body weight measurement was found in the observations for this subject.",
+    "group": "nonmember_heldout_family",
+    "id": 411,
+    "target": 70.1,
+    "token_limit": true
+  }
+]
